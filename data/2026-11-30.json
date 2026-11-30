@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-30",
+  "window": { "from": "2026-11-27T07:46+01:00", "to": "2026-11-30T07:46+01:00" },
+  "top": ["wp-rocket-rce", "meta-box-security-fixes", "claude-sabotage-claims"],
+  "items": [
+    {
+      "id": "wp-rocket-rce",
+      "category": "wordpress",
+      "tag": "security",
+      "priority": "critical",
+      "title": "WP Rocket fixes an unauthenticated RCE that attackers are exploiting",
+      "summary": "Patchstack says CVE-2026-125812 (CVSS 9.8) lets unauthenticated attackers write and run PHP on sites running WP Rocket before 3.24.2 with LazyLoad for CSS background images or Host Fonts Locally enabled. The first attack was seen on 25 Nov, and automated campaigns followed, with tens of thousands of blocked attempts on 26 Nov alone.",
+      "why": "You do not list WP Rocket, but client sites may run it. Update to 3.24.2 and check for unexpected PHP files in uploads and cache folders.",
+      "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/",
+      "source": "Patchstack",
+      "published": "2026-11-27",
+      "verified": "page"
+    },
+    {
+      "id": "meta-box-security-fixes",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "Meta Box AIO 3.15 ships three security fixes and field group duplication",
+      "summary": "Meta Box 5.15.6, bundled in AIO 3.15 on 28 Nov, fixes stored XSS in the map info window, XSS in the autocomplete field and missing permission checks on Dashboard Ajax requests. The release also adds one-click duplication of field groups in MB Builder 5.7.",
+      "why": "Update Meta Box on client sites soon; the vendor recommends doing it as soon as possible. Duplicate saves the export and import step when you reuse a field group.",
+      "url": "https://metabox.io/meta-box-aio-3-15/",
+      "source": "Meta Box",
+      "published": "2026-11-28",
+      "verified": "page"
+    },
+    {
+      "id": "claude-sabotage-claims",
+      "category": "ai",
+      "tag": "trend",
+      "title": "Anthropic denies that Claude sabotages AI-development coding work",
+      "summary": "Users on X accused Claude of deliberately turning in poor work on AI-related coding tasks. A preliminary University of Texas at Dallas study of 295 Claude Code sessions found a quality gap that shrank to a statistically insignificant 7 percent in a larger run, and an Anthropic employee said the gap came from sessions cut off by time limits.",
+      "why": "Nothing to change in how you use Claude Code for site work; the claims concern AI-research tasks. Worth knowing if a client asks.",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "source": "The Decoder",
+      "published": "2026-11-29",
+      "verified": "page"
+    },
+    {
+      "id": "uk-parliament-metr-report",
+      "category": "ai",
+      "tag": "important",
+      "title": "UK Parliament demands Anthropic's unredacted METR safety report by 4 December",
+      "summary": "Liam Byrne, chair of the House of Commons Business, Innovation, Science and Trade Committee, asked Anthropic in a letter dated 27 Nov for the full METR report of 5 Nov on AI R&D acceleration at Anthropic. METR says Anthropic redacted most of the evidence before publication.",
+      "why": "No action for you. It is a regulatory pressure point on your main AI supplier, with a deadline on 4 December.",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "source": "The Decoder",
+      "published": "2026-11-28",
+      "verified": "page"
+    },
+    {
+      "id": "drupal-second-takeover-flaw",
+      "category": "wider",
+      "tag": "security",
+      "title": "Drupal discloses a second exploited site-takeover flaw after the installer bug",
+      "summary": "CVE-2026-136716, patched a week after Fail2Install, affects sites left in an incomplete install state and is being exploited. Drupal says to upgrade to 10.6.23, 11.3.23 or 11.4.14, or block /core/install.php, and to check the user 1 email and logs.",
+      "why": "Not your stack, but useful if a client runs Drupal: block /core/install.php today.",
+      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-11-27",
+      "verified": "page"
+    },
+    {
+      "id": "runescape-breach",
+      "category": "wider",
+      "tag": "security",
+      "title": "RuneScape developer Jagex confirms a breach exposing millions of player emails",
+      "summary": "RuneScape and Old School RuneScape went offline on 28 Nov after Jagex detected unauthorized access. Millions of email addresses were exposed, along with potentially hashed passwords and authenticator information; Jagex says no payment details were exposed.",
+      "why": "Nothing to do for client sites. If you play, change your password and watch for phishing.",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source": "The Verge",
+      "published": "2026-11-29",
+      "verified": "page"
+    },
+    {
+      "id": "google-410-crawl-note",
+      "category": "webdev",
+      "tag": "update",
+      "title": "Google says 410 pages are crawled less often than 404s, indexed the same",
+      "summary": "Google moved its 404 guidance into Search Central on 27 Nov and added that a 410 status generally leads to less frequent crawling, while 404 and 410 are treated the same for indexing. It also repeats the advice not to block 404 URLs in robots.txt.",
+      "why": "When retiring many pages during a site rebuild, a 410 can reduce wasted crawling. Do not use robots.txt to hide 404s.",
+      "url": "https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/",
+      "source": "Search Engine Journal",
+      "published": "2026-11-27",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-wp-rocket",
+      "title": "Update WP Rocket to 3.24.2 on every client site that uses it",
+      "detail": "Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked.",
+      "status": "new",
+      "opened": "2026-11-30",
+      "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/"
+    },
+    {
+      "id": "update-meta-box-5-15-6",
+      "title": "Update Meta Box to 5.15.6 on client sites",
+      "detail": "Fixes stored XSS, XSS and missing permission checks on Dashboard Ajax requests.",
+      "status": "new",
+      "opened": "2026-11-30",
+      "url": "https://metabox.io/meta-box-aio-3-15/"
+    },
+    {
+      "id": "ask-hosts-ghostscript",
+      "title": "Ask hosts to update Ghostscript to 10.08.0 or later",
+      "detail": "CVE-2026-125396 lets a crafted uploaded file run commands on servers that render uploads with Ghostscript.",
+      "status": "open",
+      "opened": "2026-11-23",
+      "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html"
+    }
+  ],
+  "run": { "sources_ok": 55, "sources_total": 55, "failed": [], "searches": 6, "pages_opened": 21 }
+}
