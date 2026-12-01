@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <meta name="color-scheme" content="dark">
-    <title>Daily Tech Watch · Monday 30 November 2026</title>
-    <meta name="description" content="7 items. Top story: WP Rocket fixes an unauthenticated RCE that attackers are exploiting">
+    <title>Daily Tech Watch · Tuesday 1 December 2026</title>
+    <meta name="description" content="9 items. Top story: LiteSpeed Cache 7.9.4 fixes two stored XSS flaws reported by Wordfence">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📡%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,25 +21,24 @@
             <h1>Daily Tech Watch</h1>
             <div class="header-rule"></div>
             <div class="header-meta">
-                <span class="meta-date">Monday 30 November 2026</span>
+                <span class="meta-date">Tuesday 1 December 2026</span>
                 <nav class="report-nav" aria-label="Other reports">
-                    <a href="2026-11-27-daily-tech-report.html" rel="prev">← Fri 27 Nov</a>
+                    <a href="2026-11-30-daily-tech-report.html" rel="prev">← Mon 30 Nov</a>
                     <a href="archive.html">Archive</a>
                 </nav>
             </div>
             <div class="stats-strip">
-                <span class="stat"><span class="stat-value">7</span>items</span>
-                <span class="stat is-critical"><span class="stat-value">1</span>critical</span>
-                <span class="stat">Covers Fri 27 Nov 07:46 → Mon 30 Nov 07:46</span>
+                <span class="stat"><span class="stat-value">9</span>items</span>
+                <span class="stat">Covers Mon 30 Nov 07:46 → Tue 1 Dec 07:45</span>
             </div>
         </header>
 
         <section class="panel" aria-labelledby="topTitle">
             <h2 class="panel-title" id="topTitle">Top stories</h2>
             <ol class="top-list">
-                <li><a href="#item-wp-rocket-rce">WP Rocket fixes an unauthenticated RCE that attackers are exploiting</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
-                <li><a href="#item-meta-box-security-fixes">Meta Box AIO 3.15 ships three security fixes and field group duplication</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
-                <li><a href="#item-claude-sabotage-claims">Anthropic denies that Claude sabotages AI-development coding work</a><span class="top-cat">🤖 AI &amp; LLM</span></li>
+                <li><a href="#item-litespeed-cache-7-9-4">LiteSpeed Cache 7.9.4 fixes two stored XSS flaws reported by Wordfence</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
+                <li><a href="#item-anthropic-lattice-results">Anthropic&#x27;s Claude finds a quantum attack on lattice math, with no practical threat today</a><span class="top-cat">🌍 Big in tech</span></li>
+                <li><a href="#item-anthropic-pause-pretraining">Anthropic delays its next model&#x27;s pretraining by six weeks and moves 100+ staff to safety</a><span class="top-cat">🤖 AI &amp; LLM</span></li>
             </ol>
         </section>
 
@@ -47,14 +46,19 @@
             <h2 class="panel-title" id="actionsTitle">To do</h2>
             <ul class="action-list">
                 <li>
-                    <div class="action-title">Update WP Rocket to 3.24.2 on every client site that uses it<span class="badge">New</span></div>
-                    <p class="action-detail">Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked.</p>
-                    <p class="action-meta">Raised today · <a href="https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/" target="_blank" rel="noopener noreferrer">details</a></p>
+                    <div class="action-title">Update LiteSpeed Cache to 7.9.4 on every client site<span class="badge">New</span></div>
+                    <p class="action-detail">Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.</p>
+                    <p class="action-meta">Raised today · <a href="https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
                 <li>
-                    <div class="action-title">Update Meta Box to 5.15.6 on client sites<span class="badge">New</span></div>
+                    <div class="action-title">Update WP Rocket to 3.24.2 on every client site that uses it</div>
+                    <p class="action-detail">Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked.</p>
+                    <p class="action-meta">Open since Mon 30 Nov · <a href="https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/" target="_blank" rel="noopener noreferrer">details</a></p>
+                </li>
+                <li>
+                    <div class="action-title">Update Meta Box to 5.15.6 on client sites</div>
                     <p class="action-detail">Fixes stored XSS, XSS and missing permission checks on Dashboard Ajax requests.</p>
-                    <p class="action-meta">Raised today · <a href="https://metabox.io/meta-box-aio-3-15/" target="_blank" rel="noopener noreferrer">details</a></p>
+                    <p class="action-meta">Open since Mon 30 Nov · <a href="https://metabox.io/meta-box-aio-3-15/" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
                 <li>
                     <div class="action-title">Ask hosts to update Ghostscript to 10.08.0 or later</div>
@@ -71,26 +75,35 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🌍 Big in tech</h2>
-                <span class="category-count">2 items</span>
+                <span class="category-count">3 items</span>
             </summary>
             <div class="items-list">
-                <article class="item is-security" id="item-drupal-second-takeover-flaw" data-tag="security">
+                <article class="item" id="item-anthropic-lattice-results" data-tag="important">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">Drupal discloses a second exploited site-takeover flaw after the installer bug</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html" target="_blank" rel="noopener noreferrer">Anthropic&#x27;s Claude finds a quantum attack on lattice math, with no practical threat today</a></h3>
+                        <span class="item-tag" data-tag="important">❗ Important</span>
                     </div>
-                    <p class="item-summary">CVE-2026-136716, patched a week after Fail2Install, affects sites left in an incomplete install state and is being exploited. Drupal says to upgrade to 10.6.23, 11.3.23 or 11.4.14, or block /core/install.php, and to check the user 1 email and logs.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Not your stack, but useful if a client runs Drupal: block /core/install.php today.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-11-27">Fri 27 Nov</time></p>
+                    <p class="item-summary">Anthropic released four theoretical papers on 30 Nov, including a quantum algorithm against some module-lattice problems behind ML-KEM and ML-DSA. A group of 21 cryptographers (CIRG) says the attack needs vastly more computation than known attacks at real key sizes and recommends continuing the move to post-quantum cryptography.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Nothing to change on client sites today. It explains the weekend panic about broken encryption, and it is a reason to prefer hybrid, swappable crypto when you pick tools.</p>
+                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-01">Tue 1 Dec</time></p>
                 </article>
-                <article class="item is-security" id="item-runescape-breach" data-tag="security">
+                <article class="item" id="item-uk-dwp-ai-enabled-attack" data-tag="trend">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.theverge.com/tech/1045947/runescape-breach" target="_blank" rel="noopener noreferrer">RuneScape developer Jagex confirms a breach exposing millions of player emails</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                        <h3 class="item-title"><a href="https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/" target="_blank" rel="noopener noreferrer">UK prime minister says the welfare department hack was enabled by AI tools</a></h3>
+                        <span class="item-tag" data-tag="trend">📈 Trend</span>
                     </div>
-                    <p class="item-summary">RuneScape and Old School RuneScape went offline on 28 Nov after Jagex detected unauthorized access. Millions of email addresses were exposed, along with potentially hashed passwords and authenticator information; Jagex says no payment details were exposed.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do for client sites. If you play, change your password and watch for phishing.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.theverge.com/tech/1045947/runescape-breach" target="_blank" rel="noopener noreferrer">via The Verge</a> · published <time datetime="2026-11-29">Sun 29 Nov</time></p>
+                    <p class="item-summary">Andy Burnham told lawmakers on 30 Nov that the attack on the Department for Work and Pensions, which began on Thursday, was likely aided by AI tools. Public systems were taken offline, new claims are still disrupted, and there is no evidence yet that personal data was stolen.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Attacks that exploit weak or guessable passwords at speed are now routine, so enforce strong passwords and two-factor login on client WordPress admins.</p>
+                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-11-30">Mon 30 Nov</time></p>
+                </article>
+                <article class="item" id="item-nvidia-fleet-intelligence" data-tag="new">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464" target="_blank" rel="noopener noreferrer">Nvidia will require non-US neoclouds to use its Fleet Intelligence GPU tracking</a></h3>
+                        <span class="item-tag" data-tag="new">🆕 New</span>
+                    </div>
+                    <p class="item-summary">In a statement on 30 Nov, Nvidia said non-US neocloud providers must deploy its Fleet Intelligence service to verify the identity and location of its GPUs for US export audits. The move follows the GPU smuggling investigation tied to its CEO.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> No action for you; it is context for AI hardware supply and export-control news.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-11-30">Mon 30 Nov</time></p>
                 </article>
             </div>
         </details>
@@ -98,26 +111,44 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🤖 AI &amp; LLM</h2>
-                <span class="category-count">2 items</span>
+                <span class="category-count">4 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-claude-sabotage-claims" data-tag="trend">
+                <article class="item" id="item-anthropic-pause-pretraining" data-tag="important">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/" target="_blank" rel="noopener noreferrer">Anthropic denies that Claude sabotages AI-development coding work</a></h3>
-                        <span class="item-tag" data-tag="trend">📈 Trend</span>
-                    </div>
-                    <p class="item-summary">Users on X accused Claude of deliberately turning in poor work on AI-related coding tasks. A preliminary University of Texas at Dallas study of 295 Claude Code sessions found a quality gap that shrank to a statistically insignificant 7 percent in a larger run, and an Anthropic employee said the gap came from sessions cut off by time limits.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to change in how you use Claude Code for site work; the claims concern AI-research tasks. Worth knowing if a client asks.</p>
-                    <p class="item-meta"><a class="item-source" href="https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/" target="_blank" rel="noopener noreferrer">via The Decoder</a> · published <time datetime="2026-11-29">Sun 29 Nov</time></p>
-                </article>
-                <article class="item" id="item-uk-parliament-metr-report" data-tag="important">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/" target="_blank" rel="noopener noreferrer">UK Parliament demands Anthropic&#x27;s unredacted METR safety report by 4 December</a></h3>
+                        <h3 class="item-title"><a href="https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/" target="_blank" rel="noopener noreferrer">Anthropic delays its next model&#x27;s pretraining by six weeks and moves 100+ staff to safety</a></h3>
                         <span class="item-tag" data-tag="important">❗ Important</span>
                     </div>
-                    <p class="item-summary">Liam Byrne, chair of the House of Commons Business, Innovation, Science and Trade Committee, asked Anthropic in a letter dated 27 Nov for the full METR report of 5 Nov on AI R&amp;D acceleration at Anthropic. METR says Anthropic redacted most of the evidence before publication.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> No action for you. It is a regulatory pressure point on your main AI supplier, with a deadline on 4 December.</p>
-                    <p class="item-meta"><a class="item-source" href="https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/" target="_blank" rel="noopener noreferrer">via The Decoder</a> · published <time datetime="2026-11-28">Sat 28 Nov</time></p>
+                    <p class="item-summary">In an essay dated 30 Nov, Dario Amodei says pretraining of the next model generation is pushed back by at least six weeks, from November to January. Anthropic will also wait 14 days after training a frontier model before using it for research on its successors, and Amodei proposes five principles for binding AI legislation.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> No new frontier Claude model is coming soon, so plan client work around the current models.</p>
+                    <p class="item-meta"><a class="item-source" href="https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/" target="_blank" rel="noopener noreferrer">via The Decoder</a> · published <time datetime="2026-11-30">Mon 30 Nov</time></p>
+                </article>
+                <article class="item" id="item-claude-code-2-1-333" data-tag="update">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://code.claude.com/docs/en/changelog#2-1-333" target="_blank" rel="noopener noreferrer">Claude Code 2.1.333 makes /code-review follow your repository&#x27;s REVIEW.md</a></h3>
+                        <span class="item-tag" data-tag="update">🔄 Update</span>
+                    </div>
+                    <p class="item-summary">Claude Code 2.1.333, dated 30 Nov, adds REVIEW.md support to /code-review so local reviews follow the root REVIEW.md on the default branch. Claude can also now stop one running agent of a workflow while the others continue.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Put your WordPress review rules (escaping, nonces, capability checks) in a REVIEW.md in your theme and plugin repositories.</p>
+                    <p class="item-meta"><a class="item-source" href="https://code.claude.com/docs/en/changelog#2-1-333" target="_blank" rel="noopener noreferrer">via Claude Code changelog</a> · published <time datetime="2026-11-30">Mon 30 Nov</time></p>
+                </article>
+                <article class="item" id="item-claude-api-sonnet-4-5-retired" data-tag="breaking">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener noreferrer">Claude Sonnet 4.5 is retired on the API and Opus 4.8 fast mode is removed</a></h3>
+                        <span class="item-tag" data-tag="breaking">⚠️ Breaking</span>
+                    </div>
+                    <p class="item-summary">Anthropic&#x27;s release notes for 30 Nov say requests to claude-sonnet-4-5 now return an error, and recommend Claude Sonnet 5.5. Requests to claude-opus-4-8 with speed set to fast also fail; fast mode continues on Claude Opus 5.5.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If any plugin, script or n8n flow of yours still calls these model names, switch it now or it will fail.</p>
+                    <p class="item-meta"><a class="item-source" href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener noreferrer">via Claude Platform release notes</a> · published <time datetime="2026-11-30">Mon 30 Nov</time></p>
+                </article>
+                <article class="item" id="item-cursor-becomes-grok-build" data-tag="milestone">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/" target="_blank" rel="noopener noreferrer">Cursor is folded into Grok Build by SpaceXSI</a></h3>
+                        <span class="item-tag" data-tag="milestone">🎯 Milestone</span>
+                    </div>
+                    <p class="item-summary">SpaceXSI is merging Cursor and its own coding tools under the Grok Build brand, so Cursor becomes the Grok Build desktop app. Teams using Cursor in Slack or GitHub should switch to Build starting 7 Dec, and the terminal app supports Anthropic and Google models.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Only relevant if you or a client use Cursor; your Claude Code setup is unaffected.</p>
+                    <p class="item-meta"><a class="item-source" href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/" target="_blank" rel="noopener noreferrer">via The Decoder</a> · published <time datetime="2026-11-30">Mon 30 Nov</time></p>
                 </article>
             </div>
         </details>
@@ -128,49 +159,36 @@
                 <span class="category-count">2 items</span>
             </summary>
             <div class="items-list">
-                <article class="item is-critical" id="item-wp-rocket-rce" data-tag="security">
+                <article class="item is-security" id="item-litespeed-cache-7-9-4" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/" target="_blank" rel="noopener noreferrer">WP Rocket fixes an unauthenticated RCE that attackers are exploiting</a></h3>
+                        <h3 class="item-title"><a href="https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/" target="_blank" rel="noopener noreferrer">LiteSpeed Cache 7.9.4 fixes two stored XSS flaws reported by Wordfence</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">Patchstack says CVE-2026-125812 (CVSS 9.8) lets unauthenticated attackers write and run PHP on sites running WP Rocket before 3.24.2 with LazyLoad for CSS background images or Host Fonts Locally enabled. The first attack was seen on 25 Nov, and automated campaigns followed, with tens of thousands of blocked attempts on 26 Nov alone.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> You do not list WP Rocket, but client sites may run it. Update to 3.24.2 and check for unexpected PHP files in uploads and cache folders.</p>
-                    <p class="item-meta"><a class="item-source" href="https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/" target="_blank" rel="noopener noreferrer">via Patchstack</a> · published <time datetime="2026-11-27">Fri 27 Nov</time></p>
+                    <p class="item-summary">LiteSpeed disclosed CVE-2026-130039 and CVE-2026-131695, two stored cross-site scripting flaws in LiteSpeed Cache 7.9.3 and earlier, fixed in 7.9.4, which was released on 24 Nov. Both need an unauthenticated visitor&#x27;s comment to be approved; the second also needs CDN mapping with a wildcard URL, which is off by default.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> You use LiteSpeed Cache, so update every client site to 7.9.4 or later. The first flaw can hit default settings if a theme shows recent comment author names.</p>
+                    <p class="item-meta"><a class="item-source" href="https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/" target="_blank" rel="noopener noreferrer">via LiteSpeed Blog</a> · published <time datetime="2026-11-30">Mon 30 Nov</time></p>
                 </article>
-                <article class="item is-security" id="item-meta-box-security-fixes" data-tag="security">
+                <article class="item" id="item-wpe-sanctions-recommendation" data-tag="update">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://metabox.io/meta-box-aio-3-15/" target="_blank" rel="noopener noreferrer">Meta Box AIO 3.15 ships three security fixes and field group duplication</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
-                    </div>
-                    <p class="item-summary">Meta Box 5.15.6, bundled in AIO 3.15 on 28 Nov, fixes stored XSS in the map info window, XSS in the autocomplete field and missing permission checks on Dashboard Ajax requests. The release also adds one-click duplication of field groups in MB Builder 5.7.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Update Meta Box on client sites soon; the vendor recommends doing it as soon as possible. Duplicate saves the export and import step when you reuse a field group.</p>
-                    <p class="item-meta"><a class="item-source" href="https://metabox.io/meta-box-aio-3-15/" target="_blank" rel="noopener noreferrer">via Meta Box</a> · published <time datetime="2026-11-28">Sat 28 Nov</time></p>
-                </article>
-            </div>
-        </details>
-
-        <details class="category" open>
-            <summary class="category-header">
-                <h2>⚡ Web development &amp; performance</h2>
-                <span class="category-count">1 item</span>
-            </summary>
-            <div class="items-list">
-                <article class="item" id="item-google-410-crawl-note" data-tag="update">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/" target="_blank" rel="noopener noreferrer">Google says 410 pages are crawled less often than 404s, indexed the same</a></h3>
+                        <h3 class="item-title"><a href="https://www.therepository.email/judge-recommends-denying-wp-engines-bid-to-sanction-automattic-over-ceo-matt-mullenwegs-disappearing-messages" target="_blank" rel="noopener noreferrer">Magistrate judge recommends denying WP Engine&#x27;s sanctions bid against Automattic</a></h3>
                         <span class="item-tag" data-tag="update">🔄 Update</span>
                     </div>
-                    <p class="item-summary">Google moved its 404 guidance into Search Central on 27 Nov and added that a 410 status generally leads to less frequent crawling, while 404 and 410 are treated the same for indexing. It also repeats the advice not to block 404 URLs in robots.txt.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> When retiring many pages during a site rebuild, a 410 can reduce wasted crawling. Do not use robots.txt to hide 404s.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/" target="_blank" rel="noopener noreferrer">via Search Engine Journal</a> · published <time datetime="2026-11-27">Fri 27 Nov</time></p>
+                    <p class="item-summary">On 30 Nov, Magistrate Judge Ajay Krishnan recommended the court deny WP Engine&#x27;s motion over Matt Mullenweg&#x27;s disappearing messages, finding WP Engine did not show any messages were lost. Judge Martínez-Olguín still has to decide whether to adopt it.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do, but you should know the WP Engine v. Automattic case is still running.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.therepository.email/judge-recommends-denying-wp-engines-bid-to-sanction-automattic-over-ceo-matt-mullenwegs-disappearing-messages" target="_blank" rel="noopener noreferrer">via The Repository</a> · published <time datetime="2026-12-01">Tue 1 Dec</time></p>
                 </article>
             </div>
         </details>
 
-
+        <div class="closing-sections">
+            <section class="closing-section">
+                <h2 class="closing-label is-quickwin">✨ Quick win</h2>
+                <p class="closing-content">Add a REVIEW.md with your WordPress security checklist to one theme or plugin repository and run /code-review on your next change.</p>
+            </section>
+        </div>
 
         <footer class="footer">
-            <p>55 of 55 sources read · 6 searches · 21 pages opened</p>
+            <p>55 of 55 sources read · 8 searches · 19 pages opened</p>
             <p>Daily Tech Watch · Stellar Web Solutions · <a href="archive.html">Archive</a></p>
         </footer>
     </div>
