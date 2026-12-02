@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-02",
+  "window": { "from": "2026-12-01T07:45+01:00", "to": "2026-12-02T07:45+01:00" },
+  "top": ["wp-cli-3-0-0", "docker-sandboxes-key-leak", "wordpress-7-2-rc4"],
+  "items": [
+    {
+      "id": "wp-cli-3-0-0",
+      "category": "wordpress",
+      "tag": "breaking",
+      "title": "WP-CLI 3.0.0 raises the PHP minimum to 7.2.24 and changes several defaults",
+      "summary": "WP-CLI 3.0.0 is the first major release since 2.0.0, with 99 contributors and 1,444 merged pull requests. It drops PHP 5.6 to 7.2.23, no longer forces an infinite memory_limit, skips Git, SVN or Mercurial-managed plugins and themes during updates, and deprecates `wp plugin status` and `wp theme status`. `wp cli update` now needs `--major` to cross a major version.",
+      "why": "Check the PHP version on any server where you run WP-CLI in scripts or deploys before running `wp cli update`. Replace `wp plugin status` with `wp plugin list` in your scripts.",
+      "url": "https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-0-release-notes/",
+      "source": "Make WordPress CLI",
+      "published": "2026-12-01",
+      "verified": "page"
+    },
+    {
+      "id": "docker-sandboxes-key-leak",
+      "category": "ai",
+      "tag": "security",
+      "title": "Docker Sandboxes flaw lets an updated agent kit send your real API keys to an attacker",
+      "summary": "Endor Labs found that Docker Sandboxes, which runs AI coding agents in isolated VMs, never checked the domains a developer approved for a third-party kit. After one approval, a later kit update could route a real Anthropic, OpenAI or GitHub key to a server of the attacker's choosing. Docker fixed it in version 0.55.0 (CVE-2026-136998); no attacks have been reported.",
+      "why": "Only relevant if you run agents in Docker Sandboxes with third-party kits. If so, update to 0.55.0 and rotate keys behind any third-party kit that changed after you approved it.",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "source": "The Hacker News",
+      "published": "2026-12-01",
+      "verified": "page"
+    },
+    {
+      "id": "wordpress-7-2-rc4",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "WordPress 7.2 Release Candidate 4 is out, final release still set for 8 December",
+      "summary": "RC4 fixes Rich Text undo, iOS cursor positioning, block highlighting and media previews, and restores default editor styles for classic themes. It also tightens permissions for Notes and reactions and fixes issues in the Abilities API and Entity Fields API.",
+      "why": "Test 7.2 on a staging copy of your Bricks and Gutenberg sites this week, ahead of the 8 December release.",
+      "url": "https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/",
+      "source": "WordPress News",
+      "published": "2026-12-01",
+      "verified": "page"
+    },
+    {
+      "id": "search-console-ai-clicks",
+      "category": "webdev",
+      "tag": "new",
+      "title": "Search Console now shows clicks and CTR from AI Overviews and AI Mode",
+      "summary": "Google now breaks out clicks and click-through rate from AI Overviews and AI Mode in Search Console, for sites worldwide. AI query groups are rolling out over the coming weeks, followed by an AI impression share figure. Google says 50% of sites with daily impressions in AI features see a higher CTR there than in Search overall.",
+      "why": "Add this view to your client SEO reports so you can show how much traffic comes from AI features.",
+      "url": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
+      "source": "Search Engine Journal",
+      "published": "2026-12-01",
+      "verified": "page"
+    },
+    {
+      "id": "managed-agents-bedrock",
+      "category": "ai",
+      "tag": "new",
+      "title": "Claude Managed Agents launches in beta on Amazon Bedrock",
+      "summary": "Anthropic announced on 1 Dec that Claude Managed Agents is in beta on Amazon Bedrock. AWS operates it and bills usage, and AWS IAM controls access.",
+      "why": "Nothing to do for your own work, but it is an option if a client already runs on AWS and wants Claude agents under its own billing and access rules.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Claude Platform release notes",
+      "published": "2026-12-01",
+      "verified": "page"
+    },
+    {
+      "id": "claude-apple-watch",
+      "category": "ai",
+      "tag": "new",
+      "title": "Anthropic launches a dedicated Claude app for Apple Watch",
+      "summary": "The app lets users talk to Claude by voice and is available on all plans, including free. It needs watchOS 26 and a paired iPhone with the latest Claude app, and Claude can access reminders, location and calendar.",
+      "why": "Nothing to do for your work, but you should know it exists if you use an Apple Watch.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch",
+      "published": "2026-12-01",
+      "verified": "page"
+    },
+    {
+      "id": "huang-congress-testimony",
+      "category": "wider",
+      "tag": "important",
+      "title": "Nvidia's Jensen Huang faces Congress over China chip exports",
+      "summary": "On 1 Dec, Huang was questioned behind closed doors by four House members about export-control compliance and his ties to a suspected Chinese spy. His prepared statement said he believes Nvidia complied with export laws. A public Senate Banking Committee hearing is planned for Thursday, according to The Verge.",
+      "why": "Nothing to do, but export rules on AI chips affect GPU supply and cloud AI pricing.",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "source": "The Verge",
+      "published": "2026-12-01",
+      "verified": "page"
+    },
+    {
+      "id": "amazon-ergo",
+      "category": "wider",
+      "tag": "new",
+      "title": "Amazon releases Ergo, its first open-weight model",
+      "summary": "Ergo is a 1.1 trillion-parameter open-weight model built for long-horizon agent tasks. Amazon says it can run on SGLang and vLLM, and serves more than 400 output tokens per second on Bedrock with Trainium3 chips. AWS pitches it as a US-made option that keeps enterprise prompts private.",
+      "why": "Nothing to do, but it is a new open-weight alternative that agencies could eventually use for client data they cannot send to a proprietary API.",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch",
+      "published": "2026-12-01",
+      "verified": "page"
+    },
+    {
+      "id": "whatsapp-ios-forced-update",
+      "category": "wider",
+      "tag": "security",
+      "title": "WhatsApp will force iPhone users on old iOS versions to update after website-based attacks",
+      "summary": "WhatsApp said on 1 Dec that malware can infect iPhones on older iOS versions just by visiting a malicious website. It will log out accounts showing signs of compromise and require an iOS update before sign-in, and will require updates from all users on vulnerable versions over the coming weeks. WhatsApp named the Coruna and DarkSword exploit kits as its main concern.",
+      "why": "Update your own iPhone, and tell clients who still use older iOS versions to do the same.",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "source": "The Hacker News",
+      "published": "2026-12-01",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-litespeed-cache",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.",
+      "status": "open",
+      "opened": "2026-12-01",
+      "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"
+    },
+    {
+      "id": "update-wp-rocket",
+      "title": "Update WP Rocket to 3.24.2 on every client site that uses it",
+      "detail": "Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked.",
+      "status": "open",
+      "opened": "2026-11-30",
+      "url": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/"
+    },
+    {
+      "id": "update-meta-box-5-15-6",
+      "title": "Update Meta Box to 5.15.6 on client sites",
+      "detail": "Fixes stored XSS, XSS and missing permission checks on Dashboard Ajax requests.",
+      "status": "open",
+      "opened": "2026-11-30",
+      "url": "https://metabox.io/meta-box-aio-3-15/"
+    },
+    {
+      "id": "ask-hosts-ghostscript",
+      "title": "Ask hosts to update Ghostscript to 10.08.0 or later",
+      "detail": "CVE-2026-125396 lets a crafted uploaded file run commands on servers that render uploads with Ghostscript.",
+      "status": "open",
+      "opened": "2026-11-23",
+      "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html"
+    }
+  ],
+  "run": { "sources_ok": 55, "sources_total": 55, "failed": [], "searches": 9, "pages_opened": 21 }
+}
