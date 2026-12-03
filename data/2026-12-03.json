@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-03",
+  "window": { "from": "2026-12-02T07:45+01:00", "to": "2026-12-03T07:46+01:00" },
+  "top": ["wp-rocket-attack-scale", "nsa-post-quantum", "aws-claude-on-prem"],
+  "items": [
+    {
+      "id": "wp-rocket-attack-scale",
+      "category": "wordpress",
+      "tag": "security",
+      "priority": "critical",
+      "title": "WP Rocket attacks hit tens of thousands of sites a day; planted PHP files survive the update",
+      "summary": "Patchstack saw the first exploitation of the WP Rocket flaw on 25 Nov and tens of thousands of blocked attempts on 26 Nov alone, per The Repository. The flaw affects versions 3.15 through 3.24.1 only when LazyLoad for CSS background images or Self-host Google Fonts is on; updating to 3.24.2 stops new attacks but does not remove files already planted.",
+      "why": "After updating, check wp-content/wp-rocket-config/, wp-content/uploads/ and wp-content/ for unexpected PHP files such as wp-media-*.php on every client site that ran a vulnerable version. If either setting was on, ask the host to look for signs of compromise.",
+      "url": "https://www.therepository.email/attackers-target-critical-wp-rocket-vulnerability-on-sites-that-havent-updated-to-3-24-2",
+      "source": "The Repository",
+      "published": "2026-12-02",
+      "verified": "page"
+    },
+    {
+      "id": "nsa-post-quantum",
+      "category": "wider",
+      "tag": "important",
+      "title": "NSA urges immediate move to post-quantum cryptography, backed by eight major tech firms",
+      "summary": "On 2 Dec the NSA told national security system owners and vendors to accelerate the transition to post-quantum cryptography, citing recent discoveries disclosed by frontier AI companies. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement supporting the US guidance.",
+      "why": "Nothing to patch today. Expect hosting, TLS and VPN vendors to announce post-quantum support, and be ready to answer clients who ask about it.",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "NSA",
+      "published": "2026-12-02",
+      "verified": "page"
+    },
+    {
+      "id": "aws-claude-on-prem",
+      "category": "ai",
+      "tag": "new",
+      "title": "AWS brings Claude into customers' own data centers for the first time",
+      "summary": "Announced at AWS re:Invent on 2 Dec, Claude will run on-premises through AWS AI Factories and Bedrock. TechCrunch reports that AWS's Nitro v7 isolates workloads so neither AWS nor Anthropic can access prompts, outputs or file uploads.",
+      "why": "This targets large regulated organisations, not agencies. It is useful context if a client asks whether Claude can be used without sending data to a vendor.",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch",
+      "published": "2026-12-02",
+      "verified": "page"
+    },
+    {
+      "id": "claude-code-2-1-335",
+      "category": "ai",
+      "tag": "update",
+      "title": "Claude Code 2.1.335 adds claude mcp add --web and cloud sessions loading repo skills",
+      "summary": "Released on 3 Dec, version 2.1.335 adds `claude mcp add --web` to register a remote MCP server as a claude.ai connector from the terminal on paid plans. Cloud sessions now load the plugins and mods in a repository's `.claude/skills`, and Tab completion covers /model, /effort and /mcp arguments.",
+      "why": "If you keep skills in a client repository, cloud sessions can now pick them up. A hook that reaches outside its plugin folder with ../ fails there, so check yours.",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-335",
+      "source": "Claude Code changelog",
+      "published": "2026-12-03",
+      "verified": "page"
+    },
+    {
+      "id": "bricks-2-5-rc",
+      "category": "wordpress",
+      "tag": "new",
+      "title": "Bricks 2.5 release candidate adds image optimisation in the media browser and component slots",
+      "summary": "Bricks 2.5 RC, dated 2 Dec, lets you optimise images before upload or in bulk from the media browser, adds slots to Components as blocks, and adds a %selector% keyword for Custom CSS. It also fixes a beta2 bug that could stop pages from saving, and the stable release is planned for next week or the week after.",
+      "why": "Test it on a staging site only, as Bricks asks. The built-in image optimisation could replace a separate plugin on some builds.",
+      "url": "https://bricksbuilder.io/release/bricks-2-5-rc/",
+      "source": "Bricks Builder",
+      "published": "2026-12-02",
+      "verified": "page"
+    },
+    {
+      "id": "openai-cursor-reversal",
+      "category": "wider",
+      "tag": "update",
+      "title": "OpenAI reverses its Cursor cutoff after a new deal with SpaceX",
+      "summary": "OpenAI said on 2 Dec it reached a new agreement with SpaceX that keeps its models available in Grok Build (formerly Cursor). It had said in August it would cut access from 12 Nov.",
+      "why": "If you or a client use Cursor with OpenAI models, nothing changes.",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch",
+      "published": "2026-12-03",
+      "verified": "page"
+    },
+    {
+      "id": "perplexity-ai-attacker",
+      "category": "wider",
+      "tag": "security",
+      "title": "Perplexity details a failed autonomous AI attack aimed at stealing cloud credentials",
+      "summary": "Perplexity says an AI agent built on the open-source Cairn tool probed its APIs for about two weeks from late October, peaking at about 48,000 requests in 13 minutes. Its controls blocked the attack, and it found evidence of breaches at two other companies.",
+      "why": "The agent used server-side request forgery against features that fetch external URLs. If your sites fetch remote URLs (importers, proxies, previews), validate and restrict them.",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "BleepingComputer",
+      "published": "2026-12-02",
+      "verified": "page"
+    },
+    {
+      "id": "nvidia-teter-testimony",
+      "category": "wider",
+      "tag": "update",
+      "title": "Nvidia's general counsel tells Congress things that contradict Jensen Huang's account",
+      "summary": "After Huang's 11-hour interview on 1 Dec, Tim Teter was questioned for about nine hours on 2 Dec. Committee leaders Brian Mast and Gregory Meeks said parts of his testimony appeared to contradict Huang's, per The Verge.",
+      "why": "Nothing to do. This is the next step in a story that has been running for a week.",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "source": "The Verge",
+      "published": "2026-12-03",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-litespeed-cache",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.",
+      "status": "open",
+      "opened": "2026-12-01",
+      "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"
+    },
+    {
+      "id": "update-wp-rocket",
+      "title": "Update WP Rocket to 3.24.2 and check for planted PHP files on client sites",
+      "detail": "Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked; the update does not remove files already planted.",
+      "status": "open",
+      "opened": "2026-11-30",
+      "url": "https://www.therepository.email/attackers-target-critical-wp-rocket-vulnerability-on-sites-that-havent-updated-to-3-24-2"
+    },
+    {
+      "id": "update-meta-box-5-15-6",
+      "title": "Update Meta Box to 5.15.6 on client sites",
+      "detail": "Fixes stored XSS, XSS and missing permission checks on Dashboard Ajax requests.",
+      "status": "open",
+      "opened": "2026-11-30",
+      "url": "https://metabox.io/meta-box-aio-3-15/"
+    },
+    {
+      "id": "ask-hosts-ghostscript",
+      "title": "Ask hosts to update Ghostscript to 10.08.0 or later",
+      "detail": "CVE-2026-125396 lets a crafted uploaded file run commands on servers that render uploads with Ghostscript.",
+      "status": "open",
+      "opened": "2026-11-23",
+      "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html"
+    }
+  ],
+  "quick_win": "Run a search for wp-media-*.php across wp-content on every site that had WP Rocket 3.15 to 3.24.1 installed.",
+  "run": { "sources_ok": 55, "sources_total": 55, "failed": [], "searches": 9, "pages_opened": 20 }
+}
