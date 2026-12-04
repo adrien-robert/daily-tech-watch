@@ -1,0 +1,104 @@
+{
+  "week": "2026-W49",
+  "from": "2026-11-30",
+  "to": "2026-12-04",
+  "summary": "Plugin security dominated the week: an exploited WP Rocket flaw, two LiteSpeed Cache fixes and Meta Box fixes all need updates on client sites. In the wider industry, an AI-found attack on lattice cryptography led the NSA and Cloudflare to speed up their post-quantum plans. WordPress 7.2 is on track for 8 December.",
+  "stories": [
+    {
+      "id": "plugin-patching-week",
+      "title": "A plugin patching week: WP Rocket under attack, LiteSpeed Cache and Meta Box fixed",
+      "what": "On 30 Nov Patchstack and BleepingComputer reported that attackers were exploiting CVE-2026-125812, an unauthenticated PHP-execution flaw in WP Rocket, with the first attempt seen on 25 Nov. The same day Meta Box AIO 3.15 shipped three security fixes, and on 1 Dec LiteSpeed disclosed two stored XSS flaws fixed in LiteSpeed Cache 7.9.4. On 3 Dec the WP Rocket story grew: updating stops new attacks but does not remove PHP files already planted.",
+      "now": "As of 4 Dec, BleepingComputer's report says WP Media released the fix on 19 Nov, that 3.24.2 or later is the fixed version, and that sites unable to update can switch off LazyLoad for CSS background images and the font hosting option. The vendor also shared a helper plugin for people managing many sites.",
+      "now_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "why": "Update WP Rocket, LiteSpeed Cache and Meta Box on every client site, and on any site that ran a vulnerable WP Rocket, look for unexpected PHP files after updating.",
+      "items": ["2026-11-30/wp-rocket-rce", "2026-11-30/meta-box-security-fixes", "2026-12-01/litespeed-cache-7-9-4", "2026-12-03/wp-rocket-attack-scale"]
+    },
+    {
+      "id": "post-quantum-acceleration",
+      "title": "AI-found cryptography results push the NSA and Cloudflare to speed up post-quantum plans",
+      "what": "On 30 Nov Anthropic published theoretical papers, including a quantum attack on some module-lattice problems, which cryptographers judged far from practical. On 2 Dec the NSA urged an immediate move to post-quantum cryptography, with eight large tech firms backing the statement.",
+      "now": "On 3 Dec Cloudflare brought its target for being fully post-quantum forward from 2029 to 2027, and says 73% of human connections to its network already use post-quantum encryption. Traffic to sites behind Cloudflare is protected by default on the visitor side.",
+      "now_url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "why": "Nothing to patch on client sites. If sites sit behind Cloudflare, visitor traffic is already covered, and clients asking about quantum risk can be given that answer.",
+      "items": ["2026-12-01/anthropic-lattice-results", "2026-12-03/nsa-post-quantum"]
+    },
+    {
+      "id": "wordpress-7-2-and-tools",
+      "title": "WordPress 7.2 nears release, with Bricks 2.5 and WP-CLI 3.0 changes alongside",
+      "what": "WordPress 7.2 reached RC4 on 1 Dec, with fixes to the editor, permissions and the Abilities API. On 1 Dec WP-CLI 3.0.0 raised its PHP minimum and changed several defaults, and on 2 Dec Bricks published a 2.5 release candidate with image optimisation in the media browser and component slots.",
+      "now": "As of 4 Dec the WordPress News page still lists RC4 as the latest release and the RC4 post still gives 8 December 2026 as the release date.",
+      "now_url": "https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/",
+      "why": "Test 7.2 and the Bricks 2.5 RC on a staging copy this week, and check the PHP version on servers where scripts call WP-CLI before updating it.",
+      "items": ["2026-12-02/wordpress-7-2-rc4", "2026-12-02/wp-cli-3-0-0", "2026-12-03/bricks-2-5-rc"]
+    },
+    {
+      "id": "claude-api-changes",
+      "title": "Claude API: Sonnet 4.5 retired, Opus 4.5 next, and a pause on the next model",
+      "what": "On 30 Nov Anthropic retired Claude Sonnet 4.5 on the API and removed fast mode for Opus 4.8. The same day Dario Amodei said pretraining of the next model generation would slip by at least six weeks.",
+      "now": "As of 4 Dec Anthropic's deprecations page also lists Claude Opus 4.5 for retirement on 22 January 2027, with claude-opus-5-5 as the recommended replacement.",
+      "now_url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "why": "Search your plugins, scripts and automations for claude-sonnet-4-5 and claude-opus-4-5 and move them to current models before they fail.",
+      "items": ["2026-12-01/claude-api-sonnet-4-5-retired", "2026-12-01/anthropic-pause-pretraining"]
+    }
+  ],
+  "actions": [
+    {
+      "title": "Update WP Rocket to 3.24.2 or later and check for planted PHP files",
+      "detail": "Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked; updating does not remove files already planted.",
+      "opened": "2026-11-30",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+    },
+    {
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.",
+      "opened": "2026-12-01",
+      "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"
+    },
+    {
+      "title": "Update Meta Box to 5.15.6 on client sites",
+      "detail": "Fixes stored XSS, XSS and missing permission checks on Dashboard Ajax requests.",
+      "opened": "2026-11-30",
+      "url": "https://metabox.io/meta-box-aio-3-15/"
+    },
+    {
+      "title": "Move anything still calling claude-sonnet-4-5 to a current model",
+      "detail": "Requests to Claude Sonnet 4.5 now return an error on the API; Anthropic recommends Claude Sonnet 5.5.",
+      "opened": "2026-12-01",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    {
+      "title": "Ask hosts to update Ghostscript to 10.08.0 or later",
+      "detail": "CVE-2026-125396 lets a crafted uploaded file run commands on servers that render uploads with Ghostscript; no attacks reported.",
+      "opened": "2026-11-30",
+      "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html"
+    }
+  ],
+  "missed": [],
+  "ahead": [
+    {
+      "date": "2026-12-08",
+      "title": "WordPress 7.2 release",
+      "detail": "Final release date given in the RC4 announcement.",
+      "url": "https://wordpress.org/news/2026/12/wordpress-7-2-release-candidate-4/"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "PHP 8.2 security support ends",
+      "detail": "PHP 8.4 active support also ends on this date.",
+      "url": "https://www.php.net/supported-versions.php"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Claude Opus 4.5 retires on the Claude API",
+      "detail": "Anthropic recommends claude-opus-5-5 as the replacement.",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    }
+  ],
+  "long_read": {
+    "title": "What to Make of the NSA Advisory",
+    "url": "https://words.filippo.io/nsa-advisory/",
+    "source": "Filippo Valsorda",
+    "why": "A cryptography engineer decodes what the NSA advisory implies, and ends with a simple rule for everyone else: make sure you can update things."
+  },
+  "run": { "searches": 3, "pages_opened": 13 }
+}
