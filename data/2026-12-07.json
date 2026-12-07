@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-07",
+  "window": { "from": "2026-12-03T07:46+01:00", "to": "2026-12-07T07:45+01:00" },
+  "top": ["extendthemes-supply-chain", "crypto-joint-statement", "chrome-p256-distrust"],
+  "items": [
+    {
+      "id": "extendthemes-supply-chain",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "Wordfence reports an active supply chain compromise at ExtendThemes",
+      "summary": "On 6 Dec, Théophile Bellintani notified the Wordfence Threat Response Team of an active supply chain compromise affecting ExtendThemes, a WordPress plugin and theme vendor. Wordfence's post title says the attack runs through poisoned notification feeds.",
+      "why": "Check whether any client site runs an ExtendThemes plugin or theme, and read the Wordfence post for affected products and cleanup steps before touching them.",
+      "url": "https://www.wordfence.com/blog/2026/12/extendthemes-supply-chain-compromise/",
+      "source": "Wordfence",
+      "published": "2026-12-06",
+      "verified": "feed"
+    },
+    {
+      "id": "crypto-joint-statement",
+      "category": "wider",
+      "tag": "important",
+      "title": "OpenAI and Anthropic say their models found weaknesses in internet cryptography",
+      "summary": "In a joint statement on 5 Dec, the two labs confirmed that researchers at each company separately found weaknesses in some cryptography used online while testing unreleased models. They say there is no immediate threat to the public, NIST's post-quantum standards are unaffected, and both will move to post-quantum cryptography in the first half of 2027.",
+      "why": "Nothing to patch today. It explains the NSA warning of 3 Dec and the Chrome change below, and gives you a reason to ask hosts about post-quantum support.",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05",
+      "verified": "page"
+    },
+    {
+      "id": "chrome-p256-distrust",
+      "category": "webdev",
+      "tag": "deadline",
+      "title": "Chrome will stop trusting ECDSA P-256 CA keys on 15 March 2027",
+      "summary": "Chrome will show a full-page warning for sites whose certificate chain includes a CA key using ECDSA P-256 after 15 Mar 2027. Ars Technica reports an estimated 27.5% of new TLS certificates issued in November were signed by issuing CAs using P-256 keys. Google asks CAs to move to new keys and recommends site operators enable hybrid ML-KEM key agreement.",
+      "why": "Certificate authorities, not you, must change keys, but ask your hosts and CDN whether their certificate chains are affected and whether X25519MLKEM768 is enabled.",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "source": "Ars Technica",
+      "published": "2026-12-04",
+      "verified": "page"
+    },
+    {
+      "id": "wp-7-2-rc5",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "WordPress 7.2 reaches Release Candidate 5, final release due 8 December",
+      "summary": "WordPress 7.2 RC5 was published on 4 Dec for testing. The post says the final release is scheduled for 8 Dec.",
+      "why": "Test your main client sites and plugin stack on a staging copy now, and hold automatic major updates on production until your key plugins confirm compatibility.",
+      "url": "https://make.wordpress.org/core/2026/12/04/wordpress-7-2-release-candidate-5/",
+      "source": "Make WordPress Core",
+      "published": "2026-12-04",
+      "verified": "page"
+    },
+    {
+      "id": "claude-code-2-1-337",
+      "category": "ai",
+      "tag": "update",
+      "title": "Claude Code 2.1.337 makes claude -p fail when auto mode cannot check an action",
+      "summary": "Released on 4 Dec, 2.1.337 changes `claude -p` and SDK runs to end with `is_error: true` and exit code 1 when auto mode could not check an action; `CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1` opts out. It also adds `/plugin install <git address>` to install a plugin from a git or owner/repo address.",
+      "why": "If you run `claude -p` in scripts or cron jobs, expect exit 1 where it used to pass silently, and check those jobs after updating.",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-337",
+      "source": "Claude Code changelog",
+      "published": "2026-12-04",
+      "verified": "page"
+    },
+    {
+      "id": "nvidia-late-10q",
+      "category": "wider",
+      "tag": "important",
+      "title": "Nvidia misses its 10-Q deadline and discloses material weaknesses in financial controls",
+      "summary": "In a late-filing notice on 4 Dec, Nvidia said its board is still investigating CEO Jensen Huang's relationship with a former executive at customer Megaspeed, and possible export-control violations. It also disclosed material weaknesses in internal control over financial reporting, according to TechCrunch.",
+      "why": "Nothing to do. It matters if client projects or hosting depend on Nvidia-based AI services or GPU supply.",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "published": "2026-12-05",
+      "verified": "page"
+    },
+    {
+      "id": "openai-revenue-flat",
+      "category": "wider",
+      "tag": "trend",
+      "title": "OpenAI's annualized revenue reportedly stalls around $50B",
+      "summary": "The Wall Street Journal reports OpenAI reached about $50 billion in annualized revenue at the end of November, largely unchanged from two months earlier, according to TechCrunch. OpenAI also admitted a billing mistake at the GPT-6.2 launch that discounted Astra and Sol usage.",
+      "why": "Nothing to do, but it is context for AI pricing and usage limits changing under the tools you use.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "published": "2026-12-05",
+      "verified": "page"
+    },
+    {
+      "id": "youtube-ai-music",
+      "category": "wider",
+      "tag": "update",
+      "title": "YouTube excludes fully AI-generated music from subscription payouts",
+      "summary": "YouTube said on 5 Dec that fully AI-generated tracks will no longer count toward subscription payouts, and it is extending likeness detection to singing voices. The Verge notes Tidal and Deezer have taken similar steps.",
+      "why": "Nothing to do. If clients use AI-generated music in video content, expect no revenue from it on YouTube.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "published": "2026-12-06",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {"id": "update-litespeed-cache", "title": "Update LiteSpeed Cache to 7.9.4 on every client site", "detail": "Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.", "status": "open", "opened": "2026-12-01", "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"},
+    {"id": "update-wp-rocket", "title": "Update WP Rocket to 3.24.2 and check for planted PHP files on client sites", "detail": "Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked; the update does not remove files already planted.", "status": "open", "opened": "2026-11-30", "url": "https://www.therepository.email/attackers-target-critical-wp-rocket-vulnerability-on-sites-that-havent-updated-to-3-24-2"},
+    {"id": "update-meta-box-5-15-6", "title": "Update Meta Box to 5.15.6 on client sites", "detail": "Fixes stored XSS, XSS and missing permission checks on Dashboard Ajax requests.", "status": "open", "opened": "2026-11-30", "url": "https://metabox.io/meta-box-aio-3-15/"}
+  ],
+  "run": { "sources_ok": 55, "sources_total": 55, "failed": [], "searches": 6, "pages_opened": 14 }
+}
