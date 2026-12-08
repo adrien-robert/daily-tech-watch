@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <meta name="color-scheme" content="dark">
-    <title>Daily Tech Watch · Thursday 3 December 2026</title>
-    <meta name="description" content="8 items. Top story: WP Rocket attacks hit tens of thousands of sites a day; planted PHP files survive the update">
+    <title>Daily Tech Watch · Tuesday 8 December 2026</title>
+    <meta name="description" content="12 items. Top story: Chrome will distrust certificate chains with a P-256 CA key from 15 March 2027">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📡%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,25 +21,24 @@
             <h1>Daily Tech Watch</h1>
             <div class="header-rule"></div>
             <div class="header-meta">
-                <span class="meta-date">Thursday 3 December 2026</span>
+                <span class="meta-date">Tuesday 8 December 2026</span>
                 <nav class="report-nav" aria-label="Other reports">
-                    <a href="2026-12-02-daily-tech-report.html" rel="prev">← Wed 2 Dec</a>
+                    <a href="2026-12-03-daily-tech-report.html" rel="prev">← Thu 3 Dec</a>
                     <a href="archive.html">Archive</a>
                 </nav>
             </div>
             <div class="stats-strip">
-                <span class="stat"><span class="stat-value">8</span>items</span>
-                <span class="stat is-critical"><span class="stat-value">1</span>critical</span>
-                <span class="stat">Covers Wed 2 Dec 07:45 → Thu 3 Dec 07:46</span>
+                <span class="stat"><span class="stat-value">12</span>items</span>
+                <span class="stat">Covers Fri 4 Dec 03:45 → Tue 8 Dec 07:45</span>
             </div>
         </header>
 
         <section class="panel" aria-labelledby="topTitle">
             <h2 class="panel-title" id="topTitle">Top stories</h2>
             <ol class="top-list">
-                <li><a href="#item-wp-rocket-attack-scale">WP Rocket attacks hit tens of thousands of sites a day; planted PHP files survive the update</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
-                <li><a href="#item-nsa-post-quantum">NSA urges immediate move to post-quantum cryptography, backed by eight major tech firms</a><span class="top-cat">🌍 Big in tech</span></li>
-                <li><a href="#item-aws-claude-on-prem">AWS brings Claude into customers&#x27; own data centers for the first time</a><span class="top-cat">🤖 AI &amp; LLM</span></li>
+                <li><a href="#item-chrome-p256-distrust">Chrome will distrust certificate chains with a P-256 CA key from 15 March 2027</a><span class="top-cat">⚡ Web development &amp; performance</span></li>
+                <li><a href="#item-openai-anthropic-crypto-statement">OpenAI and Anthropic say their models found weaknesses in cryptography used online</a><span class="top-cat">🌍 Big in tech</span></li>
+                <li><a href="#item-teamviewer-cvss-10">TeamViewer patches a CVSS 10.0 remote code execution chain in its clients</a><span class="top-cat">🌍 Big in tech</span></li>
             </ol>
         </section>
 
@@ -62,9 +61,9 @@
                     <p class="action-meta">Open since Mon 30 Nov · <a href="https://metabox.io/meta-box-aio-3-15/" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
                 <li>
-                    <div class="action-title">Ask hosts to update Ghostscript to 10.08.0 or later</div>
-                    <p class="action-detail">CVE-2026-125396 lets a crafted uploaded file run commands on servers that render uploads with Ghostscript.</p>
-                    <p class="action-meta">Open since Mon 23 Nov · <a href="https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html" target="_blank" rel="noopener noreferrer">details</a></p>
+                    <div class="action-title">Check client certificate chains for P-256 CA keys before 15 March 2027<span class="badge">New</span></div>
+                    <p class="action-detail">Chrome will warn on sites whose chain has an ECDSA P-256 CA key from that date.</p>
+                    <p class="action-meta">Raised today · <a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
             </ul>
         </section>
@@ -76,44 +75,53 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🌍 Big in tech</h2>
-                <span class="category-count">4 items</span>
+                <span class="category-count">5 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-nsa-post-quantum" data-tag="important">
+                <article class="item" id="item-openai-anthropic-crypto-statement" data-tag="important">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">NSA urges immediate move to post-quantum cryptography, backed by eight major tech firms</a></h3>
+                        <h3 class="item-title"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener noreferrer">OpenAI and Anthropic say their models found weaknesses in cryptography used online</a></h3>
                         <span class="item-tag" data-tag="important">❗ Important</span>
                     </div>
-                    <p class="item-summary">On 2 Dec the NSA told national security system owners and vendors to accelerate the transition to post-quantum cryptography, citing recent discoveries disclosed by frontier AI companies. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement supporting the US guidance.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to patch today. Expect hosting, TLS and VPN vendors to announce post-quantum support, and be ready to answer clients who ask about it.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">via NSA</a> · published <time datetime="2026-12-02">Wed 2 Dec</time></p>
+                    <p class="item-summary">In a joint statement on 5 Dec, the two labs say researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. They say NIST&#x27;s post-quantum standards are unaffected and that both will move their own systems to post-quantum cryptography in the first half of 2027.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> It explains why Chrome and others are changing certificate rules now. Nothing to do today, but expect more TLS and key-type changes in the coming months.</p>
+                    <p class="item-meta"><a class="item-source" href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener noreferrer">via OpenAI</a> · published <time datetime="2026-12-05">Sat 5 Dec</time></p>
                 </article>
-                <article class="item" id="item-openai-cursor-reversal" data-tag="update">
+                <article class="item is-security" id="item-teamviewer-cvss-10" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/" target="_blank" rel="noopener noreferrer">OpenAI reverses its Cursor cutoff after a new deal with SpaceX</a></h3>
-                        <span class="item-tag" data-tag="update">🔄 Update</span>
-                    </div>
-                    <p class="item-summary">OpenAI said on 2 Dec it reached a new agreement with SpaceX that keeps its models available in Grok Build (formerly Cursor). It had said in August it would cut access from 12 Nov.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> If you or a client use Cursor with OpenAI models, nothing changes.</p>
-                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-03">Thu 3 Dec</time></p>
-                </article>
-                <article class="item is-security" id="item-perplexity-ai-attacker" data-tag="security">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/" target="_blank" rel="noopener noreferrer">Perplexity details a failed autonomous AI attack aimed at stealing cloud credentials</a></h3>
+                        <h3 class="item-title"><a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank" rel="noopener noreferrer">TeamViewer patches a CVSS 10.0 remote code execution chain in its clients</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">Perplexity says an AI agent built on the open-source Cairn tool probed its APIs for about two weeks from late October, peaking at about 48,000 requests in 13 minutes. Its controls blocked the attack, and it found evidence of breaches at two other companies.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> The agent used server-side request forgery against features that fetch external URLs. If your sites fetch remote URLs (importers, proxies, previews), validate and restrict them.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-02">Wed 2 Dec</time></p>
+                    <p class="item-summary">TeamViewer&#x27;s bulletin TV-2026-1017 covers CVE-2026-125690, a vulnerability chain that could let an attacker run code over a network. Fixed desktop versions are 15.84.7; the company says there is no indication of exploitation and has limited new connections to unpatched devices.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If you or a client use TeamViewer for remote support, update every machine to 15.84.7 or later. Until then, unpatched devices only accept connections from partners they already know.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank" rel="noopener noreferrer">via TeamViewer</a> · published <time datetime="2026-12-07">Mon 7 Dec</time></p>
                 </article>
-                <article class="item" id="item-nvidia-teter-testimony" data-tag="update">
+                <article class="item" id="item-doordash-breach-273m" data-tag="important">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview" target="_blank" rel="noopener noreferrer">Nvidia&#x27;s general counsel tells Congress things that contradict Jensen Huang&#x27;s account</a></h3>
-                        <span class="item-tag" data-tag="update">🔄 Update</span>
+                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/" target="_blank" rel="noopener noreferrer">DoorDash breach exposed data of more than 273 million customers, Have I Been Pwned says</a></h3>
+                        <span class="item-tag" data-tag="important">❗ Important</span>
                     </div>
-                    <p class="item-summary">After Huang&#x27;s 11-hour interview on 1 Dec, Tim Teter was questioned for about nine hours on 2 Dec. Committee leaders Brian Mast and Gregory Meeks said parts of his testimony appeared to contradict Huang&#x27;s, per The Verge.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do. This is the next step in a story that has been running for a week.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview" target="_blank" rel="noopener noreferrer">via The Verge</a> · published <time datetime="2026-12-03">Thu 3 Dec</time></p>
+                    <p class="item-summary">Have I Been Pwned received a copy of data stolen in a November attack, with names, email addresses, phone numbers and delivery addresses. DoorDash says the attackers used AI tools to gain access and that it has patched the affected systems.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Nothing to patch. If clients run delivery or ordering sites, expect phishing built on this data and questions about GDPR notification duties.</p>
+                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-07">Mon 7 Dec</time></p>
+                </article>
+                <article class="item is-security" id="item-hashicorp-github-breach" data-tag="security">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/" target="_blank" rel="noopener noreferrer">HashiCorp GitHub bot accounts hijacked to steal release-signing keys</a></h3>
+                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                    </div>
+                    <p class="item-summary">Aikido says two HashiCorp bot accounts pushed credential-stealing workflows to 12 repositories on 5 Dec, including Vault, Packer and the Terraform AWS, Google and Azure providers. It found no malicious code in published releases, but advises not to trust new signed releases automatically.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If you use Terraform or Vault anywhere, pin current versions and hold off on automatic updates until HashiCorp comments.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-07">Mon 7 Dec</time></p>
+                </article>
+                <article class="item" id="item-tesla-spacex-merger-off" data-tag="milestone">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/" target="_blank" rel="noopener noreferrer">Tesla and SpaceX call off merger talks over valuation</a></h3>
+                        <span class="item-tag" data-tag="milestone">🎯 Milestone</span>
+                    </div>
+                    <p class="item-summary">Tesla said in a regulatory filing on 7 Dec that the two companies could not agree on terms, including valuation, and ended discussions. Tesla dissolved the special committee it set up in October.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Worth knowing; no effect on your work.</p>
+                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-07">Mon 7 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -124,23 +132,41 @@
                 <span class="category-count">2 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-aws-claude-on-prem" data-tag="new">
+                <article class="item" id="item-claude-code-2-1-339" data-tag="update">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener noreferrer">AWS brings Claude into customers&#x27; own data centers for the first time</a></h3>
-                        <span class="item-tag" data-tag="new">🆕 New</span>
-                    </div>
-                    <p class="item-summary">Announced at AWS re:Invent on 2 Dec, Claude will run on-premises through AWS AI Factories and Bedrock. TechCrunch reports that AWS&#x27;s Nitro v7 isolates workloads so neither AWS nor Anthropic can access prompts, outputs or file uploads.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> This targets large regulated organisations, not agencies. It is useful context if a client asks whether Claude can be used without sending data to a vendor.</p>
-                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-02">Wed 2 Dec</time></p>
-                </article>
-                <article class="item" id="item-claude-code-2-1-335" data-tag="update">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://code.claude.com/docs/en/changelog#2-1-335" target="_blank" rel="noopener noreferrer">Claude Code 2.1.335 adds claude mcp add --web and cloud sessions loading repo skills</a></h3>
+                        <h3 class="item-title"><a href="https://code.claude.com/docs/en/changelog#2-1-339" target="_blank" rel="noopener noreferrer">Claude Code 2.1.339 warns that auto mode&#x27;s built-in safety check is ending</a></h3>
                         <span class="item-tag" data-tag="update">🔄 Update</span>
                     </div>
-                    <p class="item-summary">Released on 3 Dec, version 2.1.335 adds <code>claude mcp add --web</code> to register a remote MCP server as a claude.ai connector from the terminal on paid plans. Cloud sessions now load the plugins and mods in a repository&#x27;s <code>.claude/skills</code>, and Tab completion covers /model, /effort and /mcp arguments.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> If you keep skills in a client repository, cloud sessions can now pick them up. A hook that reaches outside its plugin folder with ../ fails there, so check yours.</p>
-                    <p class="item-meta"><a class="item-source" href="https://code.claude.com/docs/en/changelog#2-1-335" target="_blank" rel="noopener noreferrer">via Claude Code changelog</a> · published <time datetime="2026-12-03">Thu 3 Dec</time></p>
+                    <p class="item-summary">Released on 7 Dec, 2.1.339 adds warnings in sessions connecting to Anthropic directly or through a gateway, and one about hooks that edit tool input once the check ends. It also makes Remote Control ask in the terminal before turning on by default.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If you use auto mode or hooks that rewrite tool input, read the warnings after updating and check that your setup still behaves as expected.</p>
+                    <p class="item-meta"><a class="item-source" href="https://code.claude.com/docs/en/changelog#2-1-339" target="_blank" rel="noopener noreferrer">via Claude Code changelog</a> · published <time datetime="2026-12-07">Mon 7 Dec</time></p>
+                </article>
+                <article class="item" id="item-gemini-api-price-doubling" data-tag="update">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004" target="_blank" rel="noopener noreferrer">Google doubles Gemini 4 Carbon and Argon API prices as launch discounts end</a></h3>
+                        <span class="item-tag" data-tag="update">🔄 Update</span>
+                    </div>
+                    <p class="item-summary">Standard rates for both models are now $4 per million input tokens and $20 per million output tokens, up from $2 and $10. Gemini 3.8 Flash follows on 1 Jan 2027, and Argon requests are redirected to Carbon from 15 Dec. Google says these are the scheduled end of 50 percent introductory discounts.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If a client tool or workflow calls these Gemini models, recheck its monthly cost and the fallback model before 15 Dec.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-07">Mon 7 Dec</time></p>
+                </article>
+            </div>
+        </details>
+
+        <details class="category" open>
+            <summary class="category-header">
+                <h2>🔧 Claude Code × WordPress</h2>
+                <span class="category-count">1 item</span>
+            </summary>
+            <div class="items-list">
+                <article class="item" id="item-wordpress-ai-1-6-0" data-tag="tool">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://make.wordpress.org/ai/2026/12/08/whats-new-in-ai-1-6-0/" target="_blank" rel="noopener noreferrer">WordPress AI plugin 1.6.0 adds an AI Workspace chat and Content Gap Suggestions</a></h3>
+                        <span class="item-tag" data-tag="tool">🔧 Tool</span>
+                    </div>
+                    <p class="item-summary">Released on 7 Dec, AI 1.6.0 adds a conversational AI Workspace that shows a proposal and asks for approval before changing the site. It also adds Content Gap Suggestions from search terms, natural-language admin navigation and embedding-based content classification.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> It is the official plugin that sits beside the Abilities API. Try it on a staging site to see how WordPress itself approaches agent-style site changes before you lean on third-party MCP tools.</p>
+                    <p class="item-meta"><a class="item-source" href="https://make.wordpress.org/ai/2026/12/08/whats-new-in-ai-1-6-0/" target="_blank" rel="noopener noreferrer">via Make WordPress AI</a> · published <time datetime="2026-12-08">Tue 8 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -151,23 +177,59 @@
                 <span class="category-count">2 items</span>
             </summary>
             <div class="items-list">
-                <article class="item is-critical" id="item-wp-rocket-attack-scale" data-tag="security">
+                <article class="item" id="item-wordpress-7-2-final-today" data-tag="new">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.therepository.email/attackers-target-critical-wp-rocket-vulnerability-on-sites-that-havent-updated-to-3-24-2" target="_blank" rel="noopener noreferrer">WP Rocket attacks hit tens of thousands of sites a day; planted PHP files survive the update</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
-                    </div>
-                    <p class="item-summary">Patchstack saw the first exploitation of the WP Rocket flaw on 25 Nov and tens of thousands of blocked attempts on 26 Nov alone, per The Repository. The flaw affects versions 3.15 through 3.24.1 only when LazyLoad for CSS background images or Self-host Google Fonts is on; updating to 3.24.2 stops new attacks but does not remove files already planted.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> After updating, check wp-content/wp-rocket-config/, wp-content/uploads/ and wp-content/ for unexpected PHP files such as wp-media-*.php on every client site that ran a vulnerable version. If either setting was on, ask the host to look for signs of compromise.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.therepository.email/attackers-target-critical-wp-rocket-vulnerability-on-sites-that-havent-updated-to-3-24-2" target="_blank" rel="noopener noreferrer">via The Repository</a> · published <time datetime="2026-12-02">Wed 2 Dec</time></p>
-                </article>
-                <article class="item" id="item-bricks-2-5-rc" data-tag="new">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://bricksbuilder.io/release/bricks-2-5-rc/" target="_blank" rel="noopener noreferrer">Bricks 2.5 release candidate adds image optimisation in the media browser and component slots</a></h3>
+                        <h3 class="item-title"><a href="https://make.wordpress.org/core/2026/12/07/wordpress-7-2-release-day-process/" target="_blank" rel="noopener noreferrer">WordPress 7.2 RC6 is out and the final release is planned for 8 December</a></h3>
                         <span class="item-tag" data-tag="new">🆕 New</span>
                     </div>
-                    <p class="item-summary">Bricks 2.5 RC, dated 2 Dec, lets you optimise images before upload or in bulk from the media browser, adds slots to Components as blocks, and adds a %selector% keyword for Custom CSS. It also fixes a beta2 bug that could stop pages from saving, and the stable release is planned for next week or the week after.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Test it on a staging site only, as Bricks asks. The built-in image optimisation could replace a separate plugin on some builds.</p>
-                    <p class="item-meta"><a class="item-source" href="https://bricksbuilder.io/release/bricks-2-5-rc/" target="_blank" rel="noopener noreferrer">via Bricks Builder</a> · published <time datetime="2026-12-02">Wed 2 Dec</time></p>
+                    <p class="item-summary">The core team released RC6 on 7 Dec and froze the code until the general release, with the release party planned for 8 Dec at 15:00 UTC. A critical bug found in the freeze would trigger another release candidate, otherwise it is targeted for 7.2.1.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Test your key client sites on a staging copy before updating production, especially Bricks, ACF and WPML sites, and wait for plugin compatibility notes.</p>
+                    <p class="item-meta"><a class="item-source" href="https://make.wordpress.org/core/2026/12/07/wordpress-7-2-release-day-process/" target="_blank" rel="noopener noreferrer">via Make WordPress Core</a> · published <time datetime="2026-12-07">Mon 7 Dec</time></p>
+                </article>
+                <article class="item is-security" id="item-linux-tcp-port-hijack" data-tag="security">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener noreferrer">Linux kernel flaw lets unprivileged users hijack TCP ports, fixed in stable kernels</a></h3>
+                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                    </div>
+                    <p class="item-summary">CVE-2026-143532, rated CVSS 7.8, affects kernels from 4.11 to 7.4-rc3 in any configuration. Fixes are in stable releases 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8; the reporter says no general mitigation exists.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> It needs local access, so it matters mostly on shared or multi-tenant hosting. Ask your hosts whether they have rolled out the patched kernels.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" rel="noopener noreferrer">via oss-security</a> · published <time datetime="2026-12-07">Mon 7 Dec</time></p>
+                </article>
+            </div>
+        </details>
+
+        <details class="category" open>
+            <summary class="category-header">
+                <h2>⚡ Web development &amp; performance</h2>
+                <span class="category-count">1 item</span>
+            </summary>
+            <div class="items-list">
+                <article class="item" id="item-chrome-p256-distrust" data-tag="deadline">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" target="_blank" rel="noopener noreferrer">Chrome will distrust certificate chains with a P-256 CA key from 15 March 2027</a></h3>
+                        <span class="item-tag" data-tag="deadline">⏰ Deadline</span>
+                    </div>
+                    <p class="item-summary">Google announced that from 15 March 2027 Chrome will show a full-page warning for sites whose certificate chain relies on a CA key using ECDSA P-256. The trigger is the CA key in the chain, not the site&#x27;s own key. Google Trust Services says it already made certificates chaining to GTS R1 its default issuance.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Check the full certificate chain of each client site, including those behind a CDN or using a free CA, and reissue under a chain without a P-256 CA key before the deadline. Ask your host which CA they use.</p>
+                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-05">Sat 5 Dec</time></p>
+                </article>
+            </div>
+        </details>
+
+        <details class="category" open>
+            <summary class="category-header">
+                <h2>💼 Agency business &amp; France</h2>
+                <span class="category-count">1 item</span>
+            </summary>
+            <div class="items-list">
+                <article class="item" id="item-tva-regime-simplifie-2027" data-tag="deadline">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://entreprendre.service-public.gouv.fr/actualites/A19171" target="_blank" rel="noopener noreferrer">France abolishes the simplified VAT regime on 1 January 2027</a></h3>
+                        <span class="item-tag" data-tag="deadline">⏰ Deadline</span>
+                    </div>
+                    <p class="item-summary">From 1 Jan 2027 companies in the simplified regime move automatically to the normal real regime, with CA3 returns, quarterly below 1 M€ of turnover and monthly above. Service-Public says no step is needed and that e-invoicing data transmission frequencies follow the new regime.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Check with your accountant whether the EURL is in the simplified regime and what the first CA3 return in 2027 will look like.</p>
+                    <p class="item-meta"><a class="item-source" href="https://entreprendre.service-public.gouv.fr/actualites/A19171" target="_blank" rel="noopener noreferrer">via Service-Public Entreprendre</a> · published <time datetime="2026-12-03">Thu 3 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -175,12 +237,12 @@
         <div class="closing-sections">
             <section class="closing-section">
                 <h2 class="closing-label is-quickwin">✨ Quick win</h2>
-                <p class="closing-content">Run a search for wp-media-*.php across wp-content on every site that had WP Rocket 3.15 to 3.24.1 installed.</p>
+                <p class="closing-content">Run an SSL test on your own agency site and two client sites, and note which CA and intermediate each chain uses.</p>
             </section>
         </div>
 
         <footer class="footer">
-            <p>55 of 55 sources read · 9 searches · 20 pages opened</p>
+            <p>55 of 55 sources read · 12 searches · 24 pages opened</p>
             <p>Daily Tech Watch · Stellar Web Solutions · <a href="archive.html">Archive</a></p>
         </footer>
     </div>

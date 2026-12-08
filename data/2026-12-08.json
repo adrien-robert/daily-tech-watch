@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-08",
+  "window": { "from": "2026-12-04T03:45+01:00", "to": "2026-12-08T07:45+01:00" },
+  "top": ["chrome-p256-distrust", "openai-anthropic-crypto-statement", "teamviewer-cvss-10"],
+  "items": [
+    {
+      "id": "chrome-p256-distrust",
+      "category": "webdev",
+      "tag": "deadline",
+      "title": "Chrome will distrust certificate chains with a P-256 CA key from 15 March 2027",
+      "summary": "Google announced that from 15 March 2027 Chrome will show a full-page warning for sites whose certificate chain relies on a CA key using ECDSA P-256. The trigger is the CA key in the chain, not the site's own key. Google Trust Services says it already made certificates chaining to GTS R1 its default issuance.",
+      "why": "Check the full certificate chain of each client site, including those behind a CDN or using a free CA, and reissue under a chain without a P-256 CA key before the deadline. Ask your host which CA they use.",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05",
+      "verified": "page"
+    },
+    {
+      "id": "openai-anthropic-crypto-statement",
+      "category": "wider",
+      "tag": "important",
+      "title": "OpenAI and Anthropic say their models found weaknesses in cryptography used online",
+      "summary": "In a joint statement on 5 Dec, the two labs say researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. They say NIST's post-quantum standards are unaffected and that both will move their own systems to post-quantum cryptography in the first half of 2027.",
+      "why": "It explains why Chrome and others are changing certificate rules now. Nothing to do today, but expect more TLS and key-type changes in the coming months.",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "source": "OpenAI",
+      "published": "2026-12-05",
+      "verified": "page"
+    },
+    {
+      "id": "teamviewer-cvss-10",
+      "category": "wider",
+      "tag": "security",
+      "title": "TeamViewer patches a CVSS 10.0 remote code execution chain in its clients",
+      "summary": "TeamViewer's bulletin TV-2026-1017 covers CVE-2026-125690, a vulnerability chain that could let an attacker run code over a network. Fixed desktop versions are 15.84.7; the company says there is no indication of exploitation and has limited new connections to unpatched devices.",
+      "why": "If you or a client use TeamViewer for remote support, update every machine to 15.84.7 or later. Until then, unpatched devices only accept connections from partners they already know.",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source": "TeamViewer",
+      "published": "2026-12-07",
+      "verified": "page"
+    },
+    {
+      "id": "doordash-breach-273m",
+      "category": "wider",
+      "tag": "important",
+      "title": "DoorDash breach exposed data of more than 273 million customers, Have I Been Pwned says",
+      "summary": "Have I Been Pwned received a copy of data stolen in a November attack, with names, email addresses, phone numbers and delivery addresses. DoorDash says the attackers used AI tools to gain access and that it has patched the affected systems.",
+      "why": "Nothing to patch. If clients run delivery or ordering sites, expect phishing built on this data and questions about GDPR notification duties.",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "source": "TechCrunch",
+      "published": "2026-12-07",
+      "verified": "page"
+    },
+    {
+      "id": "hashicorp-github-breach",
+      "category": "wider",
+      "tag": "security",
+      "title": "HashiCorp GitHub bot accounts hijacked to steal release-signing keys",
+      "summary": "Aikido says two HashiCorp bot accounts pushed credential-stealing workflows to 12 repositories on 5 Dec, including Vault, Packer and the Terraform AWS, Google and Azure providers. It found no malicious code in published releases, but advises not to trust new signed releases automatically.",
+      "why": "If you use Terraform or Vault anywhere, pin current versions and hold off on automatic updates until HashiCorp comments.",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07",
+      "verified": "page"
+    },
+    {
+      "id": "tesla-spacex-merger-off",
+      "category": "wider",
+      "tag": "milestone",
+      "title": "Tesla and SpaceX call off merger talks over valuation",
+      "summary": "Tesla said in a regulatory filing on 7 Dec that the two companies could not agree on terms, including valuation, and ended discussions. Tesla dissolved the special committee it set up in October.",
+      "why": "Worth knowing; no effect on your work.",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch",
+      "published": "2026-12-07",
+      "verified": "page"
+    },
+    {
+      "id": "claude-code-2-1-339",
+      "category": "ai",
+      "tag": "update",
+      "title": "Claude Code 2.1.339 warns that auto mode's built-in safety check is ending",
+      "summary": "Released on 7 Dec, 2.1.339 adds warnings in sessions connecting to Anthropic directly or through a gateway, and one about hooks that edit tool input once the check ends. It also makes Remote Control ask in the terminal before turning on by default.",
+      "why": "If you use auto mode or hooks that rewrite tool input, read the warnings after updating and check that your setup still behaves as expected.",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-339",
+      "source": "Claude Code changelog",
+      "published": "2026-12-07",
+      "verified": "page"
+    },
+    {
+      "id": "gemini-api-price-doubling",
+      "category": "ai",
+      "tag": "update",
+      "title": "Google doubles Gemini 4 Carbon and Argon API prices as launch discounts end",
+      "summary": "Standard rates for both models are now $4 per million input tokens and $20 per million output tokens, up from $2 and $10. Gemini 3.8 Flash follows on 1 Jan 2027, and Argon requests are redirected to Carbon from 15 Dec. Google says these are the scheduled end of 50 percent introductory discounts.",
+      "why": "If a client tool or workflow calls these Gemini models, recheck its monthly cost and the fallback model before 15 Dec.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+      "source": "The Register",
+      "published": "2026-12-07",
+      "verified": "page"
+    },
+    {
+      "id": "wordpress-7-2-final-today",
+      "category": "wordpress",
+      "tag": "new",
+      "title": "WordPress 7.2 RC6 is out and the final release is planned for 8 December",
+      "summary": "The core team released RC6 on 7 Dec and froze the code until the general release, with the release party planned for 8 Dec at 15:00 UTC. A critical bug found in the freeze would trigger another release candidate, otherwise it is targeted for 7.2.1.",
+      "why": "Test your key client sites on a staging copy before updating production, especially Bricks, ACF and WPML sites, and wait for plugin compatibility notes.",
+      "url": "https://make.wordpress.org/core/2026/12/07/wordpress-7-2-release-day-process/",
+      "source": "Make WordPress Core",
+      "published": "2026-12-07",
+      "verified": "page"
+    },
+    {
+      "id": "linux-tcp-port-hijack",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "Linux kernel flaw lets unprivileged users hijack TCP ports, fixed in stable kernels",
+      "summary": "CVE-2026-143532, rated CVSS 7.8, affects kernels from 4.11 to 7.4-rc3 in any configuration. Fixes are in stable releases 6.1.194, 6.6.164, 6.12.121, 6.18.67 and 7.3.8; the reporter says no general mitigation exists.",
+      "why": "It needs local access, so it matters mostly on shared or multi-tenant hosting. Ask your hosts whether they have rolled out the patched kernels.",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "oss-security",
+      "published": "2026-12-07",
+      "verified": "page"
+    },
+    {
+      "id": "wordpress-ai-1-6-0",
+      "category": "claude-wp",
+      "tag": "tool",
+      "title": "WordPress AI plugin 1.6.0 adds an AI Workspace chat and Content Gap Suggestions",
+      "summary": "Released on 7 Dec, AI 1.6.0 adds a conversational AI Workspace that shows a proposal and asks for approval before changing the site. It also adds Content Gap Suggestions from search terms, natural-language admin navigation and embedding-based content classification.",
+      "why": "It is the official plugin that sits beside the Abilities API. Try it on a staging site to see how WordPress itself approaches agent-style site changes before you lean on third-party MCP tools.",
+      "url": "https://make.wordpress.org/ai/2026/12/08/whats-new-in-ai-1-6-0/",
+      "source": "Make WordPress AI",
+      "published": "2026-12-08",
+      "verified": "page"
+    },
+    {
+      "id": "tva-regime-simplifie-2027",
+      "category": "business",
+      "tag": "deadline",
+      "title": "France abolishes the simplified VAT regime on 1 January 2027",
+      "summary": "From 1 Jan 2027 companies in the simplified regime move automatically to the normal real regime, with CA3 returns, quarterly below 1 M€ of turnover and monthly above. Service-Public says no step is needed and that e-invoicing data transmission frequencies follow the new regime.",
+      "why": "Check with your accountant whether the EURL is in the simplified regime and what the first CA3 return in 2027 will look like.",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A19171",
+      "source": "Service-Public Entreprendre",
+      "published": "2026-12-03",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-litespeed-cache",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.",
+      "status": "open",
+      "opened": "2026-12-01",
+      "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"
+    },
+    {
+      "id": "update-wp-rocket",
+      "title": "Update WP Rocket to 3.24.2 and check for planted PHP files on client sites",
+      "detail": "Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked; the update does not remove files already planted.",
+      "status": "open",
+      "opened": "2026-11-30",
+      "url": "https://www.therepository.email/attackers-target-critical-wp-rocket-vulnerability-on-sites-that-havent-updated-to-3-24-2"
+    },
+    {
+      "id": "update-meta-box-5-15-6",
+      "title": "Update Meta Box to 5.15.6 on client sites",
+      "detail": "Fixes stored XSS, XSS and missing permission checks on Dashboard Ajax requests.",
+      "status": "open",
+      "opened": "2026-11-30",
+      "url": "https://metabox.io/meta-box-aio-3-15/"
+    },
+    {
+      "id": "check-p256-cert-chains",
+      "title": "Check client certificate chains for P-256 CA keys before 15 March 2027",
+      "detail": "Chrome will warn on sites whose chain has an ECDSA P-256 CA key from that date.",
+      "status": "new",
+      "opened": "2026-12-08",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    }
+  ],
+  "quick_win": "Run an SSL test on your own agency site and two client sites, and note which CA and intermediate each chain uses.",
+  "run": { "sources_ok": 55, "sources_total": 55, "failed": [], "searches": 12, "pages_opened": 24 }
+}
