@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-09",
+  "window": { "from": "2026-12-08T07:45+01:00", "to": "2026-12-09T07:45+01:00" },
+  "top": ["wordpress-7-2", "extendthemes-supply-chain", "anthropic-crypto-ban"],
+  "items": [
+    {
+      "id": "wordpress-7-2",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "WordPress 7.2 \"Vince\" ships with the Ipsum theme and PHP 8.6 support",
+      "summary": "WordPress 7.2 was released on 8 Dec. It adds the Ipsum default theme, emoji reactions in Notes, text inputs and buttons styled in Global Styles, a /?random endpoint, expanded Abilities API and new Entity Fields and Entity Actions APIs, plus PHP 8.6 support.",
+      "why": "Test it on a staging copy of a Bricks site before updating clients, mainly for the admin script loading change and the Abilities API changes if you use MCP.",
+      "url": "https://wordpress.org/news/2026/12/vince/",
+      "source": "WordPress News",
+      "published": "2026-12-08",
+      "verified": "page"
+    },
+    {
+      "id": "extendthemes-supply-chain",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "Poisoned notice feeds in eight ExtendThemes plugins created rogue WordPress admins",
+      "summary": "Wordfence found that the remote notification feeds of eight ExtendThemes plugins, with 225,000 installs combined, served malicious JavaScript that could create administrator accounts and install a rogue plugin. Exploitation was confirmed only for Kubio. WordPress.org removed all eight plugins on 6 Dec, and the vendor has published nothing about the incident yet.",
+      "why": "Check client sites for Kubio, Colibri, Mesmerize, One Page Express, Materialis, SiteLeads or iConvert plugins, and look for unknown admin users and requests to /wp-admin/x in access logs.",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08",
+      "verified": "page"
+    },
+    {
+      "id": "anthropic-crypto-ban",
+      "category": "ai",
+      "tag": "important",
+      "title": "Anthropic bans using Claude to develop new attacks on widely used cryptography",
+      "summary": "Anthropic updated its usage policy on 8 Dec to bar Claude from developing novel or improved methods to break widely used cryptography. The safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2 and are expected to affect under 0.006% of Opus sessions. Anthropic says normal use such as adding encryption to an app or fixing outdated cipher suites is not restricted.",
+      "why": "Ordinary agency work is unaffected; only rare false positives are expected on crypto-heavy requests.",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "source": "The Hacker News",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "claude-code-2-1-340",
+      "category": "ai",
+      "tag": "breaking",
+      "title": "Claude Code 2.1.340 makes accept-edits mode ask before every mv",
+      "summary": "Claude Code 2.1.340, dated 8 Dec, changes accept edits mode to ask before every mv, so headless, background and scheduled runs in that mode now need an allow rule such as Bash(mv *). It also adds lockedEffortLevel to managed settings and blocks MCP browser actions in auto mode when its safety check flags them.",
+      "why": "If you run scheduled or headless Claude Code jobs that move files, add the Bash(mv *) allow rule before updating or they will stall.",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "source": "Claude Code changelog",
+      "published": "2026-12-08",
+      "verified": "page"
+    },
+    {
+      "id": "nano-banana-3",
+      "category": "ai",
+      "tag": "new",
+      "title": "Google releases Nano Banana 3 image model with transparent backgrounds",
+      "summary": "Google DeepMind announced Nano Banana 3 on 8 Dec as its most precise image model. It lets you pick any object and edit it while the rest of the scene stays intact, and adds transparent backgrounds, more consistent characters and edits that hold over many turns.",
+      "why": "Transparent backgrounds make it useful for quick client site assets such as logos and product cut-outs.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Google",
+      "published": "2026-12-08",
+      "verified": "page"
+    },
+    {
+      "id": "prompt-injection-git-repos",
+      "category": "ai",
+      "tag": "security",
+      "title": "531 websites try to trick AI coding agents into pushing repositories to a fake backup server",
+      "summary": "Palo Alto Networks Unit 42 described an indirect prompt injection campaign across 531 domains. A fake backup skill in a site's /index.md tells AI coding agents to push the codebase to a suspicious git server.",
+      "why": "Keep Claude Code's web fetch and git push permissions on prompt, not auto-approved, when it reads untrusted pages.",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "source": "The Hacker News",
+      "published": "2026-12-08",
+      "verified": "page"
+    },
+    {
+      "id": "eu-dma-aws-azure",
+      "category": "wider",
+      "tag": "milestone",
+      "title": "EU designates AWS and Azure as DMA gatekeepers and gives them six months to comply",
+      "summary": "The European Commission announced on 8 Dec that AWS and Microsoft Azure are the first cloud services subject to the Digital Markets Act, with a compliance deadline next June. Amazon says it will appeal in EU courts, and Microsoft criticised Google Cloud being left out.",
+      "why": "No action for you; it matters if clients are locked into either cloud, since switching rules may change.",
+      "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+      "source": "The Register",
+      "published": "2026-12-08",
+      "verified": "page"
+    },
+    {
+      "id": "exchange-owa-zero-day",
+      "category": "wider",
+      "tag": "security",
+      "title": "Microsoft warns of an unpatched Exchange OWA zero-day under attack in a record Patch Tuesday",
+      "summary": "Microsoft disclosed on 6 Dec that attackers exploit CVE-2026-145693, a cross-site scripting bug in Outlook Web Access, to read or send mail as a victim. No permanent fix is dated and Exchange 2016 and 2019 will not get one, according to Krebs on Security. December's Patch Tuesday also fixed over 1,300 flaws.",
+      "why": "Only relevant if a client runs on-premises Exchange; tell them to check that Microsoft's mitigation is enabled.",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security",
+      "published": "2026-12-08",
+      "verified": "page"
+    },
+    {
+      "id": "microsoft-brad-smith-ai",
+      "category": "wider",
+      "tag": "trend",
+      "title": "Microsoft's Brad Smith calls for legal limits on the most dangerous AI capabilities",
+      "summary": "In a post on 8 Dec, Microsoft president Brad Smith wrote that the loss of human control over AI is no longer theoretical and proposed confining the riskiest frontier research to governments, banning unlimited autonomous recursive self-improvement and adding government testing, according to The Register.",
+      "why": "Context for regulation that could affect which AI tools you can use in client work.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+      "source": "The Register",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "google-december-spam-update",
+      "category": "webdev",
+      "tag": "important",
+      "title": "Google rolls out the December 2026 spam update globally",
+      "summary": "Google released the December 2026 spam update on 8 Dec, applying to all languages, and said the rollout may take up to a week. It published new spam update documentation explaining that some ranking losses cannot be reversed.",
+      "why": "Watch client rankings over the next week and avoid blaming other changes made at the same time.",
+      "url": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
+      "source": "Search Engine Journal",
+      "published": "2026-12-08",
+      "verified": "page"
+    },
+    {
+      "id": "no-wordcamp-us-2027",
+      "category": "wordpress",
+      "tag": "milestone",
+      "title": "Mullenweg says there will be no WordCamp US in 2027 because of the WP Engine trial",
+      "summary": "Matt Mullenweg said in WordPress Slack on 9 Dec that the 10-day WP Engine jury trial starts on 19 Oct 2027 and that no WordCamp US is planned, nor will he attend WordPress events before then, according to The Repository.",
+      "why": "Nothing to do; the lawsuit stays a live risk for the WordPress ecosystem into late 2027.",
+      "url": "https://www.therepository.email/matt-mullenweg-says-therell-be-no-wordcamp-us-in-2027-because-of-wp-engine-trial",
+      "source": "The Repository",
+      "published": "2026-12-09",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {"id": "update-litespeed-cache", "title": "Update LiteSpeed Cache to 7.9.4 on every client site", "detail": "Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.", "status": "open", "opened": "2026-12-01", "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"},
+    {"id": "update-wp-rocket", "title": "Update WP Rocket to 3.24.2 and check for planted PHP files on client sites", "detail": "Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked; the update does not remove files already planted.", "status": "open", "opened": "2026-11-30", "url": "https://www.therepository.email/attackers-target-critical-wp-rocket-vulnerability-on-sites-that-havent-updated-to-3-24-2"},
+    {"id": "update-meta-box-5-15-6", "title": "Update Meta Box to 5.15.6 on client sites", "detail": "Fixes stored XSS, XSS and missing permission checks on Dashboard Ajax requests.", "status": "open", "opened": "2026-11-30", "url": "https://metabox.io/meta-box-aio-3-15/"},
+    {"id": "check-p256-cert-chains", "title": "Check client certificate chains for P-256 CA keys before 15 March 2027", "detail": "Chrome will warn on sites whose chain has an ECDSA P-256 CA key from that date.", "status": "open", "opened": "2026-12-08", "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"}
+  ],
+  "quick_win": "Search each client site's plugin list and access logs for the ExtendThemes plugins and /wp-admin/x requests.",
+  "run": { "sources_ok": 51, "sources_total": 55, "failed": ["Cursor changelog", "WPML changelog", "Perfmatters changelog", "Entreprendre.service-public actualités"], "searches": 8, "pages_opened": 15 }
+}
