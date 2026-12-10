@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <meta name="color-scheme" content="dark">
-    <title>Daily Tech Watch · Wednesday 9 December 2026</title>
-    <meta name="description" content="11 items. Top story: WordPress 7.2 &quot;Vince&quot; ships with the Ipsum theme and PHP 8.6 support">
+    <title>Daily Tech Watch · Thursday 10 December 2026</title>
+    <meta name="description" content="12 items. Top story: ACF 6.8.13 ships a long list of security fixes for ACF and ACF PRO">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📡%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,30 +21,36 @@
             <h1>Daily Tech Watch</h1>
             <div class="header-rule"></div>
             <div class="header-meta">
-                <span class="meta-date">Wednesday 9 December 2026</span>
+                <span class="meta-date">Thursday 10 December 2026</span>
                 <nav class="report-nav" aria-label="Other reports">
-                    <a href="2026-12-08-daily-tech-report.html" rel="prev">← Tue 8 Dec</a>
+                    <a href="2026-12-09-daily-tech-report.html" rel="prev">← Wed 9 Dec</a>
                     <a href="archive.html">Archive</a>
                 </nav>
             </div>
             <div class="stats-strip">
-                <span class="stat"><span class="stat-value">11</span>items</span>
-                <span class="stat">Covers Tue 8 Dec 07:45 → Wed 9 Dec 07:45</span>
+                <span class="stat"><span class="stat-value">12</span>items</span>
+                <span class="stat is-critical"><span class="stat-value">1</span>critical</span>
+                <span class="stat">Covers Wed 9 Dec 07:45 → Thu 10 Dec 07:45</span>
             </div>
         </header>
 
         <section class="panel" aria-labelledby="topTitle">
             <h2 class="panel-title" id="topTitle">Top stories</h2>
             <ol class="top-list">
-                <li><a href="#item-wordpress-7-2">WordPress 7.2 &quot;Vince&quot; ships with the Ipsum theme and PHP 8.6 support</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
-                <li><a href="#item-extendthemes-supply-chain">Poisoned notice feeds in eight ExtendThemes plugins created rogue WordPress admins</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
-                <li><a href="#item-anthropic-crypto-ban">Anthropic bans using Claude to develop new attacks on widely used cryptography</a><span class="top-cat">🤖 AI &amp; LLM</span></li>
+                <li><a href="#item-acf-6-8-13-security">ACF 6.8.13 ships a long list of security fixes for ACF and ACF PRO</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
+                <li><a href="#item-nemesiis-exploited">NemesIIS flaw in IIS and .NET Framework hits 1,400+ organisations within 36 hours</a><span class="top-cat">🌍 Big in tech</span></li>
+                <li><a href="#item-bricks-2-5">Bricks 2.5 adds drafts, site versions and revisions for global data</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
             </ol>
         </section>
 
         <section class="panel panel-actions" aria-labelledby="actionsTitle">
             <h2 class="panel-title" id="actionsTitle">To do</h2>
             <ul class="action-list">
+                <li>
+                    <div class="action-title">Update ACF and ACF PRO to 6.8.13 on every client site<span class="badge">New</span></div>
+                    <p class="action-detail">The release fixes several security issues, and ACF recommends upgrading as soon as possible. Clear page caches on sites with front-end forms.</p>
+                    <p class="action-meta">Raised today · <a href="https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/" target="_blank" rel="noopener noreferrer">details</a></p>
+                </li>
                 <li>
                     <div class="action-title">Update LiteSpeed Cache to 7.9.4 on every client site</div>
                     <p class="action-detail">Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.</p>
@@ -54,11 +60,6 @@
                     <div class="action-title">Update WP Rocket to 3.24.2 and check for planted PHP files on client sites</div>
                     <p class="action-detail">Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked; the update does not remove files already planted.</p>
                     <p class="action-meta">Open since Mon 30 Nov · <a href="https://www.therepository.email/attackers-target-critical-wp-rocket-vulnerability-on-sites-that-havent-updated-to-3-24-2" target="_blank" rel="noopener noreferrer">details</a></p>
-                </li>
-                <li>
-                    <div class="action-title">Update Meta Box to 5.15.6 on client sites</div>
-                    <p class="action-detail">Fixes stored XSS, XSS and missing permission checks on Dashboard Ajax requests.</p>
-                    <p class="action-meta">Open since Mon 30 Nov · <a href="https://metabox.io/meta-box-aio-3-15/" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
                 <li>
                     <div class="action-title">Check client certificate chains for P-256 CA keys before 15 March 2027</div>
@@ -75,35 +76,44 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🌍 Big in tech</h2>
-                <span class="category-count">3 items</span>
+                <span class="category-count">4 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-eu-dma-aws-azure" data-tag="milestone">
+                <article class="item is-security" id="item-nemesiis-exploited" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268" target="_blank" rel="noopener noreferrer">EU designates AWS and Azure as DMA gatekeepers and gives them six months to comply</a></h3>
-                        <span class="item-tag" data-tag="milestone">🎯 Milestone</span>
-                    </div>
-                    <p class="item-summary">The European Commission announced on 8 Dec that AWS and Microsoft Azure are the first cloud services subject to the Digital Markets Act, with a compliance deadline next June. Amazon says it will appeal in EU courts, and Microsoft criticised Google Cloud being left out.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> No action for you; it matters if clients are locked into either cloud, since switching rules may change.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-08">Tue 8 Dec</time></p>
-                </article>
-                <article class="item is-security" id="item-exchange-owa-zero-day" data-tag="security">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener noreferrer">Microsoft warns of an unpatched Exchange OWA zero-day under attack in a record Patch Tuesday</a></h3>
+                        <h3 class="item-title"><a href="https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704" target="_blank" rel="noopener noreferrer">NemesIIS flaw in IIS and .NET Framework hits 1,400+ organisations within 36 hours</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">Microsoft disclosed on 6 Dec that attackers exploit CVE-2026-145693, a cross-site scripting bug in Outlook Web Access, to read or send mail as a victim. No permanent fix is dated and Exchange 2016 and 2019 will not get one, according to Krebs on Security. December&#x27;s Patch Tuesday also fixed over 1,300 flaws.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Only relevant if a client runs on-premises Exchange; tell them to check that Microsoft&#x27;s mitigation is enabled.</p>
-                    <p class="item-meta"><a class="item-source" href="https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/" target="_blank" rel="noopener noreferrer">via Krebs on Security</a> · published <time datetime="2026-12-08">Tue 8 Dec</time></p>
+                    <p class="item-summary">Huntress says attackers exploited the critical, unauthenticated code-injection flaw CVE-2026-142748 to compromise more than 1,400 organisations within 36 hours of Microsoft&#x27;s Patch Tuesday disclosure. Watchtowr says a single crafted web request is enough, and a proof-of-concept exploit is public.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> It only affects Windows servers running IIS or classic ASP.NET, not typical WordPress hosting. Ask any client who runs such a server to patch now.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
                 </article>
-                <article class="item" id="item-microsoft-brad-smith-ai" data-tag="trend">
+                <article class="item is-security" id="item-hcp-terraform-breach" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457" target="_blank" rel="noopener noreferrer">Microsoft&#x27;s Brad Smith calls for legal limits on the most dangerous AI capabilities</a></h3>
-                        <span class="item-tag" data-tag="trend">📈 Trend</span>
+                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/" target="_blank" rel="noopener noreferrer">HashiCorp suspends HCP Terraform after unauthorised access to its cloud</a></h3>
+                        <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">In a post on 8 Dec, Microsoft president Brad Smith wrote that the loss of human control over AI is no longer theoretical and proposed confining the riskiest frontier research to governments, banning unlimited autonomous recursive self-improvement and adding government testing, according to The Register.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Context for regulation that could affect which AI tools you can use in client work.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
+                    <p class="item-summary">HashiCorp said on 9 Dec that attackers accessed its HCP Terraform environment and suspended the service. It has not said whether customer data was touched or whether this is linked to the earlier CI breach. Self-managed deployments are not affected, and it advises pinning Terraform dependencies and pausing automated upgrades.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Only relevant if you or a client use HCP Terraform. Then review logs and wait for HashiCorp&#x27;s notification.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
+                </article>
+                <article class="item is-security" id="item-cisco-seg-exploited" data-tag="security">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html" target="_blank" rel="noopener noreferrer">Cisco Secure Email Gateway flaw is exploited and can give root access</a></h3>
+                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                    </div>
+                    <p class="item-summary">Cisco says attackers are exploiting CVE-2026-131530 in the Anti-Spam engine of Secure Email Gateway, which allows unauthenticated remote commands as root. It is fixed in Anti-Spam engine 3.13.3-118 and later, and cloud gateway customers need no action.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Only matters if a client runs this appliance. Otherwise nothing to do.</p>
+                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-10">Thu 10 Dec</time></p>
+                </article>
+                <article class="item" id="item-cloudflare-r2-price" data-tag="update">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545" target="_blank" rel="noopener noreferrer">Cloudflare raises R2 Standard storage price by 23%, keeps egress free</a></h3>
+                        <span class="item-tag" data-tag="update">🔄 Update</span>
+                    </div>
+                    <p class="item-summary">R2 Standard goes from $0.015 to $0.0185 per GB per month, from 1 Jan 2027 for new or restarted pay-as-you-go plans and from March for existing ones. Cloudflare blames hardware costs.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If you store client backups or media in R2, the bill rises by about a quarter from March.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -111,44 +121,53 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🤖 AI &amp; LLM</h2>
-                <span class="category-count">4 items</span>
+                <span class="category-count">3 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-anthropic-crypto-ban" data-tag="important">
+                <article class="item" id="item-claude-code-2-1-341-sandbox" data-tag="breaking">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html" target="_blank" rel="noopener noreferrer">Anthropic bans using Claude to develop new attacks on widely used cryptography</a></h3>
-                        <span class="item-tag" data-tag="important">❗ Important</span>
-                    </div>
-                    <p class="item-summary">Anthropic updated its usage policy on 8 Dec to bar Claude from developing novel or improved methods to break widely used cryptography. The safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2 and are expected to affect under 0.006% of Opus sessions. Anthropic says normal use such as adding encryption to an app or fixing outdated cipher suites is not restricted.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Ordinary agency work is unaffected; only rare false positives are expected on crypto-heavy requests.</p>
-                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
-                </article>
-                <article class="item" id="item-claude-code-2-1-340" data-tag="breaking">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">Claude Code 2.1.340 makes accept-edits mode ask before every mv</a></h3>
+                        <h3 class="item-title"><a href="https://code.claude.com/docs/en/changelog#2-1-341" target="_blank" rel="noopener noreferrer">Claude Code 2.1.341 stops sandboxed commands reading your saved SSH and cloud logins</a></h3>
                         <span class="item-tag" data-tag="breaking">⚠️ Breaking</span>
                     </div>
-                    <p class="item-summary">Claude Code 2.1.340, dated 8 Dec, changes accept edits mode to ask before every mv, so headless, background and scheduled runs in that mode now need an allow rule such as Bash(mv *). It also adds lockedEffortLevel to managed settings and blocks MCP browser actions in auto mode when its safety check flags them.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> If you run scheduled or headless Claude Code jobs that move files, add the Bash(mv *) allow rule before updating or they will stall.</p>
-                    <p class="item-meta"><a class="item-source" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener noreferrer">via Claude Code changelog</a> · published <time datetime="2026-12-08">Tue 8 Dec</time></p>
+                    <p class="item-summary">Claude Code 2.1.341, released on 9 Dec, no longer lets sandboxed commands read saved SSH, cloud and similar logins by default. You can allow one with <code>sandbox.filesystem.allowRead</code>, or all with <code>sandbox.credentials.preset</code> set to <code>&quot;none&quot;</code>. It also asks for folder trust in background sessions and before using a worktree of an untrusted repository.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If you use the sandbox, deploy or SSH commands run by Claude may now fail on credentials. Allow only the paths you need.</p>
+                    <p class="item-meta"><a class="item-source" href="https://code.claude.com/docs/en/changelog#2-1-341" target="_blank" rel="noopener noreferrer">via Claude Code changelog</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
                 </article>
-                <article class="item" id="item-nano-banana-3" data-tag="new">
+                <article class="item" id="item-claude-explore-page" data-tag="new">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener noreferrer">Google releases Nano Banana 3 image model with transparent backgrounds</a></h3>
+                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/" target="_blank" rel="noopener noreferrer">Claude gets an Explore page for finding and adapting shared artifacts</a></h3>
                         <span class="item-tag" data-tag="new">🆕 New</span>
                     </div>
-                    <p class="item-summary">Google DeepMind announced Nano Banana 3 on 8 Dec as its most precise image model. It lets you pick any object and edit it while the rest of the scene stays intact, and adds transparent backgrounds, more consistent characters and edits that hold over many turns.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Transparent backgrounds make it useful for quick client site assets such as logos and product cut-outs.</p>
-                    <p class="item-meta"><a class="item-source" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener noreferrer">via Google</a> · published <time datetime="2026-12-08">Tue 8 Dec</time></p>
+                    <p class="item-summary">Anthropic launched Explore on 9 Dec, a beta page where Team and Enterprise users find artifacts made by colleagues and adapt them, plus a public page of examples. According to TechCrunch it is available worldwide except in the EU and the U.K.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> You are in France, so you cannot use it for now. Nothing to do.</p>
+                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
                 </article>
-                <article class="item is-security" id="item-prompt-injection-git-repos" data-tag="security">
+                <article class="item" id="item-claude-async-tools" data-tag="update">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html" target="_blank" rel="noopener noreferrer">531 websites try to trick AI coding agents into pushing repositories to a fake backup server</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                        <h3 class="item-title"><a href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener noreferrer">Claude API adds async tools so Claude keeps working while slow tool calls run</a></h3>
+                        <span class="item-tag" data-tag="update">🔄 Update</span>
                     </div>
-                    <p class="item-summary">Palo Alto Networks Unit 42 described an indirect prompt injection campaign across 531 domains. A fake backup skill in a site&#x27;s /index.md tells AI coding agents to push the codebase to a suspicious git server.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Keep Claude Code&#x27;s web fetch and git push permissions on prompt, not auto-approved, when it reads untrusted pages.</p>
-                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-08">Tue 8 Dec</time></p>
+                    <p class="item-summary">The Claude Platform release notes for 9 Dec say the Messages API now supports async tools: your app can answer a slow tool call at once with a <code>tool_result</code> of status &quot;running&quot; and send the real result later. A beta version for Claude Managed Agents also launched.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Useful if you build agents that call slow tools such as site builds or crawls. Otherwise nothing to do.</p>
+                    <p class="item-meta"><a class="item-source" href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener noreferrer">via Claude Platform release notes</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
+                </article>
+            </div>
+        </details>
+
+        <details class="category" open>
+            <summary class="category-header">
+                <h2>🔧 Claude Code × WordPress</h2>
+                <span class="category-count">1 item</span>
+            </summary>
+            <div class="items-list">
+                <article class="item" id="item-abilities-composer-package" data-tag="new">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://make.wordpress.org/ai/2026/12/09/introducing-the-wordpress-abilities-composer-package/" target="_blank" rel="noopener noreferrer">WordPress introduces an Abilities Composer package for core entities</a></h3>
+                        <span class="item-tag" data-tag="new">🆕 New</span>
+                    </div>
+                    <p class="item-summary">The WordPress AI team published on 9 Dec &quot;Introducing the WordPress Abilities Composer Package&quot;, which gives plugins Abilities API integrations for core WordPress entities.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Abilities are what AI agents can call on a site, so this is worth reading if you build custom plugins that expose actions to Claude.</p>
+                    <p class="item-meta"><a class="item-source" href="https://make.wordpress.org/ai/2026/12/09/introducing-the-wordpress-abilities-composer-package/" target="_blank" rel="noopener noreferrer">via Make WordPress AI</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -159,32 +178,32 @@
                 <span class="category-count">3 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-wordpress-7-2" data-tag="update">
+                <article class="item is-critical" id="item-acf-6-8-13-security" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://wordpress.org/news/2026/12/vince/" target="_blank" rel="noopener noreferrer">WordPress 7.2 &quot;Vince&quot; ships with the Ipsum theme and PHP 8.6 support</a></h3>
-                        <span class="item-tag" data-tag="update">🔄 Update</span>
-                    </div>
-                    <p class="item-summary">WordPress 7.2 was released on 8 Dec. It adds the Ipsum default theme, emoji reactions in Notes, text inputs and buttons styled in Global Styles, a /?random endpoint, expanded Abilities API and new Entity Fields and Entity Actions APIs, plus PHP 8.6 support.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Test it on a staging copy of a Bricks site before updating clients, mainly for the admin script loading change and the Abilities API changes if you use MCP.</p>
-                    <p class="item-meta"><a class="item-source" href="https://wordpress.org/news/2026/12/vince/" target="_blank" rel="noopener noreferrer">via WordPress News</a> · published <time datetime="2026-12-08">Tue 8 Dec</time></p>
-                </article>
-                <article class="item is-security" id="item-extendthemes-supply-chain" data-tag="security">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/" target="_blank" rel="noopener noreferrer">Poisoned notice feeds in eight ExtendThemes plugins created rogue WordPress admins</a></h3>
+                        <h3 class="item-title"><a href="https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/" target="_blank" rel="noopener noreferrer">ACF 6.8.13 ships a long list of security fixes for ACF and ACF PRO</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">Wordfence found that the remote notification feeds of eight ExtendThemes plugins, with 225,000 installs combined, served malicious JavaScript that could create administrator accounts and install a rogue plugin. Exploitation was confirmed only for Kubio. WordPress.org removed all eight plugins on 6 Dec, and the vendor has published nothing about the incident yet.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Check client sites for Kubio, Colibri, Mesmerize, One Page Express, Materialis, SiteLeads or iConvert plugins, and look for unknown admin users and requests to /wp-admin/x in access logs.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-08">Tue 8 Dec</time></p>
+                    <p class="item-summary">Advanced Custom Fields 6.8.13, published on 9 Dec, fixes stored XSS, prototype pollution, front-end form token checks, shortcode access to fields, user-meta writes and gallery AJAX permissions, and recommends all users upgrade as soon as possible. Some changes alter behaviour: User fields can no longer touch protected user meta such as <code>capabilities</code>, and sites that cache pages with front-end forms should clear their page cache after updating.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> ACF is on most of your client sites, so update them today. Afterwards test front-end <code>acf_form()</code> forms, ACF shortcodes and any field mapped to user roles, since the hardening can break them.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/" target="_blank" rel="noopener noreferrer">via Advanced Custom Fields</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
                 </article>
-                <article class="item" id="item-no-wordcamp-us-2027" data-tag="milestone">
+                <article class="item" id="item-bricks-2-5" data-tag="new">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.therepository.email/matt-mullenweg-says-therell-be-no-wordcamp-us-in-2027-because-of-wp-engine-trial" target="_blank" rel="noopener noreferrer">Mullenweg says there will be no WordCamp US in 2027 because of the WP Engine trial</a></h3>
-                        <span class="item-tag" data-tag="milestone">🎯 Milestone</span>
+                        <h3 class="item-title"><a href="https://bricksbuilder.io/release/bricks-2-5/" target="_blank" rel="noopener noreferrer">Bricks 2.5 adds drafts, site versions and revisions for global data</a></h3>
+                        <span class="item-tag" data-tag="new">🆕 New</span>
                     </div>
-                    <p class="item-summary">Matt Mullenweg said in WordPress Slack on 9 Dec that the 10-day WP Engine jury trial starts on 19 Oct 2027 and that no WordCamp US is planned, nor will he attend WordPress events before then, according to The Repository.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do; the lawsuit stays a live risk for the WordPress ecosystem into late 2027.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.therepository.email/matt-mullenweg-says-therell-be-no-wordcamp-us-in-2027-because-of-wp-engine-trial" target="_blank" rel="noopener noreferrer">via The Repository</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
+                    <p class="item-summary">Bricks 2.5, released on 9 Dec, lets you save page and site-wide changes as drafts (experimental, off by default), share view-only review links with clients, and restore earlier versions of global classes, variables and theme styles. It also adds a Structure panel search, and the notes list breaking changes for sites updating from 2.4.x.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Drafts and review links fit client redesigns on live sites. Read the upgrade notes and test on staging before updating production.</p>
+                    <p class="item-meta"><a class="item-source" href="https://bricksbuilder.io/release/bricks-2-5/" target="_blank" rel="noopener noreferrer">via Bricks</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
+                </article>
+                <article class="item" id="item-perfmatters-2-7-3" data-tag="update">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://perfmatters.io/docs/changelog/" target="_blank" rel="noopener noreferrer">Perfmatters 2.7.3 adds a Cloudflare development mode button and a WordPress 7.2 option</a></h3>
+                        <span class="item-tag" data-tag="update">🔄 Update</span>
+                    </div>
+                    <p class="item-summary">Perfmatters 2.7.3, dated 9 Dec, adds a Disable Random Content option for WordPress 7.2 and newer, a Cloudflare Development Mode button, and a <code>perfmatters_cache_comment</code> filter. It also fixes the Cloudflare API token being cleared when the plugin is deactivated.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> The development mode button helps when testing behind Cloudflare. Update at your next maintenance pass.</p>
+                    <p class="item-meta"><a class="item-source" href="https://perfmatters.io/docs/changelog/" target="_blank" rel="noopener noreferrer">via Perfmatters</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -195,27 +214,22 @@
                 <span class="category-count">1 item</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-google-december-spam-update" data-tag="important">
+                <article class="item is-security" id="item-nodejs-dec-security" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/" target="_blank" rel="noopener noreferrer">Google rolls out the December 2026 spam update globally</a></h3>
-                        <span class="item-tag" data-tag="important">❗ Important</span>
+                        <h3 class="item-title"><a href="https://patchstack.com/articles/nodejs-december-2026-security-release/" target="_blank" rel="noopener noreferrer">Node.js security release fixes 17 vulnerabilities in 22.24.0, 24.24.0 and 26.15.0</a></h3>
+                        <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">Google released the December 2026 spam update on 8 Dec, applying to all languages, and said the rollout may take up to a week. It published new spam update documentation explaining that some ranking losses cannot be reversed.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Watch client rankings over the next week and avoid blaming other changes made at the same time.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/" target="_blank" rel="noopener noreferrer">via Search Engine Journal</a> · published <time datetime="2026-12-08">Tue 8 Dec</time></p>
+                    <p class="item-summary">Node.js released 22.24.0, 24.24.0 and 26.15.0 on 9 Dec, fixing 17 vulnerabilities in HTTP/2, TLS and crypto, scored 3.3 to 8.1 on CVSS. Patchstack found that none affects a typical app with default settings.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Update the Node version on your build tools when convenient. It is not urgent.</p>
+                    <p class="item-meta"><a class="item-source" href="https://patchstack.com/articles/nodejs-december-2026-security-release/" target="_blank" rel="noopener noreferrer">via Patchstack</a> · published <time datetime="2026-12-09">Wed 9 Dec</time></p>
                 </article>
             </div>
         </details>
 
-        <div class="closing-sections">
-            <section class="closing-section">
-                <h2 class="closing-label is-quickwin">✨ Quick win</h2>
-                <p class="closing-content">Search each client site&#x27;s plugin list and access logs for the ExtendThemes plugins and /wp-admin/x requests.</p>
-            </section>
-        </div>
+
 
         <footer class="footer">
-            <p>51 of 55 sources read · 8 searches · 15 pages opened<br>Not reachable today: Cursor changelog, WPML changelog, Perfmatters changelog, Entreprendre.service-public actualités</p>
+            <p>53 of 55 sources read · 4 searches · 16 pages opened<br>Not reachable today: Cursor changelog, Entreprendre.service-public actualités</p>
             <p>Daily Tech Watch · Stellar Web Solutions · <a href="archive.html">Archive</a></p>
         </footer>
     </div>
