@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-10",
+  "window": { "from": "2026-12-09T07:45+01:00", "to": "2026-12-10T07:45+01:00" },
+  "top": ["acf-6-8-13-security", "nemesiis-exploited", "bricks-2-5"],
+  "items": [
+    {
+      "id": "acf-6-8-13-security",
+      "category": "wordpress",
+      "tag": "security",
+      "priority": "critical",
+      "title": "ACF 6.8.13 ships a long list of security fixes for ACF and ACF PRO",
+      "summary": "Advanced Custom Fields 6.8.13, published on 9 Dec, fixes stored XSS, prototype pollution, front-end form token checks, shortcode access to fields, user-meta writes and gallery AJAX permissions, and recommends all users upgrade as soon as possible. Some changes alter behaviour: User fields can no longer touch protected user meta such as `capabilities`, and sites that cache pages with front-end forms should clear their page cache after updating.",
+      "why": "ACF is on most of your client sites, so update them today. Afterwards test front-end `acf_form()` forms, ACF shortcodes and any field mapped to user roles, since the hardening can break them.",
+      "url": "https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/",
+      "source": "Advanced Custom Fields",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "nemesiis-exploited",
+      "category": "wider",
+      "tag": "security",
+      "title": "NemesIIS flaw in IIS and .NET Framework hits 1,400+ organisations within 36 hours",
+      "summary": "Huntress says attackers exploited the critical, unauthenticated code-injection flaw CVE-2026-142748 to compromise more than 1,400 organisations within 36 hours of Microsoft's Patch Tuesday disclosure. Watchtowr says a single crafted web request is enough, and a proof-of-concept exploit is public.",
+      "why": "It only affects Windows servers running IIS or classic ASP.NET, not typical WordPress hosting. Ask any client who runs such a server to patch now.",
+      "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+      "source": "The Register",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "bricks-2-5",
+      "category": "wordpress",
+      "tag": "new",
+      "title": "Bricks 2.5 adds drafts, site versions and revisions for global data",
+      "summary": "Bricks 2.5, released on 9 Dec, lets you save page and site-wide changes as drafts (experimental, off by default), share view-only review links with clients, and restore earlier versions of global classes, variables and theme styles. It also adds a Structure panel search, and the notes list breaking changes for sites updating from 2.4.x.",
+      "why": "Drafts and review links fit client redesigns on live sites. Read the upgrade notes and test on staging before updating production.",
+      "url": "https://bricksbuilder.io/release/bricks-2-5/",
+      "source": "Bricks",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "claude-code-2-1-341-sandbox",
+      "category": "ai",
+      "tag": "breaking",
+      "title": "Claude Code 2.1.341 stops sandboxed commands reading your saved SSH and cloud logins",
+      "summary": "Claude Code 2.1.341, released on 9 Dec, no longer lets sandboxed commands read saved SSH, cloud and similar logins by default. You can allow one with `sandbox.filesystem.allowRead`, or all with `sandbox.credentials.preset` set to `\"none\"`. It also asks for folder trust in background sessions and before using a worktree of an untrusted repository.",
+      "why": "If you use the sandbox, deploy or SSH commands run by Claude may now fail on credentials. Allow only the paths you need.",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-341",
+      "source": "Claude Code changelog",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "claude-explore-page",
+      "category": "ai",
+      "tag": "new",
+      "title": "Claude gets an Explore page for finding and adapting shared artifacts",
+      "summary": "Anthropic launched Explore on 9 Dec, a beta page where Team and Enterprise users find artifacts made by colleagues and adapt them, plus a public page of examples. According to TechCrunch it is available worldwide except in the EU and the U.K.",
+      "why": "You are in France, so you cannot use it for now. Nothing to do.",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "claude-async-tools",
+      "category": "ai",
+      "tag": "update",
+      "title": "Claude API adds async tools so Claude keeps working while slow tool calls run",
+      "summary": "The Claude Platform release notes for 9 Dec say the Messages API now supports async tools: your app can answer a slow tool call at once with a `tool_result` of status \"running\" and send the real result later. A beta version for Claude Managed Agents also launched.",
+      "why": "Useful if you build agents that call slow tools such as site builds or crawls. Otherwise nothing to do.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Claude Platform release notes",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "abilities-composer-package",
+      "category": "claude-wp",
+      "tag": "new",
+      "title": "WordPress introduces an Abilities Composer package for core entities",
+      "summary": "The WordPress AI team published on 9 Dec \"Introducing the WordPress Abilities Composer Package\", which gives plugins Abilities API integrations for core WordPress entities.",
+      "why": "Abilities are what AI agents can call on a site, so this is worth reading if you build custom plugins that expose actions to Claude.",
+      "url": "https://make.wordpress.org/ai/2026/12/09/introducing-the-wordpress-abilities-composer-package/",
+      "source": "Make WordPress AI",
+      "published": "2026-12-09",
+      "verified": "feed"
+    },
+    {
+      "id": "perfmatters-2-7-3",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "Perfmatters 2.7.3 adds a Cloudflare development mode button and a WordPress 7.2 option",
+      "summary": "Perfmatters 2.7.3, dated 9 Dec, adds a Disable Random Content option for WordPress 7.2 and newer, a Cloudflare Development Mode button, and a `perfmatters_cache_comment` filter. It also fixes the Cloudflare API token being cleared when the plugin is deactivated.",
+      "why": "The development mode button helps when testing behind Cloudflare. Update at your next maintenance pass.",
+      "url": "https://perfmatters.io/docs/changelog/",
+      "source": "Perfmatters",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "hcp-terraform-breach",
+      "category": "wider",
+      "tag": "security",
+      "title": "HashiCorp suspends HCP Terraform after unauthorised access to its cloud",
+      "summary": "HashiCorp said on 9 Dec that attackers accessed its HCP Terraform environment and suspended the service. It has not said whether customer data was touched or whether this is linked to the earlier CI breach. Self-managed deployments are not affected, and it advises pinning Terraform dependencies and pausing automated upgrades.",
+      "why": "Only relevant if you or a client use HCP Terraform. Then review logs and wait for HashiCorp's notification.",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "source": "BleepingComputer",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "cisco-seg-exploited",
+      "category": "wider",
+      "tag": "security",
+      "title": "Cisco Secure Email Gateway flaw is exploited and can give root access",
+      "summary": "Cisco says attackers are exploiting CVE-2026-131530 in the Anti-Spam engine of Secure Email Gateway, which allows unauthenticated remote commands as root. It is fixed in Anti-Spam engine 3.13.3-118 and later, and cloud gateway customers need no action.",
+      "why": "Only matters if a client runs this appliance. Otherwise nothing to do.",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "source": "The Hacker News",
+      "published": "2026-12-10",
+      "verified": "page"
+    },
+    {
+      "id": "cloudflare-r2-price",
+      "category": "wider",
+      "tag": "update",
+      "title": "Cloudflare raises R2 Standard storage price by 23%, keeps egress free",
+      "summary": "R2 Standard goes from $0.015 to $0.0185 per GB per month, from 1 Jan 2027 for new or restarted pay-as-you-go plans and from March for existing ones. Cloudflare blames hardware costs.",
+      "why": "If you store client backups or media in R2, the bill rises by about a quarter from March.",
+      "url": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
+      "source": "The Register",
+      "published": "2026-12-09",
+      "verified": "page"
+    },
+    {
+      "id": "nodejs-dec-security",
+      "category": "webdev",
+      "tag": "security",
+      "title": "Node.js security release fixes 17 vulnerabilities in 22.24.0, 24.24.0 and 26.15.0",
+      "summary": "Node.js released 22.24.0, 24.24.0 and 26.15.0 on 9 Dec, fixing 17 vulnerabilities in HTTP/2, TLS and crypto, scored 3.3 to 8.1 on CVSS. Patchstack found that none affects a typical app with default settings.",
+      "why": "Update the Node version on your build tools when convenient. It is not urgent.",
+      "url": "https://patchstack.com/articles/nodejs-december-2026-security-release/",
+      "source": "Patchstack",
+      "published": "2026-12-09",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-acf-6-8-13",
+      "title": "Update ACF and ACF PRO to 6.8.13 on every client site",
+      "detail": "The release fixes several security issues, and ACF recommends upgrading as soon as possible. Clear page caches on sites with front-end forms.",
+      "status": "new",
+      "opened": "2026-12-10",
+      "url": "https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/"
+    },
+    {
+      "id": "update-litespeed-cache",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.",
+      "status": "open",
+      "opened": "2026-12-01",
+      "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"
+    },
+    {
+      "id": "update-wp-rocket",
+      "title": "Update WP Rocket to 3.24.2 and check for planted PHP files on client sites",
+      "detail": "Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked; the update does not remove files already planted.",
+      "status": "open",
+      "opened": "2026-11-30",
+      "url": "https://www.therepository.email/attackers-target-critical-wp-rocket-vulnerability-on-sites-that-havent-updated-to-3-24-2"
+    },
+    {
+      "id": "check-p256-cert-chains",
+      "title": "Check client certificate chains for P-256 CA keys before 15 March 2027",
+      "detail": "Chrome will warn on sites whose chain has an ECDSA P-256 CA key from that date.",
+      "status": "open",
+      "opened": "2026-12-08",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    }
+  ],
+  "run": { "sources_ok": 53, "sources_total": 55, "failed": ["Cursor changelog", "Entreprendre.service-public actualités"], "searches": 4, "pages_opened": 16 }
+}
