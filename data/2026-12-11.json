@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-11",
+  "window": { "from": "2026-12-10T07:45+01:00", "to": "2026-12-11T07:45+01:00" },
+  "top": ["apache-http2-rce", "cloudflare-page-insights", "iis-oob-patch"],
+  "items": [
+    {
+      "id": "iis-oob-patch",
+      "category": "wider",
+      "tag": "security",
+      "title": "Microsoft ships an emergency patch for a second exploited IIS flaw",
+      "summary": "Microsoft released an out-of-band update on 10 Dec for CVE-2026-105519 (CVSS 8.1), an IIS remote code execution flaw already exploited in the wild. It needs an app using ASP.NET Forms authentication with configuration-based access restrictions, and CISA ordered federal agencies to patch by 13 Dec.",
+      "why": "It only touches Windows hosting, not typical PHP and WordPress servers. If any client runs IIS, ASP.NET sites should be patched now.",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "source": "The Hacker News",
+      "published": "2026-12-11",
+      "verified": "page"
+    },
+    {
+      "id": "nvidia-regional-clouds",
+      "category": "wider",
+      "tag": "important",
+      "title": "Nvidia will stop selling GPUs to regional cloud providers and rent whole systems instead",
+      "summary": "In remarks prepared for a US House Intelligence Committee hearing, Jensen Huang said Nvidia will supply complete systems it keeps owning to \"regional cloud providers\", with physical inspections, GPU tracking and disclosure of end users. He proposed starting immediately with Vera Rubin hardware, according to The Register.",
+      "why": "A sign of tighter control over AI compute supply. Nothing to do, but it could affect AI API availability and prices later.",
+      "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
+      "source": "The Register",
+      "published": "2026-12-11",
+      "verified": "page"
+    },
+    {
+      "id": "getty-stability-appeal",
+      "category": "wider",
+      "tag": "important",
+      "title": "UK appeal court rules AI model weights are not an infringing copy in Getty v Stability AI",
+      "summary": "The Court of Appeal of England and Wales unanimously rejected Getty Images' appeal on 10 Dec, saying model weights containing no copies of the photos are not an infringing copy. The Decoder notes a Munich court reached a different view on song lyrics encoded in model parameters, and that ruling is not yet final.",
+      "why": "Worth knowing if clients ask about the legal risk of AI-generated images. The law remains unsettled between countries.",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "source": "The Decoder",
+      "published": "2026-12-10",
+      "verified": "page"
+    },
+    {
+      "id": "claude-duet-launch",
+      "category": "ai",
+      "tag": "new",
+      "title": "Anthropic launches Claude Duet widely, without a waitlist, outside the EU",
+      "summary": "Anthropic ended the research preview of Claude Duet, its proactive work agent, and opened it in more than 150 countries for Pro, Max, Ultra and Team subscribers. It runs on Claude Opus 5.5, has its own cloud browser, and can start Claude Code sessions. The EEA, UK and Switzerland are not covered yet, per The Decoder.",
+      "why": "As you are in France, you cannot use it yet. Anthropic gave no date for Europe.",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+      "source": "The Decoder",
+      "published": "2026-12-10",
+      "verified": "page"
+    },
+    {
+      "id": "claude-code-2-1-345",
+      "category": "ai",
+      "tag": "update",
+      "title": "Claude Code 2.1.345 resumes failed workflows and adds a managed sandbox setting",
+      "summary": "Claude Code 2.1.345, dated 10 Dec, lets you resume failed or stopped workflows by pressing p in /workflows, without rerunning finished agents. It adds the managed setting sandbox.allowManagedExcludedCommandsOnly, so only admins can exclude commands from the sandbox. Messages flagged as cryptanalysis switch Fable 5.2 to Fable 5.1 and Opus 5.5 to Opus 5.",
+      "why": "Resuming workflows saves rerunning long jobs. The model switch only matters if you work on cryptography.",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-345",
+      "source": "Claude Code changelog",
+      "published": "2026-12-10",
+      "verified": "page"
+    },
+    {
+      "id": "copilot-programmatic-tool-calling",
+      "category": "ai",
+      "tag": "tool",
+      "title": "GitHub Copilot adds programmatic tool calling in public preview",
+      "summary": "On 10 Dec GitHub opened programmatic tool calling in public preview for all Copilot plans, off by default. The model writes a short JavaScript program that chains tool calls in a restricted environment, with normal permission prompts still applied.",
+      "why": "Fewer model round trips for multi-step tasks. Only relevant if you use Copilot next to Claude Code.",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "source": "GitHub Changelog",
+      "published": "2026-12-10",
+      "verified": "page"
+    },
+    {
+      "id": "apache-http2-rce",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "Apache HTTP Server 2.4.72 fixes a critical HTTP/2 remote code execution flaw",
+      "summary": "Apache 2.4.72, released on 9 Dec, fixes 14 flaws including CVE-2026-137827 in mod_http2, affecting versions 2.4.17 through 2.4.71. Only servers with HTTP/2 on and reverse DNS lookups (such as a Require host rule) are exposed, and neither is default. No exploitation had been reported at the time of writing.",
+      "why": "Your hosts running Apache should upgrade. Ask them whether they run 2.4.72 or a distribution backport. NGINX and LiteSpeed are not concerned.",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "source": "The Hacker News",
+      "published": "2026-12-10",
+      "verified": "page"
+    },
+    {
+      "id": "linux-tcp-use-after-rebirth",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "Two Linux TCP/IP flaws give local users root, with a public exploit for Ubuntu",
+      "summary": "Researcher Hyunwoo Kim disclosed CVE-2026-143204 and CVE-2026-143466 (CVSS 7.8 each), allowing root from an ordinary account without a user namespace. Fixed kernels shipped last week, Debian has updates, and Ubuntu's tracker still showed both unresolved. The exploit is public for Ubuntu 26.04.",
+      "why": "Matters on shared hosting or any server where other users can run code. Ask your host that kernel updates are applied.",
+      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+      "source": "The Hacker News",
+      "published": "2026-12-10",
+      "verified": "page"
+    },
+    {
+      "id": "gutenberg-24-6",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "Gutenberg 24.6 adds a Transform tool to rotate, scale and offset blocks",
+      "summary": "Gutenberg 24.6, announced on 10 Dec, adds a Transform panel to rotate, scale and offset blocks, set per block or in Global Styles. It also brings borders and shadows to more blocks and shows captions in the lightbox. The panel is off by default.",
+      "why": "Useful for Gutenberg-based client sites. Themes need appearanceTools or the new settings.transform options to show it.",
+      "url": "https://make.wordpress.org/core/2026/12/10/whats-new-in-gutenberg-24-6-9-december/",
+      "source": "Make WordPress Core",
+      "published": "2026-12-10",
+      "verified": "page"
+    },
+    {
+      "id": "wpengine-class-action-settlement",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "WP Engine customers' class action against Automattic heads for settlement",
+      "summary": "Automattic, Matt Mullenweg and the two WP Engine customers suing them agreed in principle to settle after mediation on 3 Dec, according to a joint report filed on 10 Dec. No terms were disclosed.",
+      "why": "Nothing to do. It covers only the customers' class action, not the wider WP Engine v. Automattic case.",
+      "url": "https://www.therepository.email/wp-engine-customers-class-action-against-automattic-headed-for-settlement-after-mediation",
+      "source": "The Repository",
+      "published": "2026-12-11",
+      "verified": "page"
+    },
+    {
+      "id": "cloudflare-page-insights",
+      "category": "webdev",
+      "tag": "deadline",
+      "title": "Cloudflare will share page insights with AI services by default from 15 Jan 2027",
+      "summary": "Cloudflare will switch on \"Share site and page insights\" for existing sites on all plans on 15 Jan 2027, new sites already have it. It shares URLs, request estimates and status codes, not page content, and can be disabled per domain. Search Engine Journal reports that a Cloudflare-Verifier agent will ignore wildcard robots.txt disallows when sharing is on.",
+      "why": "You use Cloudflare for client sites, so decide per client before 15 Jan whether to opt out.",
+      "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/",
+      "source": "Search Engine Journal",
+      "published": "2026-12-10",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-acf-6-8-13",
+      "title": "Update ACF and ACF PRO to 6.8.13 on every client site",
+      "detail": "The release fixes several security issues, and ACF recommends upgrading as soon as possible. Clear page caches on sites with front-end forms.",
+      "status": "open",
+      "opened": "2026-12-10",
+      "url": "https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/"
+    },
+    {
+      "id": "update-litespeed-cache",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.",
+      "status": "open",
+      "opened": "2026-12-01",
+      "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"
+    },
+    {
+      "id": "check-p256-cert-chains",
+      "title": "Check client certificate chains for P-256 CA keys before 15 March 2027",
+      "detail": "Chrome will warn on sites whose chain has an ECDSA P-256 CA key from that date.",
+      "status": "open",
+      "opened": "2026-12-08",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    },
+    {
+      "id": "cloudflare-insights-optout",
+      "title": "Decide per client whether to turn off Cloudflare's page insights sharing before 15 Jan 2027",
+      "detail": "The setting is on by default for existing sites from that date and can be disabled per domain.",
+      "status": "new",
+      "opened": "2026-12-11",
+      "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/"
+    }
+  ],
+  "run": { "sources_ok": 55, "sources_total": 55, "failed": [], "searches": 9, "pages_opened": 19 }
+}
