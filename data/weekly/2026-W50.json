@@ -1,0 +1,125 @@
+{
+  "week": "2026-W50",
+  "from": "2026-12-07",
+  "to": "2026-12-11",
+  "summary": "WordPress 7.2 shipped on 8 Dec, but the week was dominated by security: ACF got a large security release, eight ExtendThemes plugins were hijacked through their notice feeds, and servers needed patches for Apache, Linux and IIS. Behind it all, the news that AI labs found weaknesses in common cryptography is already changing rules, starting with Chrome's P-256 CA distrust date of 15 March 2027. The Monday edition was not published.",
+  "stories": [
+    {
+      "id": "plugin-security-week",
+      "title": "A plugin security week: ACF patched, ExtendThemes feeds poisoned",
+      "what": "On 8 Dec Wordfence's findings showed that the remote notice feeds of eight ExtendThemes plugins, 225,000 installs in total, had served malicious JavaScript that could create rogue admin accounts; exploitation was confirmed only for Kubio, and WordPress.org removed all eight plugins on 6 Dec. On 9 Dec ACF 6.8.13 followed with fixes for stored XSS, prototype pollution, front-end form token checks and field permissions, with some behaviour changes. The WP Rocket, LiteSpeed Cache and Meta Box updates raised the week before also stayed open.",
+      "now": "As of 11 Dec the ACF post still recommends that all ACF and ACF PRO users upgrade as soon as possible, and tells sites that cache pages containing front-end forms to clear that cache after updating.",
+      "now_url": "https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/",
+      "why": "ACF is on most of your client sites, so it is the update to do first, then test front-end forms and shortcodes. Separately, check clients for the eight ExtendThemes plugins and for unknown admin users.",
+      "items": ["2026-12-09/extendthemes-supply-chain", "2026-12-10/acf-6-8-13-security", "2026-12-10/perfmatters-2-7-3"]
+    },
+    {
+      "id": "wordpress-7-2-lands",
+      "title": "WordPress 7.2 ships, with Bricks 2.5 and Gutenberg 24.6 around it",
+      "what": "WordPress 7.2 \"Vince\" was released on 8 Dec as planned, with the Ipsum theme, an expanded Abilities API and PHP 8.6 support. Bricks 2.5 followed on 9 Dec with drafts, site versions and revisions for global data, and Gutenberg 24.6 added a Transform tool on 10 Dec. The WordPress AI plugin 1.6.0 and an Abilities Composer package arrived in the same days.",
+      "now": "As of 11 Dec the Make WordPress Core front page shows no date for a 7.2.1 release; the release-day post says a bug found during the freeze would be targeted for 7.2.1.",
+      "now_url": "https://make.wordpress.org/core/",
+      "why": "Test 7.2 and Bricks 2.5 together on a staging copy before touching client sites, and read the Bricks upgrade notes for sites coming from 2.4.x.",
+      "items": ["2026-12-08/wordpress-7-2-final-today", "2026-12-09/wordpress-7-2", "2026-12-10/bricks-2-5", "2026-12-11/gutenberg-24-6", "2026-12-08/wordpress-ai-1-6-0", "2026-12-10/abilities-composer-package"]
+    },
+    {
+      "id": "ai-found-crypto-weaknesses",
+      "title": "AI-found cryptography weaknesses start to change the rules",
+      "what": "On 5 Dec OpenAI and Anthropic said their models had found weaknesses in some of the cryptography protecting the internet. Chrome had already announced that it will distrust certificate chains containing a P-256 CA key from 15 March 2027, and on 8 Dec Anthropic added a usage-policy ban on using Claude to develop new attacks on widely used cryptography.",
+      "now": "As of 11 Dec The Hacker News reports that Chrome has contacted every CA using P-256 keys, that 27.5% of November's new certificates came from 64 issuing CAs with such keys, and that Google Trust Services moved its default issuance to chains under GTS R1.",
+      "now_url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "why": "You have until mid-March to check each client's certificate chain, including sites behind Cloudflare or on a host's own CA. Nothing is urgent this month.",
+      "items": ["2026-12-08/chrome-p256-distrust", "2026-12-08/openai-anthropic-crypto-statement", "2026-12-09/anthropic-crypto-ban"]
+    },
+    {
+      "id": "server-patching",
+      "title": "Server-side patches: Apache, Linux TCP and IIS",
+      "what": "Apache 2.4.72 on 9 Dec fixed 14 flaws, including a critical mod_http2 flaw that matters only when HTTP/2 and reverse DNS lookups are both in use. Two Linux TCP/IP local-root flaws came with a public Ubuntu exploit, and Microsoft shipped an emergency IIS fix on 10 Dec for a flaw already exploited. Most of this reaches you through your hosts, not your own machines.",
+      "now": "As of 10 Dec The Hacker News reports no public exploit code and no attacks using the Apache flaw, and that Debian 12 has a fixed package while Debian 13 was still listed as vulnerable.",
+      "now_url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "why": "Ask your hosts which Apache version and kernel they now run. IIS only matters if a client runs Windows hosting.",
+      "items": ["2026-12-11/apache-http2-rce", "2026-12-11/linux-tcp-use-after-rebirth", "2026-12-08/linux-tcp-port-hijack", "2026-12-11/iis-oob-patch", "2026-12-10/nemesiis-exploited"]
+    }
+  ],
+  "actions": [
+    {
+      "title": "Update ACF and ACF PRO to 6.8.13 on every client site",
+      "detail": "The release fixes several security issues; clear page caches on sites with front-end forms and test acf_form() and shortcodes afterwards.",
+      "opened": "2026-12-10",
+      "url": "https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/"
+    },
+    {
+      "title": "Update WP Rocket to 3.24.2 and check for planted PHP files",
+      "detail": "Versions before 3.24.2 allow unauthenticated PHP execution and are being attacked; the update does not remove files already planted.",
+      "opened": "2026-12-08",
+      "url": "https://www.therepository.email/attackers-target-critical-wp-rocket-vulnerability-on-sites-that-havent-updated-to-3-24-2"
+    },
+    {
+      "title": "Check client sites for the eight ExtendThemes plugins and rogue admins",
+      "detail": "Look for Kubio, Colibri, Mesmerize, One Page Express, Materialis, SiteLeads or iConvert, unknown administrator users, and requests to /wp-admin/x in access logs.",
+      "opened": "2026-12-09",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+    },
+    {
+      "title": "Update LiteSpeed Cache to 7.9.4 and Meta Box to 5.15.6",
+      "detail": "LiteSpeed Cache 7.9.3 and earlier has two stored XSS flaws; Meta Box 5.15.6 fixes stored XSS and missing permission checks.",
+      "opened": "2026-12-08",
+      "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"
+    },
+    {
+      "title": "Decide per client whether to turn off Cloudflare's page insights sharing",
+      "detail": "The setting is on by default for existing sites from 15 Jan 2027 and can be disabled per domain.",
+      "opened": "2026-12-11",
+      "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/"
+    }
+  ],
+  "missed": [
+    {
+      "title": "Cloudflare will stop offering 1.1.1.1 in Belgium on 2 January 2027 after a court order",
+      "summary": "A Brussels commercial court told Cloudflare, Google and Cisco to block sites through their public DNS resolvers, with penalties of 100,000 euros a day. Cloudflare says that on 2 Jan 2027 1.1.1.1 will stop answering clients geolocated to Belgium, and that it has appealed the order.",
+      "why": "If a client or a team member in Belgium uses 1.1.1.1, they will lose name resolution on that date unless they switch resolver.",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "source": "Cloudflare",
+      "published": "2026-12-10"
+    }
+  ],
+  "ahead": [
+    {
+      "date": "2026-12-31",
+      "title": "PHP 8.2 security support ends",
+      "detail": "After this date PHP 8.2 gets no more security fixes; move sites to 8.3 or later.",
+      "url": "https://www.php.net/supported-versions.php"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "France abolishes the simplified VAT regime",
+      "detail": "Companies in the simplified regime move to the normal real regime with CA3 returns.",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A19171"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Cloudflare's 1.1.1.1 stops answering in Belgium",
+      "detail": "Follows a Belgian court order on DNS blocking; Cloudflare has appealed.",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "Cloudflare turns on page insights sharing by default",
+      "detail": "Existing sites on all plans are included unless the setting is disabled per domain.",
+      "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Claude Opus 4.5 retires on the Claude API",
+      "detail": "Anthropic recommends claude-opus-5-5 as the replacement.",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    }
+  ],
+  "long_read": {
+    "title": "The Internet Needs New Locks. Don't Let NSA Pick Them.",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "source": "Christopher Soghoian",
+    "why": "It explains why 256-bit curves are being treated as suspect and argues for larger safety margins when choosing encryption, which is the background to Chrome's new rule."
+  },
+  "run": { "searches": 8, "pages_opened": 20 }
+}
