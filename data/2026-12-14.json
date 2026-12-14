@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-14",
+  "window": { "from": "2026-12-11T07:45+01:00", "to": "2026-12-14T07:46+01:00" },
+  "top": ["popup-maker-feed-attack", "azure-storage-outage", "gpt-6-3-astra"],
+  "items": [
+    {
+      "id": "popup-maker-feed-attack",
+      "category": "wordpress",
+      "tag": "security",
+      "priority": "critical",
+      "title": "Popup Maker's poisoned notice feed backdoors WordPress sites through admin sessions",
+      "summary": "A malicious notice served by Popup Maker's vendor-run feed ran script on every wp-admin page of sites running Core 1.17.1 through 1.24.0, installing a fake \"WP Uploads Manager\" plugin with hidden admins and PHP execution. Version 1.25.0 removes the feed; Wordfence says updating alone does not clean a compromised site.",
+      "why": "If any client site runs Popup Maker, do not open wp-admin to update: use your host panel or WP-CLI. Then list admins and plugins outside wp-admin, rotate passwords and regenerate keys and salts.",
+      "url": "https://securityonline.info/popup-maker-supply-chain-attack/",
+      "source": "Daily CyberSecurity",
+      "published": "2026-12-14",
+      "verified": "page"
+    },
+    {
+      "id": "azure-storage-outage",
+      "category": "wider",
+      "tag": "important",
+      "title": "Azure storage failure takes down a dozen Microsoft services for about 11 hours",
+      "summary": "Starting at about 17:30 UTC on 13 Dec, a faulty update to a host agent knocked out Azure Storage servers across several regions, hitting services such as Virtual Machines, SQL Database, Web Apps and Key Vault. The Register reports it was a bad update, not a cyberattack, and Microsoft has validated a recovery procedure.",
+      "why": "Check whether any client site or backup runs on Azure and whether it recovered. Nothing to patch on your side.",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "source": "The Register",
+      "published": "2026-12-13",
+      "verified": "page"
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "category": "ai",
+      "tag": "new",
+      "title": "OpenAI launches GPT-6.3 Astra, claiming a lead on agentic coding at lower cost",
+      "summary": "OpenAI's new flagship scores 67.3% on Terminal-Bench 4.1 at $4.40 per task, against 65.8% at $49.98 for Claude Fable 5.2, according to OpenAI's own benchmark table. It can process audio and video directly, and ChatGPT Plus, Pro and Business usage is tripled compared with GPT-6.2 Astra.",
+      "why": "These are vendor benchmarks, but the cost-per-task gap is large enough to test against Claude Code on one of your own builds. GitHub Copilot also made the model generally available.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "published": "2026-12-11",
+      "verified": "page"
+    },
+    {
+      "id": "github-4300-repos",
+      "category": "wider",
+      "tag": "security",
+      "title": "GitHub says the May breach took about 4,300 internal repos, including customer information",
+      "summary": "GitHub's completed review, published on 10 Dec, found customer-provided data such as support excerpts in the copied repositories, about 500 more repos than first reported. One repo held the key signing GitHub Enterprise Server update packages; it was replaced in May and GitHub reports no misuse.",
+      "why": "No data inside customer repositories was affected, per GitHub. If you or a client run self-hosted Enterprise Server, confirm the key rotation from 26 May was done.",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "source": "The Hacker News",
+      "published": "2026-12-11",
+      "verified": "page"
+    },
+    {
+      "id": "cloudflare-belgium-dns",
+      "category": "wider",
+      "tag": "deadline",
+      "title": "Cloudflare will withdraw its 1.1.1.1 resolver from Belgium on 2 January 2027",
+      "summary": "A Brussels court order to block copyright-infringing sites carries penalties of up to €100,000 a day, and Cloudflare says pulling the resolver is its only option while it appeals. The order also targets Google Public DNS and Cisco OpenDNS.",
+      "why": "Matters only for clients or users in Belgium: devices with hardcoded 1.1.1.1 will stop resolving. The resolver is separate from Cloudflare's CDN and DNS hosting for your sites.",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "published": "2026-12-13",
+      "verified": "page"
+    },
+    {
+      "id": "anthropic-user-survey",
+      "category": "ai",
+      "tag": "trend",
+      "title": "Anthropic surveys 490,074 Claude users: safer AI is the top request",
+      "summary": "Anthropic asked users in 180 countries what they want from the company; 32% said safer AI development and 27% better access. Among self-employed software and IT respondents, negative views of AI's economic effect outweighed positive by 3%, TechCrunch reports.",
+      "why": "Nothing to do. Anthropic says the sample is self-selected and not representative.",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "published": "2026-12-13",
+      "verified": "page"
+    },
+    {
+      "id": "ga4-generative-ai-report",
+      "category": "webdev",
+      "tag": "tool",
+      "title": "GA4 adds a Generative AI report for AI Overviews and AI Mode clicks",
+      "summary": "The report shows impressions, clicks and CTR from AI Overviews and AI Mode per page, drawn from a linked Search Console property, with data back to 18 May 2026. Google also added a generativeAi scope to the Search Console API on 9 Dec.",
+      "why": "You can add AI-search clicks to client reports from GA4 once the Search Console link is set. The report is unpublished until you publish the Search Console collection from the Library.",
+      "url": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+      "source": "Search Engine Journal",
+      "published": "2026-12-11",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-popup-maker",
+      "title": "Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors",
+      "detail": "Core 1.17.1 to 1.24.0 loads a poisoned notice feed. Update via host panel or WP-CLI, list admins and plugins outside wp-admin, rotate credentials and regenerate keys and salts.",
+      "status": "new",
+      "opened": "2026-12-14",
+      "url": "https://securityonline.info/popup-maker-supply-chain-attack/"
+    },
+    {
+      "id": "update-acf-6-8-13",
+      "title": "Update ACF and ACF PRO to 6.8.13 on every client site",
+      "detail": "The release fixes several security issues, and ACF recommends upgrading as soon as possible. Clear page caches on sites with front-end forms.",
+      "status": "open",
+      "opened": "2026-12-10",
+      "url": "https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/"
+    },
+    {
+      "id": "update-litespeed-cache",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.",
+      "status": "open",
+      "opened": "2026-12-01",
+      "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"
+    },
+    {
+      "id": "cloudflare-insights-optout",
+      "title": "Decide per client whether to turn off Cloudflare's page insights sharing before 15 Jan 2027",
+      "detail": "The setting is on by default for existing sites from that date and can be disabled per domain.",
+      "status": "open",
+      "opened": "2026-12-11",
+      "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/"
+    }
+  ],
+  "run": { "sources_ok": 55, "sources_total": 55, "failed": [], "searches": 11, "pages_opened": 17 }
+}
