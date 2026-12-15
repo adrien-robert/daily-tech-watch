@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <meta name="color-scheme" content="dark">
-    <title>Daily Tech Watch · Monday 14 December 2026</title>
-    <meta name="description" content="7 items. Top story: Popup Maker&#x27;s poisoned notice feed backdoors WordPress sites through admin sessions">
+    <title>Daily Tech Watch · Tuesday 15 December 2026</title>
+    <meta name="description" content="9 items. Top story: Attackers exploit a critical Vite flaw to steal Claude Code and Codex credentials">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📡%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,25 +21,24 @@
             <h1>Daily Tech Watch</h1>
             <div class="header-rule"></div>
             <div class="header-meta">
-                <span class="meta-date">Monday 14 December 2026</span>
+                <span class="meta-date">Tuesday 15 December 2026</span>
                 <nav class="report-nav" aria-label="Other reports">
-                    <a href="2026-12-11-daily-tech-report.html" rel="prev">← Fri 11 Dec</a>
+                    <a href="2026-12-14-daily-tech-report.html" rel="prev">← Mon 14 Dec</a>
                     <a href="archive.html">Archive</a>
                 </nav>
             </div>
             <div class="stats-strip">
-                <span class="stat"><span class="stat-value">7</span>items</span>
-                <span class="stat is-critical"><span class="stat-value">1</span>critical</span>
-                <span class="stat">Covers Fri 11 Dec 07:45 → Mon 14 Dec 07:46</span>
+                <span class="stat"><span class="stat-value">9</span>items</span>
+                <span class="stat">Covers Mon 14 Dec 07:46 → Tue 15 Dec 07:46</span>
             </div>
         </header>
 
         <section class="panel" aria-labelledby="topTitle">
             <h2 class="panel-title" id="topTitle">Top stories</h2>
             <ol class="top-list">
-                <li><a href="#item-popup-maker-feed-attack">Popup Maker&#x27;s poisoned notice feed backdoors WordPress sites through admin sessions</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
-                <li><a href="#item-azure-storage-outage">Azure storage failure takes down a dozen Microsoft services for about 11 hours</a><span class="top-cat">🌍 Big in tech</span></li>
-                <li><a href="#item-gpt-6-3-astra">OpenAI launches GPT-6.3 Astra, claiming a lead on agentic coding at lower cost</a><span class="top-cat">🤖 AI &amp; LLM</span></li>
+                <li><a href="#item-vite-claude-backdoor">Attackers exploit a critical Vite flaw to steal Claude Code and Codex credentials</a><span class="top-cat">⚡ Web development &amp; performance</span></li>
+                <li><a href="#item-woocommerce-11-3-2">WooCommerce 11.3.2 patches undisclosed security flaws, possibly cross-site scripting</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
+                <li><a href="#item-nemesiis-agent-attacks">Attackers used an AI agent framework to exploit NemesIIS against 80+ US government sites</a><span class="top-cat">🌍 Big in tech</span></li>
             </ol>
         </section>
 
@@ -47,9 +46,9 @@
             <h2 class="panel-title" id="actionsTitle">To do</h2>
             <ul class="action-list">
                 <li>
-                    <div class="action-title">Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors<span class="badge">New</span></div>
+                    <div class="action-title">Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors</div>
                     <p class="action-detail">Core 1.17.1 to 1.24.0 loads a poisoned notice feed. Update via host panel or WP-CLI, list admins and plugins outside wp-admin, rotate credentials and regenerate keys and salts.</p>
-                    <p class="action-meta">Raised today · <a href="https://securityonline.info/popup-maker-supply-chain-attack/" target="_blank" rel="noopener noreferrer">details</a></p>
+                    <p class="action-meta">Open since Mon 14 Dec · <a href="https://securityonline.info/popup-maker-supply-chain-attack/" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
                 <li>
                     <div class="action-title">Update ACF and ACF PRO to 6.8.13 on every client site</div>
@@ -62,9 +61,9 @@
                     <p class="action-meta">Open since Tue 1 Dec · <a href="https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
                 <li>
-                    <div class="action-title">Decide per client whether to turn off Cloudflare&#x27;s page insights sharing before 15 Jan 2027</div>
-                    <p class="action-detail">The setting is on by default for existing sites from that date and can be disabled per domain.</p>
-                    <p class="action-meta">Open since Fri 11 Dec · <a href="https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/" target="_blank" rel="noopener noreferrer">details</a></p>
+                    <div class="action-title">Update WooCommerce to 11.3.2 on client shops<span class="badge">New</span></div>
+                    <p class="action-detail">Security update covering versions 9.8.7 through 11.3.1; details are withheld.</p>
+                    <p class="action-meta">Raised today · <a href="https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
             </ul>
         </section>
@@ -76,35 +75,26 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🌍 Big in tech</h2>
-                <span class="category-count">3 items</span>
+                <span class="category-count">2 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-azure-storage-outage" data-tag="important">
+                <article class="item is-security" id="item-nemesiis-agent-attacks" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267" target="_blank" rel="noopener noreferrer">Azure storage failure takes down a dozen Microsoft services for about 11 hours</a></h3>
-                        <span class="item-tag" data-tag="important">❗ Important</span>
-                    </div>
-                    <p class="item-summary">Starting at about 17:30 UTC on 13 Dec, a faulty update to a host agent knocked out Azure Storage servers across several regions, hitting services such as Virtual Machines, SQL Database, Web Apps and Key Vault. The Register reports it was a bad update, not a cyberattack, and Microsoft has validated a recovery procedure.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Check whether any client site or backup runs on Azure and whether it recovered. Nothing to patch on your side.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-13">Sun 13 Dec</time></p>
-                </article>
-                <article class="item is-security" id="item-github-4300-repos" data-tag="security">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html" target="_blank" rel="noopener noreferrer">GitHub says the May breach took about 4,300 internal repos, including customer information</a></h3>
+                        <h3 class="item-title"><a href="https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528" target="_blank" rel="noopener noreferrer">Attackers used an AI agent framework to exploit NemesIIS against 80+ US government sites</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">GitHub&#x27;s completed review, published on 10 Dec, found customer-provided data such as support excerpts in the copied repositories, about 500 more repos than first reported. One repo held the key signing GitHub Enterprise Server update packages; it was replaced in May and GitHub reports no misuse.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> No data inside customer repositories was affected, per GitHub. If you or a client run self-hosted Enterprise Server, confirm the key rotation from 26 May was done.</p>
-                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-11">Fri 11 Dec</time></p>
+                    <p class="item-summary">Security firms say a Chinese-speaking intruder used the ARTEX agentic framework to compromise at least 80 internet-facing US government websites in under 13 hours through NemesIIS (CVE-2026-142748), a critical Microsoft .NET Framework flaw. SOCRadar counted 150 webshells on 92 servers across 78 organisations as of Saturday.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do on WordPress hosting itself, but it shows how fast a published flaw is now weaponised. If a client runs IIS or .NET servers, check that Microsoft&#x27;s patch is applied.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
                 </article>
-                <article class="item" id="item-cloudflare-belgium-dns" data-tag="deadline">
+                <article class="item" id="item-openai-skydive" data-tag="new">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/" target="_blank" rel="noopener noreferrer">Cloudflare will withdraw its 1.1.1.1 resolver from Belgium on 2 January 2027</a></h3>
-                        <span class="item-tag" data-tag="deadline">⏰ Deadline</span>
+                        <h3 class="item-title"><a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">OpenAI launches Skydive, real-time computer control in the ChatGPT Mac app</a></h3>
+                        <span class="item-tag" data-tag="new">🆕 New</span>
                     </div>
-                    <p class="item-summary">A Brussels court order to block copyright-infringing sites carries penalties of up to €100,000 a day, and Cloudflare says pulling the resolver is its only option while it appeals. The order also targets Google Public DNS and Cisco OpenDNS.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Matters only for clients or users in Belgium: devices with hardcoded 1.1.1.1 will stop resolving. The resolver is separate from Cloudflare&#x27;s CDN and DNS hosting for your sites.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-13">Sun 13 Dec</time></p>
+                    <p class="item-summary">OpenAI says Skydive lets ChatGPT see and operate your Mac by voice or text at over 10 times the speed of its existing computer use. It rolled out on 14 Dec to Pro users outside the EEA, UK and Switzerland, and to Business Premium users globally; Windows is planned.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> A direct rival to Claude&#x27;s Mac computer control. Not available to you in France for now unless you have a Business Premium plan.</p>
+                    <p class="item-meta"><a class="item-source" href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">via OpenAI</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -115,23 +105,23 @@
                 <span class="category-count">2 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-gpt-6-3-astra" data-tag="new">
+                <article class="item" id="item-gemini-agent" data-tag="new">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">OpenAI launches GPT-6.3 Astra, claiming a lead on agentic coding at lower cost</a></h3>
+                        <h3 class="item-title"><a href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/" target="_blank" rel="noopener noreferrer">Google starts rolling out a free Gemini Agent in the Gemini app</a></h3>
                         <span class="item-tag" data-tag="new">🆕 New</span>
                     </div>
-                    <p class="item-summary">OpenAI&#x27;s new flagship scores 67.3% on Terminal-Bench 4.1 at $4.40 per task, against 65.8% at $49.98 for Claude Fable 5.2, according to OpenAI&#x27;s own benchmark table. It can process audio and video directly, and ChatGPT Plus, Pro and Business usage is tripled compared with GPT-6.2 Astra.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> These are vendor benchmarks, but the cost-per-task gap is large enough to test against Claude Code on one of your own builds. GitHub Copilot also made the model generally available.</p>
-                    <p class="item-meta"><a class="item-source" href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">via OpenAI</a> · published <time datetime="2026-12-11">Fri 11 Dec</time></p>
+                    <p class="item-summary">Ars Technica reports that the free Gemini Agent began rolling out on 14 Dec, living in a single continuous chat across mobile, web, macOS and Windows.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Another general-purpose agent competing with Claude. Nothing to change in your workflow, but clients may start asking about it.</p>
+                    <p class="item-meta"><a class="item-source" href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/" target="_blank" rel="noopener noreferrer">via Ars Technica</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
                 </article>
-                <article class="item" id="item-anthropic-user-survey" data-tag="trend">
+                <article class="item" id="item-claude-code-2-1-347" data-tag="update">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank" rel="noopener noreferrer">Anthropic surveys 490,074 Claude users: safer AI is the top request</a></h3>
-                        <span class="item-tag" data-tag="trend">📈 Trend</span>
+                        <h3 class="item-title"><a href="https://code.claude.com/docs/en/changelog#2-1-347" target="_blank" rel="noopener noreferrer">Claude Code 2.1.347 refuses to rm your home folder and prompts to allow auto-mode blocks</a></h3>
+                        <span class="item-tag" data-tag="update">🔄 Update</span>
                     </div>
-                    <p class="item-summary">Anthropic asked users in 180 countries what they want from the company; 32% said safer AI development and 27% better access. Among self-employed software and IT respondents, negative views of AI&#x27;s economic effect outweighed positive by 3%, TechCrunch reports.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do. Anthropic says the sample is self-selected and not representative.</p>
-                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-13">Sun 13 Dec</time></p>
+                    <p class="item-summary">Claude Code 2.1.347, released on 14 Dec, adds a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level system folder, even in a script. When auto mode blocks an action, a prompt now lets you allow it once (ctrl+x o) or always (ctrl+x y).</p>
+                    <p class="item-why"><strong>Why it matters:</strong> A useful safety net when you run Claude Code on client servers or local WordPress folders. Run <code>claude --version</code> and update.</p>
+                    <p class="item-meta"><a class="item-source" href="https://code.claude.com/docs/en/changelog#2-1-347" target="_blank" rel="noopener noreferrer">via Claude Code changelog</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -139,17 +129,26 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>📦 WordPress &amp; Bricks</h2>
-                <span class="category-count">1 item</span>
+                <span class="category-count">2 items</span>
             </summary>
             <div class="items-list">
-                <article class="item is-critical" id="item-popup-maker-feed-attack" data-tag="security">
+                <article class="item is-security" id="item-woocommerce-11-3-2" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://securityonline.info/popup-maker-supply-chain-attack/" target="_blank" rel="noopener noreferrer">Popup Maker&#x27;s poisoned notice feed backdoors WordPress sites through admin sessions</a></h3>
+                        <h3 class="item-title"><a href="https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/" target="_blank" rel="noopener noreferrer">WooCommerce 11.3.2 patches undisclosed security flaws, possibly cross-site scripting</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">A malicious notice served by Popup Maker&#x27;s vendor-run feed ran script on every wp-admin page of sites running Core 1.17.1 through 1.24.0, installing a fake &quot;WP Uploads Manager&quot; plugin with hidden admins and PHP execution. Version 1.25.0 removes the feed; Wordfence says updating alone does not clean a compromised site.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> If any client site runs Popup Maker, do not open wp-admin to update: use your host panel or WP-CLI. Then list admins and plugins outside wp-admin, rotate passwords and regenerate keys and salts.</p>
-                    <p class="item-meta"><a class="item-source" href="https://securityonline.info/popup-maker-supply-chain-attack/" target="_blank" rel="noopener noreferrer">via Daily CyberSecurity</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                    <p class="item-summary">WooCommerce released a security update for versions 9.8.7 through 11.3.1, strengthening checks in its Interactivity API use for store notices, Mini-Cart item details and error messages. It has not published technical details; Search Engine Journal says it may lead to cross-site scripting.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Update every client shop running WooCommerce to 11.3.2 this week.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/" target="_blank" rel="noopener noreferrer">via Search Engine Journal</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                </article>
+                <article class="item" id="item-wp-2027-schedule" data-tag="update">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://make.wordpress.org/core/2026/12/14/2027-majors/" target="_blank" rel="noopener noreferrer">WordPress proposes three 2027 releases: 7.3 on 20 April, 7.4 on 27 July, 7.5 on 16 November</a></h3>
+                        <span class="item-tag" data-tag="update">🔄 Update</span>
+                    </div>
+                    <p class="item-summary">A core proposal published on 14 Dec sets final release dates of 20 April, 27 July and 16 November 2027, each with a four-week beta and three-week release candidate period. It is still a proposal open for comment.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Gives you dates to plan client update windows and Bricks, ACF and WPML compatibility checks.</p>
+                    <p class="item-meta"><a class="item-source" href="https://make.wordpress.org/core/2026/12/14/2027-majors/" target="_blank" rel="noopener noreferrer">via Make WordPress Core</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -157,17 +156,35 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>⚡ Web development &amp; performance</h2>
-                <span class="category-count">1 item</span>
+                <span class="category-count">3 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-ga4-generative-ai-report" data-tag="tool">
+                <article class="item is-security" id="item-vite-claude-backdoor" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/" target="_blank" rel="noopener noreferrer">GA4 adds a Generative AI report for AI Overviews and AI Mode clicks</a></h3>
-                        <span class="item-tag" data-tag="tool">🔧 Tool</span>
+                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html" target="_blank" rel="noopener noreferrer">Attackers exploit a critical Vite flaw to steal Claude Code and Codex credentials</a></h3>
+                        <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">The report shows impressions, clicks and CTR from AI Overviews and AI Mode per page, drawn from a linked Search Console property, with data back to 18 May 2026. Google also added a generativeAi scope to the Search Console API on 9 Dec.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> You can add AI-search clicks to client reports from GA4 once the Search Console link is set. The report is unpublished until you publish the Search Console collection from the Library.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/" target="_blank" rel="noopener noreferrer">via Search Engine Journal</a> · published <time datetime="2026-12-11">Fri 11 Dec</time></p>
+                    <p class="item-summary">Threat actors are exploiting CVE-2026-140097 (CVSS 9.1) in Vite to plant an implant that harvests credentials of AI coding tools, including the Claude Code login, plus .env files, AWS and Kubernetes configs. Exploitation needs a Vite dev server reachable from the network via --host or server.host. Lupovis saw three implant versions in seven hours on 12 Dec.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If you run a Vite dev server for Bricks or theme work, do not expose it with --host on an untrusted network, and update Vite. Rotate your Claude login if a dev server was ever exposed.</p>
+                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                </article>
+                <article class="item" id="item-safari-27-3" data-tag="new">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://webkit.org/blog/18661/webkit-features-for-safari-27-3/" target="_blank" rel="noopener noreferrer">Safari 27.3 ships Temporal, CSS if() and @function, and popover=&quot;hint&quot;</a></h3>
+                        <span class="item-tag" data-tag="new">🆕 New</span>
+                    </div>
+                    <p class="item-summary">Safari 27.3, out on 14 Dec, supports Temporal in JavaScript, @function, if(), attr(), random-item() and corner-shape in CSS, and popover=&quot;hint&quot;, closedby and interactive-widget in HTML. WebKit counts 87 new features and 435 bug fixes.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Temporal and CSS if() are now usable in Safari, which makes them easier to adopt with progressive enhancement on client sites.</p>
+                    <p class="item-meta"><a class="item-source" href="https://webkit.org/blog/18661/webkit-features-for-safari-27-3/" target="_blank" rel="noopener noreferrer">via WebKit</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                </article>
+                <article class="item" id="item-npm-bypass-2fa" data-tag="deadline">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" target="_blank" rel="noopener noreferrer">npm will end direct publishing with bypass-2FA tokens on 28 February 2027</a></h3>
+                        <span class="item-tag" data-tag="deadline">⏰ Deadline</span>
+                    </div>
+                    <p class="item-summary">GitHub says npm is targeting 28 Feb 2027 to end direct publishing with granular access tokens that bypass 2FA, and will expire all such tokens then. It recommends trusted publishing or staged publishing with maintainer approval.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Only matters if you publish npm packages from CI for your own plugins or tooling; otherwise nothing to do.</p>
+                    <p class="item-meta"><a class="item-source" href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" target="_blank" rel="noopener noreferrer">via GitHub Changelog</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -175,7 +192,7 @@
 
 
         <footer class="footer">
-            <p>55 of 55 sources read · 11 searches · 17 pages opened</p>
+            <p>55 of 55 sources read · 5 searches · 17 pages opened</p>
             <p>Daily Tech Watch · Stellar Web Solutions · <a href="archive.html">Archive</a></p>
         </footer>
     </div>

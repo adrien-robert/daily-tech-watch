@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-15",
+  "window": { "from": "2026-12-14T07:46+01:00", "to": "2026-12-15T07:46+01:00" },
+  "top": ["vite-claude-backdoor", "woocommerce-11-3-2", "nemesiis-agent-attacks"],
+  "items": [
+    {
+      "id": "nemesiis-agent-attacks",
+      "category": "wider",
+      "tag": "security",
+      "title": "Attackers used an AI agent framework to exploit NemesIIS against 80+ US government sites",
+      "summary": "Security firms say a Chinese-speaking intruder used the ARTEX agentic framework to compromise at least 80 internet-facing US government websites in under 13 hours through NemesIIS (CVE-2026-142748), a critical Microsoft .NET Framework flaw. SOCRadar counted 150 webshells on 92 servers across 78 organisations as of Saturday.",
+      "why": "Nothing to do on WordPress hosting itself, but it shows how fast a published flaw is now weaponised. If a client runs IIS or .NET servers, check that Microsoft's patch is applied.",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+      "source": "The Register",
+      "published": "2026-12-14",
+      "verified": "page"
+    },
+    {
+      "id": "openai-skydive",
+      "category": "wider",
+      "tag": "new",
+      "title": "OpenAI launches Skydive, real-time computer control in the ChatGPT Mac app",
+      "summary": "OpenAI says Skydive lets ChatGPT see and operate your Mac by voice or text at over 10 times the speed of its existing computer use. It rolled out on 14 Dec to Pro users outside the EEA, UK and Switzerland, and to Business Premium users globally; Windows is planned.",
+      "why": "A direct rival to Claude's Mac computer control. Not available to you in France for now unless you have a Business Premium plan.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "published": "2026-12-14",
+      "verified": "page"
+    },
+    {
+      "id": "gemini-agent",
+      "category": "ai",
+      "tag": "new",
+      "title": "Google starts rolling out a free Gemini Agent in the Gemini app",
+      "summary": "Ars Technica reports that the free Gemini Agent began rolling out on 14 Dec, living in a single continuous chat across mobile, web, macOS and Windows.",
+      "why": "Another general-purpose agent competing with Claude. Nothing to change in your workflow, but clients may start asking about it.",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica",
+      "published": "2026-12-14",
+      "verified": "page"
+    },
+    {
+      "id": "claude-code-2-1-347",
+      "category": "ai",
+      "tag": "update",
+      "title": "Claude Code 2.1.347 refuses to rm your home folder and prompts to allow auto-mode blocks",
+      "summary": "Claude Code 2.1.347, released on 14 Dec, adds a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level system folder, even in a script. When auto mode blocks an action, a prompt now lets you allow it once (ctrl+x o) or always (ctrl+x y).",
+      "why": "A useful safety net when you run Claude Code on client servers or local WordPress folders. Run `claude --version` and update.",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-347",
+      "source": "Claude Code changelog",
+      "published": "2026-12-14",
+      "verified": "page"
+    },
+    {
+      "id": "vite-claude-backdoor",
+      "category": "webdev",
+      "tag": "security",
+      "title": "Attackers exploit a critical Vite flaw to steal Claude Code and Codex credentials",
+      "summary": "Threat actors are exploiting CVE-2026-140097 (CVSS 9.1) in Vite to plant an implant that harvests credentials of AI coding tools, including the Claude Code login, plus .env files, AWS and Kubernetes configs. Exploitation needs a Vite dev server reachable from the network via --host or server.host. Lupovis saw three implant versions in seven hours on 12 Dec.",
+      "why": "If you run a Vite dev server for Bricks or theme work, do not expose it with --host on an untrusted network, and update Vite. Rotate your Claude login if a dev server was ever exposed.",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source": "The Hacker News",
+      "published": "2026-12-14",
+      "verified": "page"
+    },
+    {
+      "id": "woocommerce-11-3-2",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "WooCommerce 11.3.2 patches undisclosed security flaws, possibly cross-site scripting",
+      "summary": "WooCommerce released a security update for versions 9.8.7 through 11.3.1, strengthening checks in its Interactivity API use for store notices, Mini-Cart item details and error messages. It has not published technical details; Search Engine Journal says it may lead to cross-site scripting.",
+      "why": "Update every client shop running WooCommerce to 11.3.2 this week.",
+      "url": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/",
+      "source": "Search Engine Journal",
+      "published": "2026-12-14",
+      "verified": "page"
+    },
+    {
+      "id": "wp-2027-schedule",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "WordPress proposes three 2027 releases: 7.3 on 20 April, 7.4 on 27 July, 7.5 on 16 November",
+      "summary": "A core proposal published on 14 Dec sets final release dates of 20 April, 27 July and 16 November 2027, each with a four-week beta and three-week release candidate period. It is still a proposal open for comment.",
+      "why": "Gives you dates to plan client update windows and Bricks, ACF and WPML compatibility checks.",
+      "url": "https://make.wordpress.org/core/2026/12/14/2027-majors/",
+      "source": "Make WordPress Core",
+      "published": "2026-12-14",
+      "verified": "page"
+    },
+    {
+      "id": "safari-27-3",
+      "category": "webdev",
+      "tag": "new",
+      "title": "Safari 27.3 ships Temporal, CSS if() and @function, and popover=\"hint\"",
+      "summary": "Safari 27.3, out on 14 Dec, supports Temporal in JavaScript, @function, if(), attr(), random-item() and corner-shape in CSS, and popover=\"hint\", closedby and interactive-widget in HTML. WebKit counts 87 new features and 435 bug fixes.",
+      "why": "Temporal and CSS if() are now usable in Safari, which makes them easier to adopt with progressive enhancement on client sites.",
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "source": "WebKit",
+      "published": "2026-12-14",
+      "verified": "page"
+    },
+    {
+      "id": "npm-bypass-2fa",
+      "category": "webdev",
+      "tag": "deadline",
+      "title": "npm will end direct publishing with bypass-2FA tokens on 28 February 2027",
+      "summary": "GitHub says npm is targeting 28 Feb 2027 to end direct publishing with granular access tokens that bypass 2FA, and will expire all such tokens then. It recommends trusted publishing or staged publishing with maintainer approval.",
+      "why": "Only matters if you publish npm packages from CI for your own plugins or tooling; otherwise nothing to do.",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+      "source": "GitHub Changelog",
+      "published": "2026-12-14",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-popup-maker",
+      "title": "Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors",
+      "detail": "Core 1.17.1 to 1.24.0 loads a poisoned notice feed. Update via host panel or WP-CLI, list admins and plugins outside wp-admin, rotate credentials and regenerate keys and salts.",
+      "status": "open",
+      "opened": "2026-12-14",
+      "url": "https://securityonline.info/popup-maker-supply-chain-attack/"
+    },
+    {
+      "id": "update-acf-6-8-13",
+      "title": "Update ACF and ACF PRO to 6.8.13 on every client site",
+      "detail": "The release fixes several security issues, and ACF recommends upgrading as soon as possible. Clear page caches on sites with front-end forms.",
+      "status": "open",
+      "opened": "2026-12-10",
+      "url": "https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/"
+    },
+    {
+      "id": "update-litespeed-cache",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.",
+      "status": "open",
+      "opened": "2026-12-01",
+      "url": "https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/"
+    },
+    {
+      "id": "update-woocommerce-11-3-2",
+      "title": "Update WooCommerce to 11.3.2 on client shops",
+      "detail": "Security update covering versions 9.8.7 through 11.3.1; details are withheld.",
+      "status": "new",
+      "opened": "2026-12-15",
+      "url": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/"
+    }
+  ],
+  "run": { "sources_ok": 55, "sources_total": 55, "failed": [], "searches": 5, "pages_opened": 17 }
+}
