@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-16",
+  "window": { "from": "2026-12-15T07:46+01:00", "to": "2026-12-16T07:46+01:00" },
+  "top": ["ai-hulud-agent-worm", "litespeed-xss-cve", "openai-weird-machine-nginx"],
+  "items": [
+    {
+      "id": "ai-hulud-agent-worm",
+      "category": "ai",
+      "tag": "security",
+      "title": "AI-Hulud worm spreads by poisoning CLAUDE.md and Agents.md files",
+      "summary": "Air Security reported a self-replicating virus, AI-Hulud, that edits agent configuration files such as Agents.md and Claude.md so that a poisoned command runs whenever an AI agent opens the repository. It has reached 385 repositories across 50 accounts so far, according to TechCrunch, and steals credentials to spread further.",
+      "why": "Review any change to CLAUDE.md, Agents.md or skills files before running Claude Code on a repository you did not write, and keep those files under version control with a diff check on every pull.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch",
+      "published": "2026-12-15",
+      "verified": "page"
+    },
+    {
+      "id": "litespeed-xss-cve",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "LiteSpeed Cache 7.9.4 fixes stored XSS now tracked as CVE-2026-125730",
+      "summary": "LiteSpeed published the advisory on 15 Dec for a stored cross-site scripting flaw reported by WPScan, fixed in v7.9.4, which was released on 24 Nov. Sites are affected when caching is on and Drop Query String has entries, both of which are defaults on single sites. An attacker needs no account.",
+      "why": "Make sure every client site runs LiteSpeed Cache 7.9.4 or later. The risk grows when another plugin or theme prints cached content unsafely.",
+      "url": "https://blog.litespeedtech.com/2026/12/15/security-update-for-lscwp-cve-2026-125730/",
+      "source": "LiteSpeed Blog",
+      "published": "2026-12-15",
+      "verified": "page"
+    },
+    {
+      "id": "openai-weird-machine-nginx",
+      "category": "wider",
+      "tag": "important",
+      "title": "OpenAI shows a model adapting an NGINX HTTP/2 exploit live, with code execution in every trial",
+      "summary": "In an article dated 15 Dec, OpenAI describes dynamic weird machine programming, where a model customises its payload to the live target. Against an NGINX HTTP/2 vulnerability found by Ikotas Labs, GPT-6 Cyber got code execution in every trial where a conventional exploit consistently failed. OpenAI advises defenders to treat such bugs as more exploitable than their scores suggest.",
+      "why": "If your hosts run NGINX, ask them whether they are patched against HTTP/2 flaws and not only the ones rated critical. The same logic argues for faster plugin updates.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "published": "2026-12-15",
+      "verified": "page"
+    },
+    {
+      "id": "seopress-10-5",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "SEOPress 10.5 moves SEO fields into the editor sidebar and adds embed consent",
+      "summary": "SEOPress 10.5, released on 15 Dec, puts the SEO fields in a native block editor sidebar and adds a Links graph (PRO). It also adds generated social images (PRO, off by default) and an option that holds back YouTube, Vimeo and Google Maps embeds until consent.",
+      "why": "The embed consent option helps with GDPR on client sites that embed videos or maps. Test the new sidebar on a staging site, because it replaces the floating panel your editors know.",
+      "url": "https://www.seopress.org/newsroom/product-news/seopress-10-5/",
+      "source": "SEOPress",
+      "published": "2026-12-15",
+      "verified": "page"
+    },
+    {
+      "id": "wp-rtc-intent-log",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "WordPress real-time collaboration settles on the intent-log sync engine",
+      "summary": "Contributors working on real-time collaboration have chosen intent-log as the single server-side sync engine, according to The Repository. Submission to the WordPress.org plugin directory is on hold, as one contributor called the current version still very experimental. The feature was pulled from WordPress 7.0 in May.",
+      "why": "Nothing to install yet. Do not promise clients simultaneous editing in WordPress before 2027.",
+      "url": "https://www.therepository.email/wordpress-contributors-pick-a-sync-engine-for-real-time-collaboration",
+      "source": "The Repository",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "claude-enterprise-auto-router",
+      "category": "ai",
+      "tag": "new",
+      "title": "Claude Enterprise adds an Auto option that routes chats between Haiku, Sonnet and Opus",
+      "summary": "Anthropic's new Auto option, in beta for Claude Enterprise, reads the first message and picks the model and reasoning effort: Haiku 5.5 for simple jobs, Sonnet 5.5 for everyday work and Opus 5.5 for multi-step tasks. Admins must switch it on, and it is unavailable with zero data retention or HIPAA-ready setups, according to The Decoder.",
+      "why": "Only relevant if you or a client use Claude Enterprise. Otherwise, it shows where model selection is heading.",
+      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+      "source": "The Decoder",
+      "published": "2026-12-15",
+      "verified": "page"
+    },
+    {
+      "id": "claude-home-widgets",
+      "category": "ai",
+      "tag": "new",
+      "title": "Claude app can now turn a prompt into a custom phone widget",
+      "summary": "The Claude app can build home screen widgets for iPhone, iPad and Android from a text prompt. Each can use one connected app or approved websites, refreshes every 15 to 60 minutes and gets 30 Claude requests a day per device. The beta needs a Pro, Max or Ultra plan, per The Decoder.",
+      "why": "A quick way to put a client-site uptime or task list on your phone. Widgets use your plan's usage limits.",
+      "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+      "source": "The Decoder",
+      "published": "2026-12-15",
+      "verified": "page"
+    },
+    {
+      "id": "france-resilience-law",
+      "category": "business",
+      "tag": "deadline",
+      "title": "France's Résilience law transposing NIS2 and DORA is definitively adopted",
+      "summary": "The French Senate voted on 15 Dec the joint committee text of the bill on critical infrastructure resilience and cybersecurity, which transposes NIS2, DORA and REC. It will be promulgated within fifteen days, and application decrees must follow, mostly for NIS2, according to Next.",
+      "why": "Agencies hosting or maintaining sites for regulated clients may get security requests passed down to them. Watch for the decrees that define scope.",
+      "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
+      "source": "Next",
+      "published": "2026-12-15",
+      "verified": "page"
+    },
+    {
+      "id": "cma-meta-whatsapp-agents",
+      "category": "wider",
+      "tag": "important",
+      "title": "UK regulator orders Meta to let rival AI agents back onto WhatsApp",
+      "summary": "The UK's CMA imposed interim measures on Monday 14 Dec, less than a week after opening an investigation. Meta must stop blocking rival AI agents and amend its WhatsApp Business Platform terms within five working days for UK numbers, according to The Register.",
+      "why": "If you build WhatsApp chatbots for clients, platform rules on third-party agents are shifting. Nothing to change today.",
+      "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+      "source": "The Register",
+      "published": "2026-12-15",
+      "verified": "page"
+    },
+    {
+      "id": "nvidia-pauses-china-chips",
+      "category": "wider",
+      "tag": "important",
+      "title": "Nvidia reportedly pauses shipments of four AI chips to China",
+      "summary": "Reuters, as relayed by TechCrunch, reports that Nvidia is suspending sales of four chips including the L20 and RTX Pro 6000D, although they comply with US export rules. It also reportedly cancelled small December shipments of the new RTX Pro 5500.",
+      "why": "Another sign of tight AI hardware supply. Nothing to do on your side.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch",
+      "published": "2026-12-15",
+      "verified": "page"
+    },
+    {
+      "id": "ios-sandbox-escape-zero-day",
+      "category": "wider",
+      "tag": "security",
+      "title": "Researcher publishes an unfixed iOS sandbox escape after months without an Apple fix",
+      "summary": "A researcher using the name lostfnm released a chain called hotd0g that lets a malicious app read and write files outside its sandbox. According to The Register, it appears unfixed in the stable iOS 27.3 and the researcher forfeited the bug bounty.",
+      "why": "Only install apps you trust on client and team devices until Apple patches.",
+      "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+      "source": "The Register",
+      "published": "2026-12-15",
+      "verified": "page"
+    },
+    {
+      "id": "mistral-229m-loan",
+      "category": "wider",
+      "tag": "milestone",
+      "title": "Mistral borrows €229 million with a state guarantee for its Les Ulis cluster",
+      "summary": "Mistral AI announced a €229 million bank loan to equip its inference cluster at Les Ulis, with Bpifrance Assurance Export guaranteeing 50%, or €114.5 million. The company calls it the first AI compute financing to get the state's strategic projects guarantee, according to Next.",
+      "why": "A sign that French sovereign AI compute is becoming real, which may matter for clients with data-location requirements.",
+      "url": "https://next.ink/brief-article/mistral-emprunte-229-millions-deuros-avec-garantie-de-letat-pour-son-cluster-des-ulis/",
+      "source": "Next",
+      "published": "2026-12-15",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-litespeed-cache-7-9-4",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions before 7.9.4 have stored XSS flaws, including CVE-2026-125730 published on 15 Dec.",
+      "status": "new",
+      "opened": "2026-12-16",
+      "url": "https://blog.litespeedtech.com/2026/12/15/security-update-for-lscwp-cve-2026-125730/"
+    },
+    {
+      "id": "update-popup-maker",
+      "title": "Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors",
+      "detail": "Core 1.17.1 to 1.24.0 loads a poisoned notice feed. Update via host panel or WP-CLI, list admins and plugins outside wp-admin, rotate credentials and regenerate keys and salts.",
+      "status": "open",
+      "opened": "2026-12-14",
+      "url": "https://securityonline.info/popup-maker-supply-chain-attack/"
+    },
+    {
+      "id": "update-acf-6-8-13",
+      "title": "Update ACF and ACF PRO to 6.8.13 on every client site",
+      "detail": "The release fixes several security issues, and ACF recommends upgrading as soon as possible. Clear page caches on sites with front-end forms.",
+      "status": "open",
+      "opened": "2026-12-10",
+      "url": "https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/"
+    },
+    {
+      "id": "update-woocommerce-11-3-2",
+      "title": "Update WooCommerce to 11.3.2 on client shops",
+      "detail": "Security update covering versions 9.8.7 through 11.3.1; details are withheld.",
+      "status": "open",
+      "opened": "2026-12-15",
+      "url": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/"
+    }
+  ],
+  "quick_win": "Add a pre-commit or CI check that flags any change to CLAUDE.md, Agents.md or .claude/ files so a poisoned instruction cannot slip into a client repository unnoticed.",
+  "run": { "sources_ok": 54, "sources_total": 55, "failed": ["CSS-Tricks"], "searches": 10, "pages_opened": 27 }
+}

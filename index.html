@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <meta name="color-scheme" content="dark">
-    <title>Daily Tech Watch · Tuesday 15 December 2026</title>
-    <meta name="description" content="9 items. Top story: Attackers exploit a critical Vite flaw to steal Claude Code and Codex credentials">
+    <title>Daily Tech Watch · Wednesday 16 December 2026</title>
+    <meta name="description" content="12 items. Top story: AI-Hulud worm spreads by poisoning CLAUDE.md and Agents.md files">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📡%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,30 +21,35 @@
             <h1>Daily Tech Watch</h1>
             <div class="header-rule"></div>
             <div class="header-meta">
-                <span class="meta-date">Tuesday 15 December 2026</span>
+                <span class="meta-date">Wednesday 16 December 2026</span>
                 <nav class="report-nav" aria-label="Other reports">
-                    <a href="2026-12-14-daily-tech-report.html" rel="prev">← Mon 14 Dec</a>
+                    <a href="2026-12-15-daily-tech-report.html" rel="prev">← Tue 15 Dec</a>
                     <a href="archive.html">Archive</a>
                 </nav>
             </div>
             <div class="stats-strip">
-                <span class="stat"><span class="stat-value">9</span>items</span>
-                <span class="stat">Covers Mon 14 Dec 07:46 → Tue 15 Dec 07:46</span>
+                <span class="stat"><span class="stat-value">12</span>items</span>
+                <span class="stat">Covers Tue 15 Dec 07:46 → Wed 16 Dec 07:46</span>
             </div>
         </header>
 
         <section class="panel" aria-labelledby="topTitle">
             <h2 class="panel-title" id="topTitle">Top stories</h2>
             <ol class="top-list">
-                <li><a href="#item-vite-claude-backdoor">Attackers exploit a critical Vite flaw to steal Claude Code and Codex credentials</a><span class="top-cat">⚡ Web development &amp; performance</span></li>
-                <li><a href="#item-woocommerce-11-3-2">WooCommerce 11.3.2 patches undisclosed security flaws, possibly cross-site scripting</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
-                <li><a href="#item-nemesiis-agent-attacks">Attackers used an AI agent framework to exploit NemesIIS against 80+ US government sites</a><span class="top-cat">🌍 Big in tech</span></li>
+                <li><a href="#item-ai-hulud-agent-worm">AI-Hulud worm spreads by poisoning CLAUDE.md and Agents.md files</a><span class="top-cat">🤖 AI &amp; LLM</span></li>
+                <li><a href="#item-litespeed-xss-cve">LiteSpeed Cache 7.9.4 fixes stored XSS now tracked as CVE-2026-125730</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
+                <li><a href="#item-openai-weird-machine-nginx">OpenAI shows a model adapting an NGINX HTTP/2 exploit live, with code execution in every trial</a><span class="top-cat">🌍 Big in tech</span></li>
             </ol>
         </section>
 
         <section class="panel panel-actions" aria-labelledby="actionsTitle">
             <h2 class="panel-title" id="actionsTitle">To do</h2>
             <ul class="action-list">
+                <li>
+                    <div class="action-title">Update LiteSpeed Cache to 7.9.4 on every client site<span class="badge">New</span></div>
+                    <p class="action-detail">Versions before 7.9.4 have stored XSS flaws, including CVE-2026-125730 published on 15 Dec.</p>
+                    <p class="action-meta">Raised today · <a href="https://blog.litespeedtech.com/2026/12/15/security-update-for-lscwp-cve-2026-125730/" target="_blank" rel="noopener noreferrer">details</a></p>
+                </li>
                 <li>
                     <div class="action-title">Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors</div>
                     <p class="action-detail">Core 1.17.1 to 1.24.0 loads a poisoned notice feed. Update via host panel or WP-CLI, list admins and plugins outside wp-admin, rotate credentials and regenerate keys and salts.</p>
@@ -56,14 +61,9 @@
                     <p class="action-meta">Open since Thu 10 Dec · <a href="https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
                 <li>
-                    <div class="action-title">Update LiteSpeed Cache to 7.9.4 on every client site</div>
-                    <p class="action-detail">Versions 7.9.3 and earlier have two stored XSS flaws, CVE-2026-130039 and CVE-2026-131695.</p>
-                    <p class="action-meta">Open since Tue 1 Dec · <a href="https://blog.litespeedtech.com/2026/11/30/security-updates-for-lscwp-cve-2026-130039/" target="_blank" rel="noopener noreferrer">details</a></p>
-                </li>
-                <li>
-                    <div class="action-title">Update WooCommerce to 11.3.2 on client shops<span class="badge">New</span></div>
+                    <div class="action-title">Update WooCommerce to 11.3.2 on client shops</div>
                     <p class="action-detail">Security update covering versions 9.8.7 through 11.3.1; details are withheld.</p>
-                    <p class="action-meta">Raised today · <a href="https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/" target="_blank" rel="noopener noreferrer">details</a></p>
+                    <p class="action-meta">Open since Tue 15 Dec · <a href="https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
             </ul>
         </section>
@@ -75,26 +75,53 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🌍 Big in tech</h2>
-                <span class="category-count">2 items</span>
+                <span class="category-count">5 items</span>
             </summary>
             <div class="items-list">
-                <article class="item is-security" id="item-nemesiis-agent-attacks" data-tag="security">
+                <article class="item" id="item-openai-weird-machine-nginx" data-tag="important">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528" target="_blank" rel="noopener noreferrer">Attackers used an AI agent framework to exploit NemesIIS against 80+ US government sites</a></h3>
+                        <h3 class="item-title"><a href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener noreferrer">OpenAI shows a model adapting an NGINX HTTP/2 exploit live, with code execution in every trial</a></h3>
+                        <span class="item-tag" data-tag="important">❗ Important</span>
+                    </div>
+                    <p class="item-summary">In an article dated 15 Dec, OpenAI describes dynamic weird machine programming, where a model customises its payload to the live target. Against an NGINX HTTP/2 vulnerability found by Ikotas Labs, GPT-6 Cyber got code execution in every trial where a conventional exploit consistently failed. OpenAI advises defenders to treat such bugs as more exploitable than their scores suggest.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If your hosts run NGINX, ask them whether they are patched against HTTP/2 flaws and not only the ones rated critical. The same logic argues for faster plugin updates.</p>
+                    <p class="item-meta"><a class="item-source" href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener noreferrer">via OpenAI</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
+                </article>
+                <article class="item" id="item-cma-meta-whatsapp-agents" data-tag="important">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672" target="_blank" rel="noopener noreferrer">UK regulator orders Meta to let rival AI agents back onto WhatsApp</a></h3>
+                        <span class="item-tag" data-tag="important">❗ Important</span>
+                    </div>
+                    <p class="item-summary">The UK&#x27;s CMA imposed interim measures on Monday 14 Dec, less than a week after opening an investigation. Meta must stop blocking rival AI agents and amend its WhatsApp Business Platform terms within five working days for UK numbers, according to The Register.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If you build WhatsApp chatbots for clients, platform rules on third-party agents are shifting. Nothing to change today.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
+                </article>
+                <article class="item" id="item-nvidia-pauses-china-chips" data-tag="important">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" target="_blank" rel="noopener noreferrer">Nvidia reportedly pauses shipments of four AI chips to China</a></h3>
+                        <span class="item-tag" data-tag="important">❗ Important</span>
+                    </div>
+                    <p class="item-summary">Reuters, as relayed by TechCrunch, reports that Nvidia is suspending sales of four chips including the L20 and RTX Pro 6000D, although they comply with US export rules. It also reportedly cancelled small December shipments of the new RTX Pro 5500.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Another sign of tight AI hardware supply. Nothing to do on your side.</p>
+                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
+                </article>
+                <article class="item is-security" id="item-ios-sandbox-escape-zero-day" data-tag="security">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850" target="_blank" rel="noopener noreferrer">Researcher publishes an unfixed iOS sandbox escape after months without an Apple fix</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">Security firms say a Chinese-speaking intruder used the ARTEX agentic framework to compromise at least 80 internet-facing US government websites in under 13 hours through NemesIIS (CVE-2026-142748), a critical Microsoft .NET Framework flaw. SOCRadar counted 150 webshells on 92 servers across 78 organisations as of Saturday.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do on WordPress hosting itself, but it shows how fast a published flaw is now weaponised. If a client runs IIS or .NET servers, check that Microsoft&#x27;s patch is applied.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                    <p class="item-summary">A researcher using the name lostfnm released a chain called hotd0g that lets a malicious app read and write files outside its sandbox. According to The Register, it appears unfixed in the stable iOS 27.3 and the researcher forfeited the bug bounty.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Only install apps you trust on client and team devices until Apple patches.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
                 </article>
-                <article class="item" id="item-openai-skydive" data-tag="new">
+                <article class="item" id="item-mistral-229m-loan" data-tag="milestone">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">OpenAI launches Skydive, real-time computer control in the ChatGPT Mac app</a></h3>
-                        <span class="item-tag" data-tag="new">🆕 New</span>
+                        <h3 class="item-title"><a href="https://next.ink/brief-article/mistral-emprunte-229-millions-deuros-avec-garantie-de-letat-pour-son-cluster-des-ulis/" target="_blank" rel="noopener noreferrer">Mistral borrows €229 million with a state guarantee for its Les Ulis cluster</a></h3>
+                        <span class="item-tag" data-tag="milestone">🎯 Milestone</span>
                     </div>
-                    <p class="item-summary">OpenAI says Skydive lets ChatGPT see and operate your Mac by voice or text at over 10 times the speed of its existing computer use. It rolled out on 14 Dec to Pro users outside the EEA, UK and Switzerland, and to Business Premium users globally; Windows is planned.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> A direct rival to Claude&#x27;s Mac computer control. Not available to you in France for now unless you have a Business Premium plan.</p>
-                    <p class="item-meta"><a class="item-source" href="https://openai.com/index/meet-skydive" target="_blank" rel="noopener noreferrer">via OpenAI</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                    <p class="item-summary">Mistral AI announced a €229 million bank loan to equip its inference cluster at Les Ulis, with Bpifrance Assurance Export guaranteeing 50%, or €114.5 million. The company calls it the first AI compute financing to get the state&#x27;s strategic projects guarantee, according to Next.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> A sign that French sovereign AI compute is becoming real, which may matter for clients with data-location requirements.</p>
+                    <p class="item-meta"><a class="item-source" href="https://next.ink/brief-article/mistral-emprunte-229-millions-deuros-avec-garantie-de-letat-pour-son-cluster-des-ulis/" target="_blank" rel="noopener noreferrer">via Next</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -102,26 +129,35 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🤖 AI &amp; LLM</h2>
-                <span class="category-count">2 items</span>
+                <span class="category-count">3 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-gemini-agent" data-tag="new">
+                <article class="item is-security" id="item-ai-hulud-agent-worm" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/" target="_blank" rel="noopener noreferrer">Google starts rolling out a free Gemini Agent in the Gemini app</a></h3>
+                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/" target="_blank" rel="noopener noreferrer">AI-Hulud worm spreads by poisoning CLAUDE.md and Agents.md files</a></h3>
+                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                    </div>
+                    <p class="item-summary">Air Security reported a self-replicating virus, AI-Hulud, that edits agent configuration files such as Agents.md and Claude.md so that a poisoned command runs whenever an AI agent opens the repository. It has reached 385 repositories across 50 accounts so far, according to TechCrunch, and steals credentials to spread further.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Review any change to CLAUDE.md, Agents.md or skills files before running Claude Code on a repository you did not write, and keep those files under version control with a diff check on every pull.</p>
+                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
+                </article>
+                <article class="item" id="item-claude-enterprise-auto-router" data-tag="new">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/" target="_blank" rel="noopener noreferrer">Claude Enterprise adds an Auto option that routes chats between Haiku, Sonnet and Opus</a></h3>
                         <span class="item-tag" data-tag="new">🆕 New</span>
                     </div>
-                    <p class="item-summary">Ars Technica reports that the free Gemini Agent began rolling out on 14 Dec, living in a single continuous chat across mobile, web, macOS and Windows.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Another general-purpose agent competing with Claude. Nothing to change in your workflow, but clients may start asking about it.</p>
-                    <p class="item-meta"><a class="item-source" href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/" target="_blank" rel="noopener noreferrer">via Ars Technica</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                    <p class="item-summary">Anthropic&#x27;s new Auto option, in beta for Claude Enterprise, reads the first message and picks the model and reasoning effort: Haiku 5.5 for simple jobs, Sonnet 5.5 for everyday work and Opus 5.5 for multi-step tasks. Admins must switch it on, and it is unavailable with zero data retention or HIPAA-ready setups, according to The Decoder.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Only relevant if you or a client use Claude Enterprise. Otherwise, it shows where model selection is heading.</p>
+                    <p class="item-meta"><a class="item-source" href="https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/" target="_blank" rel="noopener noreferrer">via The Decoder</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
                 </article>
-                <article class="item" id="item-claude-code-2-1-347" data-tag="update">
+                <article class="item" id="item-claude-home-widgets" data-tag="new">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://code.claude.com/docs/en/changelog#2-1-347" target="_blank" rel="noopener noreferrer">Claude Code 2.1.347 refuses to rm your home folder and prompts to allow auto-mode blocks</a></h3>
-                        <span class="item-tag" data-tag="update">🔄 Update</span>
+                        <h3 class="item-title"><a href="https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/" target="_blank" rel="noopener noreferrer">Claude app can now turn a prompt into a custom phone widget</a></h3>
+                        <span class="item-tag" data-tag="new">🆕 New</span>
                     </div>
-                    <p class="item-summary">Claude Code 2.1.347, released on 14 Dec, adds a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level system folder, even in a script. When auto mode blocks an action, a prompt now lets you allow it once (ctrl+x o) or always (ctrl+x y).</p>
-                    <p class="item-why"><strong>Why it matters:</strong> A useful safety net when you run Claude Code on client servers or local WordPress folders. Run <code>claude --version</code> and update.</p>
-                    <p class="item-meta"><a class="item-source" href="https://code.claude.com/docs/en/changelog#2-1-347" target="_blank" rel="noopener noreferrer">via Claude Code changelog</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                    <p class="item-summary">The Claude app can build home screen widgets for iPhone, iPad and Android from a text prompt. Each can use one connected app or approved websites, refreshes every 15 to 60 minutes and gets 30 Claude requests a day per device. The beta needs a Pro, Max or Ultra plan, per The Decoder.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> A quick way to put a client-site uptime or task list on your phone. Widgets use your plan&#x27;s usage limits.</p>
+                    <p class="item-meta"><a class="item-source" href="https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/" target="_blank" rel="noopener noreferrer">via The Decoder</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -129,70 +165,66 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>📦 WordPress &amp; Bricks</h2>
-                <span class="category-count">2 items</span>
+                <span class="category-count">3 items</span>
             </summary>
             <div class="items-list">
-                <article class="item is-security" id="item-woocommerce-11-3-2" data-tag="security">
+                <article class="item is-security" id="item-litespeed-xss-cve" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/" target="_blank" rel="noopener noreferrer">WooCommerce 11.3.2 patches undisclosed security flaws, possibly cross-site scripting</a></h3>
+                        <h3 class="item-title"><a href="https://blog.litespeedtech.com/2026/12/15/security-update-for-lscwp-cve-2026-125730/" target="_blank" rel="noopener noreferrer">LiteSpeed Cache 7.9.4 fixes stored XSS now tracked as CVE-2026-125730</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">WooCommerce released a security update for versions 9.8.7 through 11.3.1, strengthening checks in its Interactivity API use for store notices, Mini-Cart item details and error messages. It has not published technical details; Search Engine Journal says it may lead to cross-site scripting.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Update every client shop running WooCommerce to 11.3.2 this week.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/" target="_blank" rel="noopener noreferrer">via Search Engine Journal</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                    <p class="item-summary">LiteSpeed published the advisory on 15 Dec for a stored cross-site scripting flaw reported by WPScan, fixed in v7.9.4, which was released on 24 Nov. Sites are affected when caching is on and Drop Query String has entries, both of which are defaults on single sites. An attacker needs no account.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Make sure every client site runs LiteSpeed Cache 7.9.4 or later. The risk grows when another plugin or theme prints cached content unsafely.</p>
+                    <p class="item-meta"><a class="item-source" href="https://blog.litespeedtech.com/2026/12/15/security-update-for-lscwp-cve-2026-125730/" target="_blank" rel="noopener noreferrer">via LiteSpeed Blog</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
                 </article>
-                <article class="item" id="item-wp-2027-schedule" data-tag="update">
+                <article class="item" id="item-seopress-10-5" data-tag="update">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://make.wordpress.org/core/2026/12/14/2027-majors/" target="_blank" rel="noopener noreferrer">WordPress proposes three 2027 releases: 7.3 on 20 April, 7.4 on 27 July, 7.5 on 16 November</a></h3>
+                        <h3 class="item-title"><a href="https://www.seopress.org/newsroom/product-news/seopress-10-5/" target="_blank" rel="noopener noreferrer">SEOPress 10.5 moves SEO fields into the editor sidebar and adds embed consent</a></h3>
                         <span class="item-tag" data-tag="update">🔄 Update</span>
                     </div>
-                    <p class="item-summary">A core proposal published on 14 Dec sets final release dates of 20 April, 27 July and 16 November 2027, each with a four-week beta and three-week release candidate period. It is still a proposal open for comment.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Gives you dates to plan client update windows and Bricks, ACF and WPML compatibility checks.</p>
-                    <p class="item-meta"><a class="item-source" href="https://make.wordpress.org/core/2026/12/14/2027-majors/" target="_blank" rel="noopener noreferrer">via Make WordPress Core</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                    <p class="item-summary">SEOPress 10.5, released on 15 Dec, puts the SEO fields in a native block editor sidebar and adds a Links graph (PRO). It also adds generated social images (PRO, off by default) and an option that holds back YouTube, Vimeo and Google Maps embeds until consent.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> The embed consent option helps with GDPR on client sites that embed videos or maps. Test the new sidebar on a staging site, because it replaces the floating panel your editors know.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.seopress.org/newsroom/product-news/seopress-10-5/" target="_blank" rel="noopener noreferrer">via SEOPress</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
+                </article>
+                <article class="item" id="item-wp-rtc-intent-log" data-tag="update">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://www.therepository.email/wordpress-contributors-pick-a-sync-engine-for-real-time-collaboration" target="_blank" rel="noopener noreferrer">WordPress real-time collaboration settles on the intent-log sync engine</a></h3>
+                        <span class="item-tag" data-tag="update">🔄 Update</span>
+                    </div>
+                    <p class="item-summary">Contributors working on real-time collaboration have chosen intent-log as the single server-side sync engine, according to The Repository. Submission to the WordPress.org plugin directory is on hold, as one contributor called the current version still very experimental. The feature was pulled from WordPress 7.0 in May.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Nothing to install yet. Do not promise clients simultaneous editing in WordPress before 2027.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.therepository.email/wordpress-contributors-pick-a-sync-engine-for-real-time-collaboration" target="_blank" rel="noopener noreferrer">via The Repository</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
                 </article>
             </div>
         </details>
 
         <details class="category" open>
             <summary class="category-header">
-                <h2>⚡ Web development &amp; performance</h2>
-                <span class="category-count">3 items</span>
+                <h2>💼 Agency business &amp; France</h2>
+                <span class="category-count">1 item</span>
             </summary>
             <div class="items-list">
-                <article class="item is-security" id="item-vite-claude-backdoor" data-tag="security">
+                <article class="item" id="item-france-resilience-law" data-tag="deadline">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html" target="_blank" rel="noopener noreferrer">Attackers exploit a critical Vite flaw to steal Claude Code and Codex credentials</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
-                    </div>
-                    <p class="item-summary">Threat actors are exploiting CVE-2026-140097 (CVSS 9.1) in Vite to plant an implant that harvests credentials of AI coding tools, including the Claude Code login, plus .env files, AWS and Kubernetes configs. Exploitation needs a Vite dev server reachable from the network via --host or server.host. Lupovis saw three implant versions in seven hours on 12 Dec.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> If you run a Vite dev server for Bricks or theme work, do not expose it with --host on an untrusted network, and update Vite. Rotate your Claude login if a dev server was ever exposed.</p>
-                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
-                </article>
-                <article class="item" id="item-safari-27-3" data-tag="new">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://webkit.org/blog/18661/webkit-features-for-safari-27-3/" target="_blank" rel="noopener noreferrer">Safari 27.3 ships Temporal, CSS if() and @function, and popover=&quot;hint&quot;</a></h3>
-                        <span class="item-tag" data-tag="new">🆕 New</span>
-                    </div>
-                    <p class="item-summary">Safari 27.3, out on 14 Dec, supports Temporal in JavaScript, @function, if(), attr(), random-item() and corner-shape in CSS, and popover=&quot;hint&quot;, closedby and interactive-widget in HTML. WebKit counts 87 new features and 435 bug fixes.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Temporal and CSS if() are now usable in Safari, which makes them easier to adopt with progressive enhancement on client sites.</p>
-                    <p class="item-meta"><a class="item-source" href="https://webkit.org/blog/18661/webkit-features-for-safari-27-3/" target="_blank" rel="noopener noreferrer">via WebKit</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
-                </article>
-                <article class="item" id="item-npm-bypass-2fa" data-tag="deadline">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" target="_blank" rel="noopener noreferrer">npm will end direct publishing with bypass-2FA tokens on 28 February 2027</a></h3>
+                        <h3 class="item-title"><a href="https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/" target="_blank" rel="noopener noreferrer">France&#x27;s Résilience law transposing NIS2 and DORA is definitively adopted</a></h3>
                         <span class="item-tag" data-tag="deadline">⏰ Deadline</span>
                     </div>
-                    <p class="item-summary">GitHub says npm is targeting 28 Feb 2027 to end direct publishing with granular access tokens that bypass 2FA, and will expire all such tokens then. It recommends trusted publishing or staged publishing with maintainer approval.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Only matters if you publish npm packages from CI for your own plugins or tooling; otherwise nothing to do.</p>
-                    <p class="item-meta"><a class="item-source" href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" target="_blank" rel="noopener noreferrer">via GitHub Changelog</a> · published <time datetime="2026-12-14">Mon 14 Dec</time></p>
+                    <p class="item-summary">The French Senate voted on 15 Dec the joint committee text of the bill on critical infrastructure resilience and cybersecurity, which transposes NIS2, DORA and REC. It will be promulgated within fifteen days, and application decrees must follow, mostly for NIS2, according to Next.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Agencies hosting or maintaining sites for regulated clients may get security requests passed down to them. Watch for the decrees that define scope.</p>
+                    <p class="item-meta"><a class="item-source" href="https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/" target="_blank" rel="noopener noreferrer">via Next</a> · published <time datetime="2026-12-15">Tue 15 Dec</time></p>
                 </article>
             </div>
         </details>
 
-
+        <div class="closing-sections">
+            <section class="closing-section">
+                <h2 class="closing-label is-quickwin">✨ Quick win</h2>
+                <p class="closing-content">Add a pre-commit or CI check that flags any change to CLAUDE.md, Agents.md or .claude/ files so a poisoned instruction cannot slip into a client repository unnoticed.</p>
+            </section>
+        </div>
 
         <footer class="footer">
-            <p>55 of 55 sources read · 5 searches · 17 pages opened</p>
+            <p>54 of 55 sources read · 10 searches · 27 pages opened<br>Not reachable today: CSS-Tricks</p>
             <p>Daily Tech Watch · Stellar Web Solutions · <a href="archive.html">Archive</a></p>
         </footer>
     </div>
