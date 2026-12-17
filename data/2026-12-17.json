@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-17",
+  "window": { "from": "2026-12-16T07:46+01:00", "to": "2026-12-17T07:46+01:00" },
+  "top": ["php-critical-security-release", "fortiweb-exploited", "bricks-2-5-1"],
+  "items": [
+    {
+      "id": "php-critical-security-release",
+      "category": "webdev",
+      "tag": "security",
+      "title": "PHP announces a critical security release for all supported versions on 17 Dec",
+      "summary": "The PHP security team says releases are scheduled for Thursday 17 December between 14:00 and 14:30 UTC and will address vulnerabilities in all supported PHP versions, the highest rated CRITICAL. The critical issues require non-default configuration or uncommon setups. Fixed version numbers and details will be published with the releases.",
+      "why": "Your client sites run on PHP at their hosts. Once the fixed versions are out, ask hosts that do not patch automatically to upgrade; the critical issues need unusual setups, so most sites are probably not exposed.",
+      "url": "https://www.php.net/index.php#2026-12-16-1",
+      "source": "PHP.net",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "fortiweb-exploited",
+      "category": "wider",
+      "tag": "security",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "summary": "CVE-2026-142383 (CVSS 9.8) is an authentication bypass in the FortiWeb management GUI, patched by Fortinet on 9 Dec. Lava Security says attacks began on 15 Dec, with accounts created and configurations stolen. Fortinet's advisory does not mention exploitation.",
+      "why": "Only matters if you or a client run FortiWeb firewalls. Otherwise nothing to do, but it shows how fast patched flaws are now attacked.",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "BleepingComputer",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "cisco-asa-ftd-exploited",
+      "category": "wider",
+      "tag": "security",
+      "title": "Cisco discloses a CVSS 10.0 ASA and FTD VPN flaw exploited since November",
+      "summary": "CVE-2026-131524 allows an unauthenticated remote attacker to run code as root on Cisco Secure Firewall ASA and FTD devices with VPN enabled. Cisco learned of attacks in November; the fix shipped in September hardening releases, and CISA added the flaw to its exploited list. Four further VPN flaws were disclosed the same day.",
+      "why": "Relevant only if a client runs a Cisco firewall. A device patched in September is protected against this flaw but may still need the newer updates.",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source": "The Hacker News",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "redis-breach",
+      "category": "wider",
+      "tag": "security",
+      "title": "Redis confirms attackers took 8.4 MB of backups from 26 customer databases",
+      "summary": "Redis says an attacker used compromised GitHub tokens on 14 Dec to add malicious workflows to public and internal repositories and retrieved 8.4 MB of backup data from 26 entry-level databases. Redis reports no confirmed tampering of packages or container images and is rotating its APT repository signing key.",
+      "why": "If a host uses Redis object caching with packages from Redis's own APT repository, that is a question for them. For your own sites there is nothing to do.",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "Redis",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "google-ftc-settlement",
+      "category": "wider",
+      "tag": "important",
+      "title": "Google pays $1 billion to settle FTC claims and lets schools switch off AI in Search",
+      "summary": "On 16 Dec Google agreed to pay $1 billion over claims it deceptively rolled out Gemini to under-13s and collected their data, the largest COPPA penalty on record according to the FTC. School administrators will get a Search version without AI Overviews, AI Mode or Lens in the coming months.",
+      "why": "Nothing to do. It is the clearest sign yet that regulators will force opt-outs from AI features.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "Ars Technica",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "state-ags-ai-lawsuit",
+      "category": "wider",
+      "tag": "important",
+      "title": "Four US state attorneys general sue leading AI labs over high-risk AI",
+      "summary": "Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire filed a complaint in federal court on 16 Dec against Google, Anthropic, OpenAI, Meta, SpaceX and four Chinese firms. They ask the court to halt release of high-risk models until independent evaluators judge them reasonably safe. Anthropic told The Register it agrees AI needs regulation but disputes the claim that labs act unsafely.",
+      "why": "Nothing to do now. It could affect model availability and pricing, so keep it in mind if you depend on one provider.",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+      "source": "The Register",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "claude-code-2-1-349",
+      "category": "ai",
+      "tag": "update",
+      "title": "Claude Code 2.1.349 adds opt-in event subscriptions from MCP servers",
+      "summary": "Released on 16 Dec, the version lets Claude Code subscribe to events from MCP servers, as an opt-in beta on Pro, Max and Ultra. It also adds a built-in Claude Platform plugin that searches the API docs and a CLAUDE_CODE_WEB_SEARCH_MODEL setting.",
+      "why": "Event subscriptions could let a session react to something like a build or form event instead of polling. Try it on a test project first.",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-349",
+      "source": "Claude Code changelog",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "gemini-titanium",
+      "category": "ai",
+      "tag": "new",
+      "title": "Google launches Gemini Titanium, a dedicated cyber model, to select partners",
+      "summary": "Announced on 16 Dec, Titanium covers vulnerability discovery, exploitation, penetration testing, patching and malware analysis. Google says five researchers used it to find more than 100 zero-days in 48 hours and that it beats rival cyber models on several benchmarks. Access is limited to partners in the Fairwind programme.",
+      "why": "You cannot use it, but it points to more AI-found vulnerabilities, so expect faster plugin patch cycles.",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "bricks-2-5-1",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "Bricks 2.5.1 fixes large save errors and Google Fonts import failures",
+      "summary": "Released on 16 Dec, the update stops the builder resending unchanged global classes, which reduces HTTP 413 errors on sites with many classes. It restores Google Fonts imports stored outside the Media Library and fixes the Polylang licence check.",
+      "why": "If you hit 413 errors saving Bricks 2.5 pages with many global classes, update. WPML is not mentioned in the notes.",
+      "url": "https://bricksbuilder.io/release/bricks-2-5-1/",
+      "source": "Bricks",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "google-january-core-update",
+      "category": "webdev",
+      "tag": "important",
+      "title": "Google preannounces a January 2027 core update while December's is still rolling out",
+      "summary": "Google posted on 16 Dec that the January core update will focus on how its systems evaluate content, including freshness, especially for longer and more complex queries. No date is given. The December update began on 2 Dec and may take up to three weeks.",
+      "why": "Avoid judging client rankings until both updates settle, and tell clients to expect volatility into January.",
+      "url": "https://www.searchenginejournal.com/google-january-2027-core-update/601905/",
+      "source": "Search Engine Journal",
+      "published": "2026-12-16",
+      "verified": "page"
+    },
+    {
+      "id": "dirty-wrap-linux",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "Linux 'Dirty Wrap' kernel flaw gives local users root, with a public exploit",
+      "summary": "CVE-2026-145930 sits in the kernel's kTLS code and lets an unprivileged local user gain root; kernels from 4.20 are listed as affected. Fixed in stable releases including 6.1.195, 6.6.165, 6.12.122 and 6.18.68, and the exploit is public. No attacks have been reported.",
+      "why": "It needs code already running on the server, so it matters most on shared hosting. Ask your hosts whether their kernels are patched.",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "source": "The Hacker News",
+      "published": "2026-12-16",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-litespeed-cache-7-9-4",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions before 7.9.4 have stored XSS flaws, including CVE-2026-125730 published on 15 Dec.",
+      "status": "open",
+      "opened": "2026-12-16",
+      "url": "https://blog.litespeedtech.com/2026/12/15/security-update-for-lscwp-cve-2026-125730/"
+    },
+    {
+      "id": "update-popup-maker",
+      "title": "Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors",
+      "detail": "Core 1.17.1 to 1.24.0 loads a poisoned notice feed. Update via host panel or WP-CLI, list admins and plugins outside wp-admin, rotate credentials and regenerate keys and salts.",
+      "status": "open",
+      "opened": "2026-12-14",
+      "url": "https://securityonline.info/popup-maker-supply-chain-attack/"
+    },
+    {
+      "id": "update-acf-6-8-13",
+      "title": "Update ACF and ACF PRO to 6.8.13 on every client site",
+      "detail": "The release fixes several security issues, and ACF recommends upgrading as soon as possible. Clear page caches on sites with front-end forms.",
+      "status": "open",
+      "opened": "2026-12-10",
+      "url": "https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/"
+    },
+    {
+      "id": "update-woocommerce-11-3-2",
+      "title": "Update WooCommerce to 11.3.2 on client shops",
+      "detail": "Security update covering versions 9.8.7 through 11.3.1; details are withheld.",
+      "status": "open",
+      "opened": "2026-12-15",
+      "url": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/"
+    }
+  ],
+  "run": { "sources_ok": 55, "sources_total": 55, "failed": [], "searches": 5, "pages_opened": 21 }
+}
