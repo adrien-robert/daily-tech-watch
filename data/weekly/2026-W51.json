@@ -1,0 +1,95 @@
+{
+  "week": "2026-W51",
+  "from": "2026-12-14",
+  "to": "2026-12-18",
+  "summary": "A WordPress plugin week: Popup Maker's poisoned feed on Monday, then Meta Box, the plugin family you rely on, was under attack by Friday. In parallel, PHP shipped a large security release and attackers went after AI coding tools and their configuration files. You finish the week with five updates to run on client sites.",
+  "stories": [
+    {
+      "id": "plugin-patching-week",
+      "title": "A plugin patching week: Popup Maker, WooCommerce, LiteSpeed Cache, then Meta Box",
+      "what": "On 14 Dec a poisoned notice feed in Popup Maker was found running script in wp-admin and installing a backdoor plugin; version 1.25.0 removes the feed. WooCommerce 11.3.2 followed on 15 Dec with undisclosed security fixes, and LiteSpeed published CVE-2026-125730 for a stored XSS fixed in 7.9.4. On 17 Dec Patchstack saw the first attacks on CVE-2026-13355 (CVSS 9.8), which lets an unauthenticated visitor create administrator accounts through Meta Box AIO and two of its extensions.",
+      "now": "As of 18 Dec, Patchstack says Meta Box AIO 3.12.0, MB Frontend Submission 4.6.1 and MB User Profile 2.7.0 fix the flaw, and that exploitation attempts began on 17 Dec at 04:11 UTC.",
+      "now_url": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/",
+      "why": "Meta Box is the most urgent: it is in your stack and is being exploited. Then Popup Maker, which needs a cleanup check and not just an update, and then WooCommerce and LiteSpeed Cache.",
+      "items": ["2026-12-14/popup-maker-feed-attack", "2026-12-15/woocommerce-11-3-2", "2026-12-16/litespeed-xss-cve", "2026-12-18/meta-box-aio-exploited"]
+    },
+    {
+      "id": "php-and-server-patches",
+      "title": "PHP's critical release and a Linux root flaw: ask your hosts",
+      "what": "PHP announced on 16 Dec a security release for all supported branches, and on 17 Dec shipped 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 fixing 15 flaws. In the same days a public exploit appeared for the Linux 'Dirty Wrap' kernel flaw (CVE-2026-145930), and OpenAI showed a model adapting an NGINX HTTP/2 exploit live.",
+      "now": "As of 17 Dec, Patchstack checked the five critical PHP flaws against WordPress core and found a standard install on a standard PHP setup is not exposed, since they need non-default setups such as mod_php under Apache, the gb18030 charset or JIT. It still recommends installing the new versions.",
+      "now_url": "https://patchstack.com/articles/php-8-6-1-security-release-15-vulnerabilities-default-wordpress-sites-not-exposed/",
+      "why": "No emergency on standard hosting, but ask each host which PHP version it runs and whether it has rolled out the fix. PHP 8.2 reaches the end of security support on 31 Dec.",
+      "items": ["2026-12-16/openai-weird-machine-nginx", "2026-12-17/php-critical-security-release", "2026-12-17/dirty-wrap-linux", "2026-12-18/php-8-6-1-security"]
+    },
+    {
+      "id": "coding-agents-targeted",
+      "title": "Attackers go after AI coding tools: Vite dev servers and CLAUDE.md files",
+      "what": "On 15 Dec researchers reported that a critical Vite flaw (CVE-2026-140097) was being used to plant an implant that steals Claude Code and Codex credentials from dev servers exposed to the network. The next day came the AI-Hulud worm, which edits Agents.md and Claude.md files so a poisoned command runs whenever an agent opens a repository. The same week, an AI agent framework was used to compromise US government sites through the NemesIIS flaw.",
+      "now": "As of 18 Dec, The Hacker News reports that CISA added the Vite flaw to its Known Exploited Vulnerabilities catalog, with a federal fix deadline of 14 Dec, and that three versions of the implant were seen within seven hours on 12 Dec.",
+      "now_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "why": "Your daily tools are now a target. Keep Vite dev servers off the network, and review any change to CLAUDE.md, Agents.md or skills files before running Claude Code on a repository you did not write.",
+      "items": ["2026-12-15/nemesiis-agent-attacks", "2026-12-15/vite-claude-backdoor", "2026-12-16/ai-hulud-agent-worm"]
+    }
+  ],
+  "actions": [
+    {
+      "title": "Update Meta Box AIO to 3.12.0 and check for rogue admins",
+      "detail": "Versions up to 3.11.0 (and MB Frontend Submission up to 4.6.0, MB User Profile up to 2.6.0) let anyone create an administrator; attacks began on 17 Dec. List administrators and look for pages containing `mb_user_profile_register`.",
+      "opened": "2026-12-18",
+      "url": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/"
+    },
+    {
+      "title": "Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors",
+      "detail": "Update through the host panel or WP-CLI, list admins and plugins outside wp-admin, rotate passwords and regenerate keys and salts. Updating alone does not clean a compromised site.",
+      "opened": "2026-12-14",
+      "url": "https://securityonline.info/popup-maker-supply-chain-attack/"
+    },
+    {
+      "title": "Update WooCommerce to 11.3.2 on client shops",
+      "detail": "Security update covering versions 9.8.7 through 11.3.1; details are withheld.",
+      "opened": "2026-12-15",
+      "url": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/"
+    },
+    {
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Earlier versions have stored XSS flaws, including CVE-2026-125730, which needs no account to exploit.",
+      "opened": "2026-12-14",
+      "url": "https://blog.litespeedtech.com/2026/12/15/security-update-for-lscwp-cve-2026-125730/"
+    },
+    {
+      "title": "Update ACF and ACF PRO to 6.8.13 on every client site",
+      "detail": "The release fixes several security issues; clear page caches on sites with front-end forms.",
+      "opened": "2026-12-14",
+      "url": "https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/"
+    }
+  ],
+  "missed": [],
+  "ahead": [
+    {
+      "date": "2026-12-31",
+      "title": "PHP 8.2 security support ends",
+      "detail": "PHP 8.2 stops receiving security fixes; PHP 8.3 is supported until 31 Dec 2027.",
+      "url": "https://www.php.net/supported-versions.php"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Cloudflare's 1.1.1.1 resolver leaves Belgium",
+      "detail": "Cloudflare withdraws the public DNS resolver after a Brussels court order.",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "Cloudflare turns on page insights sharing by default",
+      "detail": "Applies to existing sites on all plans; it can be disabled per domain, and disabling it before the date means nothing is shared.",
+      "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Claude Opus 4.5 retires on the Claude API",
+      "detail": "Anthropic recommends claude-opus-5-5 as the replacement.",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations#2026-11-23-claude-opus-4-5-model"
+    }
+  ],
+  "run": { "searches": 4, "pages_opened": 15 }
+}
