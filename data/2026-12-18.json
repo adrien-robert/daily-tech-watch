@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-18",
+  "window": { "from": "2026-12-17T07:46+01:00", "to": "2026-12-18T07:46+01:00" },
+  "top": ["meta-box-aio-exploited", "php-8-6-1-security", "mistral-5-nano-flash"],
+  "items": [
+    {
+      "id": "meta-box-aio-exploited",
+      "category": "wordpress",
+      "tag": "security",
+      "priority": "critical",
+      "title": "Meta Box AIO flaw lets anyone create an admin account, and attacks have started",
+      "summary": "Patchstack says CVE-2026-13355 (CVSS 9.8) affects Meta Box AIO up to 3.11.0, MB Frontend Submission up to 4.6.0 and MB User Profile up to 2.6.0, and lets an unauthenticated visitor rewrite a page into a registration form that creates Administrator accounts. Fixes are Meta Box AIO 3.12.0, MB Frontend Submission 4.6.1 and MB User Profile 2.7.0. Patchstack saw the first exploitation attempts on 17 Dec.",
+      "why": "You use Meta Box: update every client site running the AIO bundle or these two extensions today. Until then, take the `[mb_frontend_form]` shortcode off public pages, and check for unknown administrators and pages whose content became `[mb_user_profile_register ...]`.",
+      "url": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/",
+      "source": "Patchstack",
+      "published": "2026-12-17",
+      "verified": "page"
+    },
+    {
+      "id": "php-8-6-1-security",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "PHP 8.6.1 and four branch releases fix 15 flaws; standard WordPress sites are not exposed",
+      "summary": "PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 came out on 17 Dec with fixes for 15 vulnerabilities, five of them critical. Patchstack checked each against WordPress core and found that a standard install on a standard PHP setup is not exposed to the five critical ones, which need non-default setups such as mod_php under Apache, the gb18030 database charset or JIT turned on.",
+      "why": "No emergency, but ask your hosts to roll out the new PHP version on your branch, especially any server still running PHP as an Apache module.",
+      "url": "https://patchstack.com/articles/php-8-6-1-security-release-15-vulnerabilities-default-wordpress-sites-not-exposed/",
+      "source": "Patchstack",
+      "published": "2026-12-17",
+      "verified": "page"
+    },
+    {
+      "id": "mistral-5-nano-flash",
+      "category": "ai",
+      "tag": "new",
+      "title": "Mistral releases Mistral 5 Nano and Flash as open-weight previews",
+      "summary": "Mistral published two preview models on 17 Dec, developed with NVIDIA: Nano (95B parameters, 7B active) and Flash (422B, 24B active, 40.4 on the Artificial Analysis Intelligence Index). Flash costs $0.21 per million input tokens and $0.60 per million output tokens; Nano costs $0.105 and $0.30. Weights are on Hugging Face, and the models are on OpenRouter and Mistral's platform.",
+      "why": "A French, self-hostable option for client projects that need data to stay in Europe. Nothing to do now, but worth testing for cheap agent work.",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral AI",
+      "published": "2026-12-17",
+      "verified": "page"
+    },
+    {
+      "id": "claude-voice-quick-write",
+      "category": "ai",
+      "tag": "new",
+      "title": "Claude adds Quick Write dictation for desktop and wider voice features",
+      "summary": "Anthropic launched Quick Write in beta in the Claude desktop app on Mac, Windows and Linux: hold a shortcut to dictate into almost any app, and a second shortcut drafts replies or edits selected text. It is available on Free, Pro, Max and Ultra, but not on Team or Enterprise. Dictation now supports 60 languages, up from 23, and voice mode 50, up from 15.",
+      "why": "Handy for answering client emails or writing briefs by voice, now that French is covered. Not available if you are on a Team plan.",
+      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "source": "The Decoder",
+      "published": "2026-12-17",
+      "verified": "page"
+    },
+    {
+      "id": "claude-code-2-1-352",
+      "category": "ai",
+      "tag": "update",
+      "title": "Claude Code 2.1.352 adds stacked-branch code review and per-parameter MCP rules",
+      "summary": "Released on 17 Dec, Claude Code 2.1.352 adds `/code-review --stack` to review a branch and the ones it is stacked on in one run. Settings files now accept deny and ask rules on a single parameter of an MCP tool, for example `mcp__github__create_pull_request(repo:acme*)`.",
+      "why": "The parameter-level rules let you allow a GitHub or WordPress MCP server while blocking specific risky arguments, which helps when an agent touches client sites.",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-352",
+      "source": "Claude Code changelog",
+      "published": "2026-12-17",
+      "verified": "page"
+    },
+    {
+      "id": "claude-conjectures",
+      "category": "ai",
+      "tag": "milestone",
+      "title": "Anthropic publishes Claude Conjectures, a catalog of biology ideas found by Claude agents",
+      "summary": "On 17 Dec Anthropic released several hundred candidate discoveries in biology, picked from tens of thousands that teams of Claude agents produced by analysing public genomics data over two months. It offers up to $100 million in grants for scientists to test them and says it has preliminary evidence for four.",
+      "why": "Nothing to do. It is a concrete example of large teams of agents running unattended on a real task, and a reference for clients who ask what AI agents can do.",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "published": "2026-12-17",
+      "verified": "page"
+    },
+    {
+      "id": "google-sign-in-page-three",
+      "category": "webdev",
+      "tag": "important",
+      "title": "Google Search now asks signed-out users to sign in to see results past page three",
+      "summary": "Search Engine Roundtable reported on 16 Dec that signed-out users who try to go beyond the third results page get a sign-in prompt, which breaks rank-tracking tools that read results beyond the top 30.",
+      "why": "If you report rankings to clients, check that your rank tracker still works beyond position 30 and expect gaps in deep-ranking data.",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "source": "Search Engine Roundtable",
+      "published": "2026-12-16",
+      "verified": "page",
+      "resurfaced": "Google's change started on 16 Dec but Techmeme and other outlets only picked it up on 18 Dec, and it affects rank-tracking reports."
+    },
+    {
+      "id": "tiktok-dsa-fine",
+      "category": "wider",
+      "tag": "milestone",
+      "title": "EU fines TikTok a record €1.91 billion under the Digital Services Act",
+      "summary": "The European Commission fined TikTok on 17 Dec for failing to address how its addictive design affects users' well-being, citing autoplay, infinite scroll and personalised feeds. TikTok has until the end of May 2027 to submit an action plan, and the company is contesting the decision.",
+      "why": "The biggest DSA penalty so far. Nothing to do, but expect more pressure on engagement-driven design that clients may copy.",
+      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "source": "BleepingComputer",
+      "published": "2026-12-17",
+      "verified": "page"
+    },
+    {
+      "id": "lutnick-chip-bricking-rule",
+      "category": "wider",
+      "tag": "trend",
+      "title": "US commerce secretary plans a rule forcing chipmakers to disable smuggled chips",
+      "summary": "Testifying to senators on 17 Dec, Howard Lutnick said the Commerce Department is working on a rule requiring chip companies to add location software so export-restricted chips stop working if they reach China, and that he expects it \"over the next month\".",
+      "why": "Nothing to do now. It could affect GPU supply and cloud pricing for AI tools you depend on.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch",
+      "published": "2026-12-17",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-meta-box-aio-3-12-0",
+      "title": "Update Meta Box AIO to 3.12.0 on every client site and check for rogue admins",
+      "detail": "Versions up to 3.11.0 (and MB Frontend Submission up to 4.6.0, MB User Profile up to 2.6.0) let anyone create an administrator; attacks began on 17 Dec. List administrators and look for pages containing `mb_user_profile_register`.",
+      "status": "new",
+      "opened": "2026-12-18",
+      "url": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/"
+    },
+    {
+      "id": "update-litespeed-cache-7-9-4",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions before 7.9.4 have stored XSS flaws, including CVE-2026-125730 published on 15 Dec.",
+      "status": "open",
+      "opened": "2026-12-16",
+      "url": "https://blog.litespeedtech.com/2026/12/15/security-update-for-lscwp-cve-2026-125730/"
+    },
+    {
+      "id": "update-popup-maker",
+      "title": "Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors",
+      "detail": "Core 1.17.1 to 1.24.0 loads a poisoned notice feed. Update via host panel or WP-CLI, list admins and plugins outside wp-admin, rotate credentials and regenerate keys and salts.",
+      "status": "open",
+      "opened": "2026-12-14",
+      "url": "https://securityonline.info/popup-maker-supply-chain-attack/"
+    },
+    {
+      "id": "update-woocommerce-11-3-2",
+      "title": "Update WooCommerce to 11.3.2 on client shops",
+      "detail": "Security update covering versions 9.8.7 through 11.3.1; details are withheld.",
+      "status": "open",
+      "opened": "2026-12-15",
+      "url": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/"
+    }
+  ],
+  "quick_win": "After updating Meta Box, run `wp user list --role=administrator` on each client site and compare it with the admins you expect.",
+  "run": { "sources_ok": 55, "sources_total": 55, "failed": [], "searches": 6, "pages_opened": 19 }
+}
