@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <meta name="color-scheme" content="dark">
-    <title>Daily Tech Watch · Thursday 17 December 2026</title>
-    <meta name="description" content="11 items. Top story: PHP announces a critical security release for all supported versions on 17 Dec">
+    <title>Daily Tech Watch · Friday 18 December 2026</title>
+    <meta name="description" content="9 items. Top story: Meta Box AIO flaw lets anyone create an admin account, and attacks have started">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📡%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,30 +21,36 @@
             <h1>Daily Tech Watch</h1>
             <div class="header-rule"></div>
             <div class="header-meta">
-                <span class="meta-date">Thursday 17 December 2026</span>
+                <span class="meta-date">Friday 18 December 2026</span>
                 <nav class="report-nav" aria-label="Other reports">
-                    <a href="2026-12-16-daily-tech-report.html" rel="prev">← Wed 16 Dec</a>
+                    <a href="2026-12-17-daily-tech-report.html" rel="prev">← Thu 17 Dec</a>
                     <a href="archive.html">Archive</a>
                 </nav>
             </div>
             <div class="stats-strip">
-                <span class="stat"><span class="stat-value">11</span>items</span>
-                <span class="stat">Covers Wed 16 Dec 07:46 → Thu 17 Dec 07:46</span>
+                <span class="stat"><span class="stat-value">9</span>items</span>
+                <span class="stat is-critical"><span class="stat-value">1</span>critical</span>
+                <span class="stat">Covers Thu 17 Dec 07:46 → Fri 18 Dec 07:46</span>
             </div>
         </header>
 
         <section class="panel" aria-labelledby="topTitle">
             <h2 class="panel-title" id="topTitle">Top stories</h2>
             <ol class="top-list">
-                <li><a href="#item-php-critical-security-release">PHP announces a critical security release for all supported versions on 17 Dec</a><span class="top-cat">⚡ Web development &amp; performance</span></li>
-                <li><a href="#item-fortiweb-exploited">Hackers exploit critical FortiWeb flaw to create rogue admin accounts</a><span class="top-cat">🌍 Big in tech</span></li>
-                <li><a href="#item-bricks-2-5-1">Bricks 2.5.1 fixes large save errors and Google Fonts import failures</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
+                <li><a href="#item-meta-box-aio-exploited">Meta Box AIO flaw lets anyone create an admin account, and attacks have started</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
+                <li><a href="#item-php-8-6-1-security">PHP 8.6.1 and four branch releases fix 15 flaws; standard WordPress sites are not exposed</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
+                <li><a href="#item-mistral-5-nano-flash">Mistral releases Mistral 5 Nano and Flash as open-weight previews</a><span class="top-cat">🤖 AI &amp; LLM</span></li>
             </ol>
         </section>
 
         <section class="panel panel-actions" aria-labelledby="actionsTitle">
             <h2 class="panel-title" id="actionsTitle">To do</h2>
             <ul class="action-list">
+                <li>
+                    <div class="action-title">Update Meta Box AIO to 3.12.0 on every client site and check for rogue admins<span class="badge">New</span></div>
+                    <p class="action-detail">Versions up to 3.11.0 (and MB Frontend Submission up to 4.6.0, MB User Profile up to 2.6.0) let anyone create an administrator; attacks began on 17 Dec. List administrators and look for pages containing <code>mb_user_profile_register</code>.</p>
+                    <p class="action-meta">Raised today · <a href="https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/" target="_blank" rel="noopener noreferrer">details</a></p>
+                </li>
                 <li>
                     <div class="action-title">Update LiteSpeed Cache to 7.9.4 on every client site</div>
                     <p class="action-detail">Versions before 7.9.4 have stored XSS flaws, including CVE-2026-125730 published on 15 Dec.</p>
@@ -54,11 +60,6 @@
                     <div class="action-title">Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors</div>
                     <p class="action-detail">Core 1.17.1 to 1.24.0 loads a poisoned notice feed. Update via host panel or WP-CLI, list admins and plugins outside wp-admin, rotate credentials and regenerate keys and salts.</p>
                     <p class="action-meta">Open since Mon 14 Dec · <a href="https://securityonline.info/popup-maker-supply-chain-attack/" target="_blank" rel="noopener noreferrer">details</a></p>
-                </li>
-                <li>
-                    <div class="action-title">Update ACF and ACF PRO to 6.8.13 on every client site</div>
-                    <p class="action-detail">The release fixes several security issues, and ACF recommends upgrading as soon as possible. Clear page caches on sites with front-end forms.</p>
-                    <p class="action-meta">Open since Thu 10 Dec · <a href="https://www.advancedcustomfields.com/blog/acf-6-8-13-security-release/" target="_blank" rel="noopener noreferrer">details</a></p>
                 </li>
                 <li>
                     <div class="action-title">Update WooCommerce to 11.3.2 on client shops</div>
@@ -75,53 +76,26 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🌍 Big in tech</h2>
-                <span class="category-count">5 items</span>
+                <span class="category-count">2 items</span>
             </summary>
             <div class="items-list">
-                <article class="item is-security" id="item-fortiweb-exploited" data-tag="security">
+                <article class="item" id="item-tiktok-dsa-fine" data-tag="milestone">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/" target="_blank" rel="noopener noreferrer">Hackers exploit critical FortiWeb flaw to create rogue admin accounts</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/" target="_blank" rel="noopener noreferrer">EU fines TikTok a record €1.91 billion under the Digital Services Act</a></h3>
+                        <span class="item-tag" data-tag="milestone">🎯 Milestone</span>
                     </div>
-                    <p class="item-summary">CVE-2026-142383 (CVSS 9.8) is an authentication bypass in the FortiWeb management GUI, patched by Fortinet on 9 Dec. Lava Security says attacks began on 15 Dec, with accounts created and configurations stolen. Fortinet&#x27;s advisory does not mention exploitation.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Only matters if you or a client run FortiWeb firewalls. Otherwise nothing to do, but it shows how fast patched flaws are now attacked.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
+                    <p class="item-summary">The European Commission fined TikTok on 17 Dec for failing to address how its addictive design affects users&#x27; well-being, citing autoplay, infinite scroll and personalised feeds. TikTok has until the end of May 2027 to submit an action plan, and the company is contesting the decision.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> The biggest DSA penalty so far. Nothing to do, but expect more pressure on engagement-driven design that clients may copy.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-17">Thu 17 Dec</time></p>
                 </article>
-                <article class="item is-security" id="item-cisco-asa-ftd-exploited" data-tag="security">
+                <article class="item" id="item-lutnick-chip-bricking-rule" data-tag="trend">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html" target="_blank" rel="noopener noreferrer">Cisco discloses a CVSS 10.0 ASA and FTD VPN flaw exploited since November</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" target="_blank" rel="noopener noreferrer">US commerce secretary plans a rule forcing chipmakers to disable smuggled chips</a></h3>
+                        <span class="item-tag" data-tag="trend">📈 Trend</span>
                     </div>
-                    <p class="item-summary">CVE-2026-131524 allows an unauthenticated remote attacker to run code as root on Cisco Secure Firewall ASA and FTD devices with VPN enabled. Cisco learned of attacks in November; the fix shipped in September hardening releases, and CISA added the flaw to its exploited list. Four further VPN flaws were disclosed the same day.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Relevant only if a client runs a Cisco firewall. A device patched in September is protected against this flaw but may still need the newer updates.</p>
-                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
-                </article>
-                <article class="item is-security" id="item-redis-breach" data-tag="security">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener noreferrer">Redis confirms attackers took 8.4 MB of backups from 26 customer databases</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
-                    </div>
-                    <p class="item-summary">Redis says an attacker used compromised GitHub tokens on 14 Dec to add malicious workflows to public and internal repositories and retrieved 8.4 MB of backup data from 26 entry-level databases. Redis reports no confirmed tampering of packages or container images and is rotating its APT repository signing key.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> If a host uses Redis object caching with packages from Redis&#x27;s own APT repository, that is a question for them. For your own sites there is nothing to do.</p>
-                    <p class="item-meta"><a class="item-source" href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener noreferrer">via Redis</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
-                </article>
-                <article class="item" id="item-google-ftc-settlement" data-tag="important">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/" target="_blank" rel="noopener noreferrer">Google pays $1 billion to settle FTC claims and lets schools switch off AI in Search</a></h3>
-                        <span class="item-tag" data-tag="important">❗ Important</span>
-                    </div>
-                    <p class="item-summary">On 16 Dec Google agreed to pay $1 billion over claims it deceptively rolled out Gemini to under-13s and collected their data, the largest COPPA penalty on record according to the FTC. School administrators will get a Search version without AI Overviews, AI Mode or Lens in the coming months.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do. It is the clearest sign yet that regulators will force opt-outs from AI features.</p>
-                    <p class="item-meta"><a class="item-source" href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/" target="_blank" rel="noopener noreferrer">via Ars Technica</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
-                </article>
-                <article class="item" id="item-state-ags-ai-lawsuit" data-tag="important">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165" target="_blank" rel="noopener noreferrer">Four US state attorneys general sue leading AI labs over high-risk AI</a></h3>
-                        <span class="item-tag" data-tag="important">❗ Important</span>
-                    </div>
-                    <p class="item-summary">Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire filed a complaint in federal court on 16 Dec against Google, Anthropic, OpenAI, Meta, SpaceX and four Chinese firms. They ask the court to halt release of high-risk models until independent evaluators judge them reasonably safe. Anthropic told The Register it agrees AI needs regulation but disputes the claim that labs act unsafely.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do now. It could affect model availability and pricing, so keep it in mind if you depend on one provider.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165" target="_blank" rel="noopener noreferrer">via The Register</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
+                    <p class="item-summary">Testifying to senators on 17 Dec, Howard Lutnick said the Commerce Department is working on a rule requiring chip companies to add location software so export-restricted chips stop working if they reach China, and that he expects it &quot;over the next month&quot;.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do now. It could affect GPU supply and cloud pricing for AI tools you depend on.</p>
+                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-17">Thu 17 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -129,26 +103,44 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🤖 AI &amp; LLM</h2>
-                <span class="category-count">2 items</span>
+                <span class="category-count">4 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-claude-code-2-1-349" data-tag="update">
+                <article class="item" id="item-mistral-5-nano-flash" data-tag="new">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://code.claude.com/docs/en/changelog#2-1-349" target="_blank" rel="noopener noreferrer">Claude Code 2.1.349 adds opt-in event subscriptions from MCP servers</a></h3>
-                        <span class="item-tag" data-tag="update">🔄 Update</span>
-                    </div>
-                    <p class="item-summary">Released on 16 Dec, the version lets Claude Code subscribe to events from MCP servers, as an opt-in beta on Pro, Max and Ultra. It also adds a built-in Claude Platform plugin that searches the API docs and a CLAUDE_CODE_WEB_SEARCH_MODEL setting.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Event subscriptions could let a session react to something like a build or form event instead of polling. Try it on a test project first.</p>
-                    <p class="item-meta"><a class="item-source" href="https://code.claude.com/docs/en/changelog#2-1-349" target="_blank" rel="noopener noreferrer">via Claude Code changelog</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
-                </article>
-                <article class="item" id="item-gemini-titanium" data-tag="new">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" target="_blank" rel="noopener noreferrer">Google launches Gemini Titanium, a dedicated cyber model, to select partners</a></h3>
+                        <h3 class="item-title"><a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener noreferrer">Mistral releases Mistral 5 Nano and Flash as open-weight previews</a></h3>
                         <span class="item-tag" data-tag="new">🆕 New</span>
                     </div>
-                    <p class="item-summary">Announced on 16 Dec, Titanium covers vulnerability discovery, exploitation, penetration testing, patching and malware analysis. Google says five researchers used it to find more than 100 zero-days in 48 hours and that it beats rival cyber models on several benchmarks. Access is limited to partners in the Fairwind programme.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> You cannot use it, but it points to more AI-found vulnerabilities, so expect faster plugin patch cycles.</p>
-                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
+                    <p class="item-summary">Mistral published two preview models on 17 Dec, developed with NVIDIA: Nano (95B parameters, 7B active) and Flash (422B, 24B active, 40.4 on the Artificial Analysis Intelligence Index). Flash costs $0.21 per million input tokens and $0.60 per million output tokens; Nano costs $0.105 and $0.30. Weights are on Hugging Face, and the models are on OpenRouter and Mistral&#x27;s platform.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> A French, self-hostable option for client projects that need data to stay in Europe. Nothing to do now, but worth testing for cheap agent work.</p>
+                    <p class="item-meta"><a class="item-source" href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener noreferrer">via Mistral AI</a> · published <time datetime="2026-12-17">Thu 17 Dec</time></p>
+                </article>
+                <article class="item" id="item-claude-voice-quick-write" data-tag="new">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/" target="_blank" rel="noopener noreferrer">Claude adds Quick Write dictation for desktop and wider voice features</a></h3>
+                        <span class="item-tag" data-tag="new">🆕 New</span>
+                    </div>
+                    <p class="item-summary">Anthropic launched Quick Write in beta in the Claude desktop app on Mac, Windows and Linux: hold a shortcut to dictate into almost any app, and a second shortcut drafts replies or edits selected text. It is available on Free, Pro, Max and Ultra, but not on Team or Enterprise. Dictation now supports 60 languages, up from 23, and voice mode 50, up from 15.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Handy for answering client emails or writing briefs by voice, now that French is covered. Not available if you are on a Team plan.</p>
+                    <p class="item-meta"><a class="item-source" href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/" target="_blank" rel="noopener noreferrer">via The Decoder</a> · published <time datetime="2026-12-17">Thu 17 Dec</time></p>
+                </article>
+                <article class="item" id="item-claude-code-2-1-352" data-tag="update">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://code.claude.com/docs/en/changelog#2-1-352" target="_blank" rel="noopener noreferrer">Claude Code 2.1.352 adds stacked-branch code review and per-parameter MCP rules</a></h3>
+                        <span class="item-tag" data-tag="update">🔄 Update</span>
+                    </div>
+                    <p class="item-summary">Released on 17 Dec, Claude Code 2.1.352 adds <code>/code-review --stack</code> to review a branch and the ones it is stacked on in one run. Settings files now accept deny and ask rules on a single parameter of an MCP tool, for example <code>mcp__github__create_pull_request(repo:acme*)</code>.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> The parameter-level rules let you allow a GitHub or WordPress MCP server while blocking specific risky arguments, which helps when an agent touches client sites.</p>
+                    <p class="item-meta"><a class="item-source" href="https://code.claude.com/docs/en/changelog#2-1-352" target="_blank" rel="noopener noreferrer">via Claude Code changelog</a> · published <time datetime="2026-12-17">Thu 17 Dec</time></p>
+                </article>
+                <article class="item" id="item-claude-conjectures" data-tag="milestone">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener noreferrer">Anthropic publishes Claude Conjectures, a catalog of biology ideas found by Claude agents</a></h3>
+                        <span class="item-tag" data-tag="milestone">🎯 Milestone</span>
+                    </div>
+                    <p class="item-summary">On 17 Dec Anthropic released several hundred candidate discoveries in biology, picked from tens of thousands that teams of Claude agents produced by analysing public genomics data over two months. It offers up to $100 million in grants for scientists to test them and says it has preliminary evidence for four.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do. It is a concrete example of large teams of agents running unattended on a real task, and a reference for clients who ask what AI agents can do.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener noreferrer">via Anthropic</a> · published <time datetime="2026-12-17">Thu 17 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -159,23 +151,23 @@
                 <span class="category-count">2 items</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-bricks-2-5-1" data-tag="update">
+                <article class="item is-critical" id="item-meta-box-aio-exploited" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://bricksbuilder.io/release/bricks-2-5-1/" target="_blank" rel="noopener noreferrer">Bricks 2.5.1 fixes large save errors and Google Fonts import failures</a></h3>
-                        <span class="item-tag" data-tag="update">🔄 Update</span>
-                    </div>
-                    <p class="item-summary">Released on 16 Dec, the update stops the builder resending unchanged global classes, which reduces HTTP 413 errors on sites with many classes. It restores Google Fonts imports stored outside the Media Library and fixes the Polylang licence check.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> If you hit 413 errors saving Bricks 2.5 pages with many global classes, update. WPML is not mentioned in the notes.</p>
-                    <p class="item-meta"><a class="item-source" href="https://bricksbuilder.io/release/bricks-2-5-1/" target="_blank" rel="noopener noreferrer">via Bricks</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
-                </article>
-                <article class="item is-security" id="item-dirty-wrap-linux" data-tag="security">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html" target="_blank" rel="noopener noreferrer">Linux &#x27;Dirty Wrap&#x27; kernel flaw gives local users root, with a public exploit</a></h3>
+                        <h3 class="item-title"><a href="https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/" target="_blank" rel="noopener noreferrer">Meta Box AIO flaw lets anyone create an admin account, and attacks have started</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">CVE-2026-145930 sits in the kernel&#x27;s kTLS code and lets an unprivileged local user gain root; kernels from 4.20 are listed as affected. Fixed in stable releases including 6.1.195, 6.6.165, 6.12.122 and 6.18.68, and the exploit is public. No attacks have been reported.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> It needs code already running on the server, so it matters most on shared hosting. Ask your hosts whether their kernels are patched.</p>
-                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
+                    <p class="item-summary">Patchstack says CVE-2026-13355 (CVSS 9.8) affects Meta Box AIO up to 3.11.0, MB Frontend Submission up to 4.6.0 and MB User Profile up to 2.6.0, and lets an unauthenticated visitor rewrite a page into a registration form that creates Administrator accounts. Fixes are Meta Box AIO 3.12.0, MB Frontend Submission 4.6.1 and MB User Profile 2.7.0. Patchstack saw the first exploitation attempts on 17 Dec.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> You use Meta Box: update every client site running the AIO bundle or these two extensions today. Until then, take the <code>[mb_frontend_form]</code> shortcode off public pages, and check for unknown administrators and pages whose content became <code>[mb_user_profile_register ...]</code>.</p>
+                    <p class="item-meta"><a class="item-source" href="https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/" target="_blank" rel="noopener noreferrer">via Patchstack</a> · published <time datetime="2026-12-17">Thu 17 Dec</time></p>
+                </article>
+                <article class="item is-security" id="item-php-8-6-1-security" data-tag="security">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://patchstack.com/articles/php-8-6-1-security-release-15-vulnerabilities-default-wordpress-sites-not-exposed/" target="_blank" rel="noopener noreferrer">PHP 8.6.1 and four branch releases fix 15 flaws; standard WordPress sites are not exposed</a></h3>
+                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                    </div>
+                    <p class="item-summary">PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 came out on 17 Dec with fixes for 15 vulnerabilities, five of them critical. Patchstack checked each against WordPress core and found that a standard install on a standard PHP setup is not exposed to the five critical ones, which need non-default setups such as mod_php under Apache, the gb18030 database charset or JIT turned on.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> No emergency, but ask your hosts to roll out the new PHP version on your branch, especially any server still running PHP as an Apache module.</p>
+                    <p class="item-meta"><a class="item-source" href="https://patchstack.com/articles/php-8-6-1-security-release-15-vulnerabilities-default-wordpress-sites-not-exposed/" target="_blank" rel="noopener noreferrer">via Patchstack</a> · published <time datetime="2026-12-17">Thu 17 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -183,34 +175,30 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>⚡ Web development &amp; performance</h2>
-                <span class="category-count">2 items</span>
+                <span class="category-count">1 item</span>
             </summary>
             <div class="items-list">
-                <article class="item is-security" id="item-php-critical-security-release" data-tag="security">
+                <article class="item" id="item-google-sign-in-page-three" data-tag="important">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.php.net/index.php#2026-12-16-1" target="_blank" rel="noopener noreferrer">PHP announces a critical security release for all supported versions on 17 Dec</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
-                    </div>
-                    <p class="item-summary">The PHP security team says releases are scheduled for Thursday 17 December between 14:00 and 14:30 UTC and will address vulnerabilities in all supported PHP versions, the highest rated CRITICAL. The critical issues require non-default configuration or uncommon setups. Fixed version numbers and details will be published with the releases.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Your client sites run on PHP at their hosts. Once the fixed versions are out, ask hosts that do not patch automatically to upgrade; the critical issues need unusual setups, so most sites are probably not exposed.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.php.net/index.php#2026-12-16-1" target="_blank" rel="noopener noreferrer">via PHP.net</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
-                </article>
-                <article class="item" id="item-google-january-core-update" data-tag="important">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.searchenginejournal.com/google-january-2027-core-update/601905/" target="_blank" rel="noopener noreferrer">Google preannounces a January 2027 core update while December&#x27;s is still rolling out</a></h3>
+                        <h3 class="item-title"><a href="https://www.seroundtable.com/google-search-login-30-results-42783.html" target="_blank" rel="noopener noreferrer">Google Search now asks signed-out users to sign in to see results past page three</a></h3>
                         <span class="item-tag" data-tag="important">❗ Important</span>
                     </div>
-                    <p class="item-summary">Google posted on 16 Dec that the January core update will focus on how its systems evaluate content, including freshness, especially for longer and more complex queries. No date is given. The December update began on 2 Dec and may take up to three weeks.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Avoid judging client rankings until both updates settle, and tell clients to expect volatility into January.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.searchenginejournal.com/google-january-2027-core-update/601905/" target="_blank" rel="noopener noreferrer">via Search Engine Journal</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
+                    <p class="item-summary">Search Engine Roundtable reported on 16 Dec that signed-out users who try to go beyond the third results page get a sign-in prompt, which breaks rank-tracking tools that read results beyond the top 30.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If you report rankings to clients, check that your rank tracker still works beyond position 30 and expect gaps in deep-ranking data.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.seroundtable.com/google-search-login-30-results-42783.html" target="_blank" rel="noopener noreferrer">via Search Engine Roundtable</a> · published <time datetime="2026-12-16">Wed 16 Dec</time></p>
                 </article>
             </div>
         </details>
 
-
+        <div class="closing-sections">
+            <section class="closing-section">
+                <h2 class="closing-label is-quickwin">✨ Quick win</h2>
+                <p class="closing-content">After updating Meta Box, run <code>wp user list --role=administrator</code> on each client site and compare it with the admins you expect.</p>
+            </section>
+        </div>
 
         <footer class="footer">
-            <p>55 of 55 sources read · 5 searches · 21 pages opened</p>
+            <p>55 of 55 sources read · 6 searches · 19 pages opened</p>
             <p>Daily Tech Watch · Stellar Web Solutions · <a href="archive.html">Archive</a></p>
         </footer>
     </div>
