@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-23",
+  "window": {
+    "from": "2026-12-22T07:46+01:00",
+    "to": "2026-12-23T07:46+01:00"
+  },
+  "top": [
+    "w3c-validator-breach",
+    "google-ai-search-traffic",
+    "ivanti-itsm-offline"
+  ],
+  "items": [
+    {
+      "id": "w3c-validator-breach",
+      "category": "wider",
+      "tag": "security",
+      "title": "W3C resets every account password after a breach through its HTML validator",
+      "summary": "An attacker used a critical flaw (CVSS 9.8, GHSA-h42g-x9f9-rgvr) in the Nu HTML Checker behind the W3C validator to run commands, then copied its store of hashed account passwords over 32 hours. The maintainers fixed the flaw in version 26.12.22; the validator and five other checking services remain offline.",
+      "why": "If you have a W3C account, set a new password and change it anywhere you reused it. You should also treat urgent payment requests that appear to come from W3C with suspicion. If you or a client self-host the Nu checker as a web service, upgrade it now.",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source": "The Hacker News",
+      "published": "2026-12-22",
+      "verified": "page"
+    },
+    {
+      "id": "google-ai-search-traffic",
+      "category": "webdev",
+      "tag": "important",
+      "title": "Google Cloud post admits AI answers send far fewer visitors to websites, then deletes it",
+      "summary": "A Google Cloud blog post of 15 Dec said \"far fewer people\" click through to sources cited by AI answer engines. Google removed it and told The Verge it was framed too broadly and does not reflect Google Search's guidance.",
+      "why": "It is the closest thing to an official admission of the click-through drop clients keep asking about. Expect to report visibility and conversions rather than organic sessions alone.",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "published": "2026-12-22",
+      "verified": "page"
+    },
+    {
+      "id": "ivanti-itsm-offline",
+      "category": "wider",
+      "tag": "security",
+      "title": "Ivanti takes its whole cloud ITSM platform offline after an AI-driven attack",
+      "summary": "Ivanti first saw suspicious activity on 17 Dec and suspended all ITSM cloud services after suspicious logins on 20 Dec. It says attackers used automated AI tooling, including ARTEX, to reach a database of customer credentials, and does not believe a zero-day was used. Microsoft says it has tracked the campaign against Ivanti-related service principals in Entra ID tenants since 19 Dec.",
+      "why": "Nothing to do unless a client uses Ivanti ITSM. If one does, rotate the credentials stored there and review Entra ID app integrations.",
+      "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "source": "The Register",
+      "published": "2026-12-22",
+      "verified": "page"
+    },
+    {
+      "id": "shinyhunters-indictment",
+      "category": "wider",
+      "tag": "important",
+      "title": "US unseals indictment against two French men accused of running ShinyHunters and BreachForums",
+      "summary": "The Justice Department says Adel Zohair El Mainy, 23, and Rafael Lenoir, 27, hacked over 60 companies in 2020 and 2021 and ran BreachForums from 2023 to 2025. Both face trial in France after arrests last year.",
+      "why": "Nothing to do; it is one of the biggest breach-group cases of the year and involves French suspects.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "source": "Ars Technica",
+      "published": "2026-12-22",
+      "verified": "page"
+    },
+    {
+      "id": "search-console-mcp",
+      "category": "claude-wp",
+      "tag": "tool",
+      "title": "Google runs an undocumented Search Console MCP server that AI assistants can query",
+      "summary": "The server at searchconsole.googleapis.com/mcp offers two read-only tools: one lists sites and one returns clicks, impressions, CTR and average position, with a scope for generative AI features. It needs a Google OAuth access token and is not on Google's list of supported MCP servers.",
+      "why": "You could point Claude Code at a client's Search Console data for quick reporting. Since the server is undocumented and its tool list has changed since October, use it for read-only experiments only.",
+      "url": "https://www.searchenginejournal.com/google-server-lets-ai-assistants-query-search-console-data/602670/",
+      "source": "Search Engine Journal",
+      "published": "2026-12-22",
+      "verified": "page"
+    },
+    {
+      "id": "gutenberg-24-7",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "Gutenberg 24.7 adds featured-image fallbacks and caption positions",
+      "summary": "Released with 412 merged pull requests, it restyles the block toolbar, lets the featured image block in a query loop fall back to a post's first image, adds an image caption position setting, and opens the style book by default in the site editor.",
+      "why": "The featured-image fallback removes a common empty-card problem in query loops on client sites. Test on a staging site before updating the plugin.",
+      "url": "https://make.wordpress.org/core/2026/12/23/whats-new-in-gutenberg-24-7-23-december/",
+      "source": "Make WordPress Core",
+      "published": "2026-12-23",
+      "verified": "page"
+    },
+    {
+      "id": "wp-noreferrer-new-tab",
+      "category": "wordpress",
+      "tag": "trend",
+      "title": "Block editor before WordPress 7.1 still adds noreferrer to new-tab links",
+      "summary": "WordPress 7.1 stopped the block editor from adding noreferrer to new-tab links, except in File blocks. About 30% of sites were on an older version as of 22 Dec, and no backport has been decided.",
+      "why": "On client sites below 7.1, outbound links to partners or sponsors may not show up as referrals for them. Crawl the site for noreferrer and remove it where the destination should see the traffic.",
+      "url": "https://www.searchenginejournal.com/your-wordpress-new-tab-links-may-still-send-no-referrer/602700/",
+      "source": "Search Engine Journal",
+      "published": "2026-12-23",
+      "verified": "page"
+    },
+    {
+      "id": "litespeed-advisory-hub",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "LiteSpeed moves CVE patch announcements to a new Security Advisory Hub",
+      "summary": "From 2027, security patches for CVEs will be announced on per-product pages in LiteSpeed's docs site. Email notifications will go through a Google Group.",
+      "why": "You rely on LiteSpeed Cache, so join the Google Group or bookmark the hub; you can no longer count on WordPress notifications alone.",
+      "url": "https://blog.litespeedtech.com/2026/12/22/new-security-advisory-hub/",
+      "source": "LiteSpeed Blog",
+      "published": "2026-12-22",
+      "verified": "page"
+    },
+    {
+      "id": "mistral-discovery",
+      "category": "ai",
+      "tag": "new",
+      "title": "Mistral launches Discovery, a science research team built on open models",
+      "summary": "The team of about a dozen scientists will release methods, datasets and thinking traces, and works with partners including CNRS, INRIA and CERN. Mistral says Mistral 5 Flash and Nano lead open-weight models on CritPt and RiemannBench.",
+      "why": "Nothing to do for your work; it shows where the French lab is heading with open-weight models.",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Mistral",
+      "published": "2026-12-22",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-meta-box-aio-3-12-0",
+      "title": "Update Meta Box AIO to 3.12.0 on every client site and check for rogue admins",
+      "detail": "Versions up to 3.11.0 (and MB Frontend Submission up to 4.6.0, MB User Profile up to 2.6.0) let anyone create an administrator; attacks began on 17 Dec. List administrators and look for pages containing `mb_user_profile_register`.",
+      "status": "open",
+      "opened": "2026-12-18",
+      "url": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/"
+    },
+    {
+      "id": "update-litespeed-cache-7-9-4",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions before 7.9.4 have stored XSS flaws, including CVE-2026-125730 published on 15 Dec.",
+      "status": "open",
+      "opened": "2026-12-16",
+      "url": "https://blog.litespeedtech.com/2026/12/15/security-update-for-lscwp-cve-2026-125730/"
+    },
+    {
+      "id": "update-popup-maker",
+      "title": "Update Popup Maker to 1.25.0 outside wp-admin and check for backdoors",
+      "detail": "Core 1.17.1 to 1.24.0 loads a poisoned notice feed. Update via host panel or WP-CLI, list admins and plugins outside wp-admin, rotate credentials and regenerate keys and salts.",
+      "status": "open",
+      "opened": "2026-12-14",
+      "url": "https://securityonline.info/popup-maker-supply-chain-attack/"
+    },
+    {
+      "id": "update-woocommerce-11-3-2",
+      "title": "Update WooCommerce to 11.3.2 on client shops",
+      "detail": "Security update covering versions 9.8.7 through 11.3.1; details are withheld.",
+      "status": "open",
+      "opened": "2026-12-15",
+      "url": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/"
+    }
+  ],
+  "run": {
+    "sources_ok": 53,
+    "sources_total": 55,
+    "failed": [
+      "Wordfence",
+      "CSS-Tricks"
+    ],
+    "searches": 8,
+    "pages_opened": 19
+  }
+}
