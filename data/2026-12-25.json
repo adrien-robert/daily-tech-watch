@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-25",
+  "window": { "from": "2026-12-24T07:46+01:00", "to": "2026-12-25T07:46+01:00" },
+  "top": ["anacron-backdoor", "wp-multilingual-canonical-plugin", "papercut-ai-attacks"],
+  "items": [
+    {
+      "id": "anacron-backdoor",
+      "category": "wider",
+      "tag": "security",
+      "title": "Google finds a root backdoor in Debian's anacron, assigned CVE-2026-159651",
+      "summary": "Google researcher Charlie Schaezlein reported a backdoor in Debian's anacron versions 2.3-46 through 2.3-53, inserted in a commit on 16 Dec 2025. It lets a local user run a 4 KB payload matching a specific SHA-256 hash as root; Debian reverted it in 2.3-53.1. The CVE is rated CVSS 7.0, and Ubuntu 26.10 shipped an affected version.",
+      "why": "If your servers or dev machines run Debian or Ubuntu, update anacron to 2.3-53.1 or later. Exploitation needs local access and knowledge of the payload, so the risk on a hosted WordPress site is low, but ask your host whether they have patched.",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source": "The Hacker News",
+      "published": "2026-12-25",
+      "verified": "page"
+    },
+    {
+      "id": "wp-multilingual-canonical-plugin",
+      "category": "wordpress",
+      "tag": "trend",
+      "title": "WordPress contributors discuss a canonical multilingual plugin, with a content language setting for 7.3",
+      "summary": "In the 23 Dec dev chat, David Perez proposed a canonical plugin for multilingual content. It would use one post ID for all languages, with titles and slugs per language in post meta and block texts translated through Block Bindings. A content language setting could land in 7.3, with core database changes more realistic for 7.4, and a production-ready plugin aimed at 2027.",
+      "why": "This is an early proposal, not a plan to replace WPML, and there is nothing to do now. It shows where core is heading on multilingual, which is worth knowing before you quote clients on long-term WPML setups.",
+      "url": "https://make.wordpress.org/core/2026/12/24/summary-dev-chat-december-23-2026/",
+      "source": "Make WordPress Core",
+      "published": "2026-12-24",
+      "verified": "page"
+    },
+    {
+      "id": "papercut-ai-attacks",
+      "category": "wider",
+      "tag": "security",
+      "title": "PaperCut warns of AI-assisted zero-day attacks on NG and MF servers, patches due 28 Dec",
+      "summary": "PaperCut says attackers are exploiting chains of unpatched flaws in internet-facing NG and MF servers, including the recent versions 26.0.7 and 25.0.14. Fixes in 26.0.8 and 25.0.15 are due on 28 Dec at 23:00 UTC, and the vendor advises taking servers off the internet until then. Anthropic is among those who reported the flaws.",
+      "why": "Only relevant if a client runs PaperCut print servers. If so, block internet access to them now and apply the update on 28 Dec; the vendor says bots reverse-engineer fixes within 24 to 48 hours.",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-24",
+      "verified": "page"
+    },
+    {
+      "id": "meta-glasses-dutch-ban",
+      "category": "wider",
+      "tag": "breaking",
+      "title": "Dutch court orders Meta to stop selling its smart glasses in the Netherlands",
+      "summary": "A Dutch court found that Meta lacks safeguards for the privacy of people filmed and breaches the GDPR. Meta must stop sales and stop processing or training AI on recordings of Dutch residents by 18 Jan, or face penalties of up to €10 million. The cases were brought by Consumentenbond, Offlimits and The Firewall.",
+      "why": "Nothing to do for your sites, but it is a GDPR precedent on camera-equipped AI devices that clients in retail or hospitality may ask about.",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "published": "2026-12-24",
+      "verified": "page"
+    },
+    {
+      "id": "adoptium-key-leak",
+      "category": "wider",
+      "tag": "security",
+      "title": "Leaked Adoptium signing key used to alter a Temurin 17 download listing, API offline",
+      "summary": "After CI secrets were printed into public GitHub logs, a bot account changed the marketplace download link for Temurin JDK 17.0.21.1+2 on Linux x64 for about four minutes on 24 Dec, with valid signatures. Adoptium rotated the secrets and took its download API offline; researchers found no changed Temurin release files, and the checksum was unchanged.",
+      "why": "Only matters if you or your hosts use Temurin builds. Downloads and CI jobs that call the Adoptium API may fail until it returns, and nothing needs patching.",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "The Hacker News",
+      "published": "2026-12-25",
+      "verified": "page"
+    },
+    {
+      "id": "cherny-cloud-workflow",
+      "category": "ai",
+      "tag": "trend",
+      "title": "Claude Code's creator now does 95% of his work in cloud projects",
+      "summary": "Boris Cherny says he does 95% of his work in Claude Code's cloud Projects and 5% through Tag on Slack, giving Claude larger assignments and scheduling routine maintenance. In auto mode it can run unattended for hours or days, and he says the model reviews code more thoroughly than people do.",
+      "why": "A useful model for client maintenance work: hand Claude a whole recurring job, such as plugin updates and a changelog check, instead of stepping through it. It is one person's workflow, not a product change.",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "source": "The Decoder",
+      "published": "2026-12-24",
+      "verified": "page"
+    },
+    {
+      "id": "gemini-helium-cyber",
+      "category": "ai",
+      "tag": "new",
+      "title": "Google releases Gemini Helium for cyber to approved defenders",
+      "summary": "Gemini Helium for cyber is available through the Gemini Platform API to approved accounts in the Fairwind Program, with 30 days of logging required. Google reports 70.5% on CWE-Bench v2 patch generation, close to Gemini Neon for cyber at 70.7%, at half the cost.",
+      "why": "Access is by approval only, so there is nothing to use directly. It shows AI vulnerability finding becoming a standard product, in line with the PaperCut warning that fixes are reverse-engineered within a day or two.",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "source": "The Decoder",
+      "published": "2026-12-24",
+      "verified": "page"
+    },
+    {
+      "id": "meta-ai-publisher-traffic",
+      "category": "webdev",
+      "tag": "trend",
+      "title": "Unredacted filing shows Meta staff knew AI answers could drive traffic away from publishers",
+      "summary": "A filing in Entrepreneur magazine's copyright suit against Meta quotes employees saying \"we're benefitting from their content without sharing the benefits($$)\". In one internal test, only 0.24% of Meta AI's responses shared an external citation, according to the filing.",
+      "why": "Useful evidence when clients ask why organic traffic is falling and whether to block AI crawlers. These are allegations in a lawsuit, not findings.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "published": "2026-12-24",
+      "verified": "page"
+    },
+    {
+      "id": "chatgpt-search-ranking",
+      "category": "webdev",
+      "tag": "update",
+      "title": "OpenAI documents how ChatGPT search ranks results: relevance, recency and intent",
+      "summary": "An OpenAI help page names relevance, recency and intent as factors, and notes that Memory can change the searches ChatGPT runs. Sites must allow OAI-SearchBot to be eligible, and the list has no quality or authority factor.",
+      "why": "If you want clients visible in ChatGPT search, check that robots rules and Cloudflare bot settings do not block OAI-SearchBot. Keep the page content tied to a clear user intent.",
+      "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
+      "source": "Search Engine Journal",
+      "published": "2026-12-25",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-meta-box-aio-3-12-0",
+      "title": "Update Meta Box AIO to 3.12.0 on every client site and check for rogue admins",
+      "detail": "Versions up to 3.11.0 (and MB Frontend Submission up to 4.6.0, MB User Profile up to 2.6.0) let anyone create an administrator; attacks began on 17 Dec. List administrators and look for pages containing `mb_user_profile_register`.",
+      "status": "open",
+      "opened": "2026-12-18",
+      "url": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/"
+    },
+    {
+      "id": "update-litespeed-cache-7-9-4",
+      "title": "Update LiteSpeed Cache to 7.9.4 on every client site",
+      "detail": "Versions before 7.9.4 have stored XSS flaws, including CVE-2026-125730 published on 15 Dec.",
+      "status": "open",
+      "opened": "2026-12-16",
+      "url": "https://blog.litespeedtech.com/2026/12/15/security-update-for-lscwp-cve-2026-125730/"
+    },
+    {
+      "id": "update-woocommerce-11-3-2",
+      "title": "Update WooCommerce to 11.3.2 on client shops",
+      "detail": "Security update covering versions 9.8.7 through 11.3.1; details are withheld.",
+      "status": "open",
+      "opened": "2026-12-15",
+      "url": "https://www.searchenginejournal.com/woocommerce-vulnerability-may-lead-to-cross-site-scripting-exploit/601368/"
+    }
+  ],
+  "run": { "sources_ok": 53, "sources_total": 55, "failed": ["Wordfence", "CSS-Tricks"], "searches": 8, "pages_opened": 20 }
+}
