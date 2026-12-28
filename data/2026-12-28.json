@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-28",
+  "window": { "from": "2026-12-25T07:46+01:00", "to": "2026-12-28T07:46+01:00" },
+  "top": ["wp-upload-campaign", "adminer-6-3-4", "mistral-vibe-breach"],
+  "items": [
+    {
+      "id": "mistral-vibe-breach",
+      "category": "wider",
+      "tag": "security",
+      "title": "Mistral says an intruder accessed some Vibe sandboxes created on 3-4 Nov",
+      "summary": "Mistral AI told affected customers by email that an unidentified third party reached a limited number of Vibe sandboxes, which can hold GitHub source code, uploaded files and session history. The company says it contained the access within hours and has not published an advisory; it cannot confirm what was copied.",
+      "why": "If you or a client used Vibe Code or Vibe Work in early November, revoke and replace any credentials or secrets that were in those sessions. Otherwise there is nothing to do.",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "source": "The Hacker News",
+      "published": "2026-12-28",
+      "verified": "page"
+    },
+    {
+      "id": "chip-export-bill",
+      "category": "wider",
+      "tag": "important",
+      "title": "Trump message warns Republicans the chip export bill could lead to attack on Taiwan",
+      "summary": "A message sent on behalf of Trump, reported by Axios, told congressional Republicans the new chip export controls could end in \"World War III\", a sharp change from his statement on Thursday that he would sign the bill. Both chambers passed it unanimously, and it becomes law unless he vetoes it before the end of the year.",
+      "why": "Nothing to do for your sites, but export limits on AI chips shape the price and supply of the models you use.",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "published": "2026-12-27",
+      "verified": "page",
+      "resurfaced": "The bill passed Congress on 22 Dec and the White House position has now reversed."
+    },
+    {
+      "id": "coinbase-exploit",
+      "category": "wider",
+      "tag": "security",
+      "title": "Coinbase confirms a deposit-processing bug was exploited on Christmas Day",
+      "summary": "Coinbase says attackers used a bug in how it processes deposits to take corporate funds on 25 Dec, and that it has patched it. Blockchain trackers reported more than $86 million in suspicious withdrawals; Coinbase calls the loss \"a small amount\" and says customer funds are not affected.",
+      "why": "Nothing to do. The loss figure is unconfirmed by Coinbase, so treat the $86 million as a tracker estimate.",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
+      "published": "2026-12-26",
+      "verified": "page"
+    },
+    {
+      "id": "vodafone-breach",
+      "category": "wider",
+      "tag": "security",
+      "title": "Vodafone confirms a breach affecting fewer than 25,000 UK customers",
+      "summary": "Vodafone discovered unauthorised access on 22 Dec and took the affected systems offline. According to a customer notification, the data may include contact details, bank account details and partial payment card information.",
+      "why": "Worth knowing if clients or you are Vodafone UK customers; expect phishing that uses the leaked details.",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-27",
+      "verified": "page"
+    },
+    {
+      "id": "gemini-crypto-safeguards",
+      "category": "ai",
+      "tag": "update",
+      "title": "Google adds safeguards so Gemini cannot be used to break widely used cryptography",
+      "summary": "Google DeepMind says it is updating its prohibited use policy and has begun rolling out safeguards on its latest Gemini models, Carbon and Neon. Defensive work such as porting code to post-quantum cryptography and security reviews stays allowed.",
+      "why": "Ordinary security and code work is unaffected; expect occasional refusals only on cryptanalysis requests.",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "published": "2026-12-27",
+      "verified": "page"
+    },
+    {
+      "id": "openai-bsd-conjecture",
+      "category": "ai",
+      "tag": "milestone",
+      "title": "OpenAI says its model proved the stronger form of the Birch and Swinnerton-Dyer conjecture",
+      "summary": "OpenAI published its results on GitHub, six days after proposing a proof of the weaker form on 19 Dec. According to The Decoder, both proposed proofs still need independent review.",
+      "why": "Nothing to do; this is a claim until mathematicians verify it.",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "source": "The Decoder",
+      "published": "2026-12-27",
+      "verified": "page"
+    },
+    {
+      "id": "wp-upload-campaign",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "Campaign scanned 351,000 WordPress sites for file-upload flaws in form plugins",
+      "summary": "Censys describes an operator who scanned 351,000 sites for Drag and Drop Multiple File Upload for Contact Form 7, then 54,029 for Forminator and 24,995 for File Manager, and installed an Alfa Team web shell on six sites. The toolkit references 14 flaws from 2026 including Elementor Pro, Ninja Forms File Uploads and Bricksforge.",
+      "why": "Check that Contact Form 7 upload add-ons, Forminator, Elementor Pro and Bricksforge are updated on client sites. Look for PHP files in uploads folders and an .htaccess in them that re-enables PHP.",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "published": "2026-12-25",
+      "verified": "page"
+    },
+    {
+      "id": "adminer-6-3-4",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "Adminer 6.3.4 fixes a critical pre-auth code execution flaw; Docker image still vulnerable",
+      "summary": "Adminer 6.3.4 closes a flaw rated 9.8 that lets a visitor run code on the server through the login page; every release through 6.3.3 is affected and the advisory includes a working proof of concept. On 25 Dec the official Docker image's latest tag still pointed at 6.3.2.",
+      "why": "If you leave Adminer on a host or staging server, replace it with 6.3.4, check for old copies under other filenames, or put HTTP authentication in front of it.",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "published": "2026-12-25",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "update-meta-box-aio-3-12-0",
+      "title": "Update Meta Box AIO to 3.12.0 on every client site and check for rogue admins",
+      "detail": "Versions up to 3.11.0 (and MB Frontend Submission up to 4.6.0, MB User Profile up to 2.6.0) let anyone create an administrator; attacks began on 17 Dec. List administrators and look for pages containing `mb_user_profile_register`.",
+      "status": "open",
+      "opened": "2026-12-18",
+      "url": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/"
+    }
+  ],
+  "quick_win": "Search your servers and staging sites for forgotten Adminer files (for example `adminer.php`) and delete or update them.",
+  "run": { "sources_ok": 53, "sources_total": 55, "failed": ["Wordfence", "CSS-Tricks"], "searches": 10, "pages_opened": 24 }
+}
