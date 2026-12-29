@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-29",
+  "window": { "from": "2026-12-28T07:46+01:00", "to": "2026-12-29T07:46+01:00" },
+  "top": ["claude-desktop-device-test", "exchange-smtp-basic-auth", "ansible-galaxy-breach"],
+  "items": [
+    {
+      "id": "claude-desktop-device-test",
+      "category": "ai",
+      "tag": "important",
+      "title": "Anthropic removes a device-fingerprinting test from Claude Desktop after backlash",
+      "summary": "Anthropic says a fraud-prevention test ran in Claude Desktop from 15 to 27 Dec on fewer than 10% of Free, Pro, Max and Ultra accounts. It collected hashed device identifiers, hardware, security settings and network details, but not chats or documents. The test is switched off, the data is being deleted, and mobile apps had a similar test.",
+      "why": "Team, Enterprise, API and terminal Claude Code were not included, but a personal plan on a work machine may have been. Update Claude Desktop to remove the leftover code.",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Claude Help Center",
+      "published": "2026-12-29",
+      "verified": "page"
+    },
+    {
+      "id": "exchange-smtp-basic-auth",
+      "category": "business",
+      "tag": "deadline",
+      "title": "Microsoft to disable Exchange Online SMTP basic auth by default from late January",
+      "summary": "Microsoft will turn off SMTP AUTH basic authentication by default for existing tenants in late January 2027, with the option to re-enable it until mid-March 2027. A self-service exemption covers up to 50 mailboxes until 31 Mar 2027. Microsoft says blocked mail will not get urgent escalation.",
+      "why": "If any client site sends mail through a Microsoft 365 mailbox with a username and password, check it now and move it to OAuth or another sender before mail stops.",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "source": "BleepingComputer",
+      "published": "2026-12-28",
+      "verified": "page"
+    },
+    {
+      "id": "ansible-galaxy-breach",
+      "category": "wider",
+      "tag": "security",
+      "title": "Ansible Galaxy registry breached through a zero-day and kept offline",
+      "summary": "Lava Security says an attacker exploited a zero-day on 7 Dec and reported it to Red Hat on 26 Dec; Galaxy has been offline since. StepSecurity says the uploaded code ran on Galaxy's servers and queried users' GitHub OAuth tokens, though nothing shows tokens were taken.",
+      "why": "If you ever signed in to Galaxy with GitHub, revoke its access in your GitHub settings. If you use Ansible, check what your pipelines pulled since 7 Dec.",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News",
+      "published": "2026-12-29",
+      "verified": "page"
+    },
+    {
+      "id": "halopsa-halo2shell",
+      "category": "wider",
+      "tag": "security",
+      "title": "HaloPSA zero-day exploited on self-hosted servers, vendor says take them offline",
+      "summary": "A working exploit chain for HaloPSA was published on 27 Dec, allowing unauthenticated remote code execution with SYSTEM privileges. Halo patched its hosted platform and on 28 Dec confirmed attacks on unpatched self-hosted servers, telling those customers to go offline and apply the patch.",
+      "why": "Only relevant if you or a client run self-hosted HaloPSA. Otherwise nothing to do.",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-28",
+      "verified": "page"
+    },
+    {
+      "id": "citrix-cem-breach",
+      "category": "wider",
+      "tag": "security",
+      "title": "Citrix says an attacker stole customer data from its Endpoint Management cloud",
+      "summary": "Citrix says the attacker got in through a known Apache Axis 1.4 flaw and copied customer data last week. It asks every cloud customer to rotate all credentials, tokens and certificates stored in the service, including directory passwords.",
+      "why": "Only matters if a client uses Citrix Endpoint Management. If so, tell them to rotate credentials and expect phishing.",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "published": "2026-12-29",
+      "verified": "page"
+    },
+    {
+      "id": "papercut-patches",
+      "category": "wider",
+      "tag": "security",
+      "title": "PaperCut ships 26.0.8 and 25.0.15 after attackers chain flaws for remote code execution",
+      "summary": "The patches fix seven vulnerabilities in PaperCut NG and MF, two rated critical at CVSS 9.2. The vendor knows of a small number of targeted attacks and urges checking every installation for compromise after upgrading. Versions 24.x and earlier get no fix.",
+      "why": "Relevant only if a client office runs PaperCut. Otherwise nothing to do.",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "source": "The Hacker News",
+      "published": "2026-12-29",
+      "verified": "page"
+    },
+    {
+      "id": "export-controls-law",
+      "category": "wider",
+      "tag": "milestone",
+      "title": "Trump will not sign the AI chip export bill but will let it become law",
+      "summary": "Trump said on 27 Dec he will not sign the Export Controls Modernization Act of 2026, which Congress passed unanimously, but will let it become law. It bans sales of Nvidia's most advanced Blackwell chips to China and requires location verification of exported AI chips.",
+      "why": "Nothing to do. It is the background to AI chip supply and pricing in 2027.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "published": "2026-12-28",
+      "verified": "page"
+    }
+  ],
+  "actions": [],
+  "run": { "sources_ok": 54, "sources_total": 55, "failed": ["Wordfence"], "searches": 9, "pages_opened": 18 }
+}
