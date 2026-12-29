@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <meta name="color-scheme" content="dark">
-    <title>Daily Tech Watch · Monday 28 December 2026</title>
-    <meta name="description" content="8 items. Top story: Campaign scanned 351,000 WordPress sites for file-upload flaws in form plugins">
+    <title>Daily Tech Watch · Tuesday 29 December 2026</title>
+    <meta name="description" content="7 items. Top story: Anthropic removes a device-fingerprinting test from Claude Desktop after backlash">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E📡%3C/text%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,36 +21,30 @@
             <h1>Daily Tech Watch</h1>
             <div class="header-rule"></div>
             <div class="header-meta">
-                <span class="meta-date">Monday 28 December 2026</span>
+                <span class="meta-date">Tuesday 29 December 2026</span>
                 <nav class="report-nav" aria-label="Other reports">
-                    <a href="2026-12-25-daily-tech-report.html" rel="prev">← Fri 25 Dec</a>
+                    <a href="2026-12-28-daily-tech-report.html" rel="prev">← Mon 28 Dec</a>
                     <a href="archive.html">Archive</a>
                 </nav>
             </div>
             <div class="stats-strip">
-                <span class="stat"><span class="stat-value">8</span>items</span>
-                <span class="stat">Covers Fri 25 Dec 07:46 → Mon 28 Dec 07:46</span>
+                <span class="stat"><span class="stat-value">7</span>items</span>
+                <span class="stat">Covers Mon 28 Dec 07:46 → Tue 29 Dec 07:46</span>
             </div>
         </header>
 
         <section class="panel" aria-labelledby="topTitle">
             <h2 class="panel-title" id="topTitle">Top stories</h2>
             <ol class="top-list">
-                <li><a href="#item-wp-upload-campaign">Campaign scanned 351,000 WordPress sites for file-upload flaws in form plugins</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
-                <li><a href="#item-adminer-6-3-4">Adminer 6.3.4 fixes a critical pre-auth code execution flaw; Docker image still vulnerable</a><span class="top-cat">📦 WordPress &amp; Bricks</span></li>
-                <li><a href="#item-mistral-vibe-breach">Mistral says an intruder accessed some Vibe sandboxes created on 3-4 Nov</a><span class="top-cat">🌍 Big in tech</span></li>
+                <li><a href="#item-claude-desktop-device-test">Anthropic removes a device-fingerprinting test from Claude Desktop after backlash</a><span class="top-cat">🤖 AI &amp; LLM</span></li>
+                <li><a href="#item-exchange-smtp-basic-auth">Microsoft to disable Exchange Online SMTP basic auth by default from late January</a><span class="top-cat">💼 Agency business &amp; France</span></li>
+                <li><a href="#item-ansible-galaxy-breach">Ansible Galaxy registry breached through a zero-day and kept offline</a><span class="top-cat">🌍 Big in tech</span></li>
             </ol>
         </section>
 
-        <section class="panel panel-actions" aria-labelledby="actionsTitle">
+        <section class="panel panel-actions is-clear" aria-labelledby="actionsTitle">
             <h2 class="panel-title" id="actionsTitle">To do</h2>
-            <ul class="action-list">
-                <li>
-                    <div class="action-title">Update Meta Box AIO to 3.12.0 on every client site and check for rogue admins</div>
-                    <p class="action-detail">Versions up to 3.11.0 (and MB Frontend Submission up to 4.6.0, MB User Profile up to 2.6.0) let anyone create an administrator; attacks began on 17 Dec. List administrators and look for pages containing <code>mb_user_profile_register</code>.</p>
-                    <p class="action-meta">Open since Fri 18 Dec · <a href="https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/" target="_blank" rel="noopener noreferrer">details</a></p>
-                </li>
-            </ul>
+            <p>Nothing needs action today.</p>
         </section>
 
         <div class="filter-bar" id="filterBar" hidden>
@@ -60,44 +54,53 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🌍 Big in tech</h2>
-                <span class="category-count">4 items</span>
+                <span class="category-count">5 items</span>
             </summary>
             <div class="items-list">
-                <article class="item is-security" id="item-mistral-vibe-breach" data-tag="security">
+                <article class="item is-security" id="item-ansible-galaxy-breach" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html" target="_blank" rel="noopener noreferrer">Mistral says an intruder accessed some Vibe sandboxes created on 3-4 Nov</a></h3>
+                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" target="_blank" rel="noopener noreferrer">Ansible Galaxy registry breached through a zero-day and kept offline</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">Mistral AI told affected customers by email that an unidentified third party reached a limited number of Vibe sandboxes, which can hold GitHub source code, uploaded files and session history. The company says it contained the access within hours and has not published an advisory; it cannot confirm what was copied.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> If you or a client used Vibe Code or Vibe Work in early November, revoke and replace any credentials or secrets that were in those sessions. Otherwise there is nothing to do.</p>
-                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-28">Mon 28 Dec</time></p>
+                    <p class="item-summary">Lava Security says an attacker exploited a zero-day on 7 Dec and reported it to Red Hat on 26 Dec; Galaxy has been offline since. StepSecurity says the uploaded code ran on Galaxy&#x27;s servers and queried users&#x27; GitHub OAuth tokens, though nothing shows tokens were taken.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If you ever signed in to Galaxy with GitHub, revoke its access in your GitHub settings. If you use Ansible, check what your pipelines pulled since 7 Dec.</p>
+                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-29">Tue 29 Dec</time></p>
                 </article>
-                <article class="item" id="item-chip-export-bill" data-tag="important">
+                <article class="item is-security" id="item-halopsa-halo2shell" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener noreferrer">Trump message warns Republicans the chip export bill could lead to attack on Taiwan</a></h3>
-                        <span class="item-tag" data-tag="important">❗ Important</span>
-                    </div>
-                    <p class="item-summary">A message sent on behalf of Trump, reported by Axios, told congressional Republicans the new chip export controls could end in &quot;World War III&quot;, a sharp change from his statement on Thursday that he would sign the bill. Both chambers passed it unanimously, and it becomes law unless he vetoes it before the end of the year.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do for your sites, but export limits on AI chips shape the price and supply of the models you use.</p>
-                    <p class="item-meta"><a class="item-source" href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener noreferrer">via TechCrunch</a> · published <time datetime="2026-12-27">Sun 27 Dec</time></p>
-                </article>
-                <article class="item is-security" id="item-coinbase-exploit" data-tag="security">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/" target="_blank" rel="noopener noreferrer">Coinbase confirms a deposit-processing bug was exploited on Christmas Day</a></h3>
+                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/" target="_blank" rel="noopener noreferrer">HaloPSA zero-day exploited on self-hosted servers, vendor says take them offline</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">Coinbase says attackers used a bug in how it processes deposits to take corporate funds on 25 Dec, and that it has patched it. Blockchain trackers reported more than $86 million in suspicious withdrawals; Coinbase calls the loss &quot;a small amount&quot; and says customer funds are not affected.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do. The loss figure is unconfirmed by Coinbase, so treat the $86 million as a tracker estimate.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-26">Sat 26 Dec</time></p>
+                    <p class="item-summary">A working exploit chain for HaloPSA was published on 27 Dec, allowing unauthenticated remote code execution with SYSTEM privileges. Halo patched its hosted platform and on 28 Dec confirmed attacks on unpatched self-hosted servers, telling those customers to go offline and apply the patch.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Only relevant if you or a client run self-hosted HaloPSA. Otherwise nothing to do.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-28">Mon 28 Dec</time></p>
                 </article>
-                <article class="item is-security" id="item-vodafone-breach" data-tag="security">
+                <article class="item is-security" id="item-citrix-cem-breach" data-tag="security">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/" target="_blank" rel="noopener noreferrer">Vodafone confirms a breach affecting fewer than 25,000 UK customers</a></h3>
+                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html" target="_blank" rel="noopener noreferrer">Citrix says an attacker stole customer data from its Endpoint Management cloud</a></h3>
                         <span class="item-tag" data-tag="security">🔒 Security</span>
                     </div>
-                    <p class="item-summary">Vodafone discovered unauthorised access on 22 Dec and took the affected systems offline. According to a customer notification, the data may include contact details, bank account details and partial payment card information.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Worth knowing if clients or you are Vodafone UK customers; expect phishing that uses the leaked details.</p>
-                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-27">Sun 27 Dec</time></p>
+                    <p class="item-summary">Citrix says the attacker got in through a known Apache Axis 1.4 flaw and copied customer data last week. It asks every cloud customer to rotate all credentials, tokens and certificates stored in the service, including directory passwords.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Only matters if a client uses Citrix Endpoint Management. If so, tell them to rotate credentials and expect phishing.</p>
+                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-29">Tue 29 Dec</time></p>
+                </article>
+                <article class="item is-security" id="item-papercut-patches" data-tag="security">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html" target="_blank" rel="noopener noreferrer">PaperCut ships 26.0.8 and 25.0.15 after attackers chain flaws for remote code execution</a></h3>
+                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                    </div>
+                    <p class="item-summary">The patches fix seven vulnerabilities in PaperCut NG and MF, two rated critical at CVSS 9.2. The vendor knows of a small number of targeted attacks and urges checking every installation for compromise after upgrading. Versions 24.x and earlier get no fix.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Relevant only if a client office runs PaperCut. Otherwise nothing to do.</p>
+                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-29">Tue 29 Dec</time></p>
+                </article>
+                <article class="item" id="item-export-controls-law" data-tag="milestone">
+                    <div class="item-header">
+                        <h3 class="item-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act" target="_blank" rel="noopener noreferrer">Trump will not sign the AI chip export bill but will let it become law</a></h3>
+                        <span class="item-tag" data-tag="milestone">🎯 Milestone</span>
+                    </div>
+                    <p class="item-summary">Trump said on 27 Dec he will not sign the Export Controls Modernization Act of 2026, which Congress passed unanimously, but will let it become law. It bans sales of Nvidia&#x27;s most advanced Blackwell chips to China and requires location verification of exported AI chips.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do. It is the background to AI chip supply and pricing in 2027.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act" target="_blank" rel="noopener noreferrer">via The Verge</a> · published <time datetime="2026-12-28">Mon 28 Dec</time></p>
                 </article>
             </div>
         </details>
@@ -105,66 +108,43 @@
         <details class="category" open>
             <summary class="category-header">
                 <h2>🤖 AI &amp; LLM</h2>
-                <span class="category-count">2 items</span>
+                <span class="category-count">1 item</span>
             </summary>
             <div class="items-list">
-                <article class="item" id="item-gemini-crypto-safeguards" data-tag="update">
+                <article class="item" id="item-claude-desktop-device-test" data-tag="important">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener noreferrer">Google adds safeguards so Gemini cannot be used to break widely used cryptography</a></h3>
-                        <span class="item-tag" data-tag="update">🔄 Update</span>
+                        <h3 class="item-title"><a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer">Anthropic removes a device-fingerprinting test from Claude Desktop after backlash</a></h3>
+                        <span class="item-tag" data-tag="important">❗ Important</span>
                     </div>
-                    <p class="item-summary">Google DeepMind says it is updating its prohibited use policy and has begun rolling out safeguards on its latest Gemini models, Carbon and Neon. Defensive work such as porting code to post-quantum cryptography and security reviews stays allowed.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Ordinary security and code work is unaffected; expect occasional refusals only on cryptanalysis requests.</p>
-                    <p class="item-meta"><a class="item-source" href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener noreferrer">via Google DeepMind</a> · published <time datetime="2026-12-27">Sun 27 Dec</time></p>
-                </article>
-                <article class="item" id="item-openai-bsd-conjecture" data-tag="milestone">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/" target="_blank" rel="noopener noreferrer">OpenAI says its model proved the stronger form of the Birch and Swinnerton-Dyer conjecture</a></h3>
-                        <span class="item-tag" data-tag="milestone">🎯 Milestone</span>
-                    </div>
-                    <p class="item-summary">OpenAI published its results on GitHub, six days after proposing a proof of the weaker form on 19 Dec. According to The Decoder, both proposed proofs still need independent review.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Nothing to do; this is a claim until mathematicians verify it.</p>
-                    <p class="item-meta"><a class="item-source" href="https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/" target="_blank" rel="noopener noreferrer">via The Decoder</a> · published <time datetime="2026-12-27">Sun 27 Dec</time></p>
+                    <p class="item-summary">Anthropic says a fraud-prevention test ran in Claude Desktop from 15 to 27 Dec on fewer than 10% of Free, Pro, Max and Ultra accounts. It collected hashed device identifiers, hardware, security settings and network details, but not chats or documents. The test is switched off, the data is being deleted, and mobile apps had a similar test.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> Team, Enterprise, API and terminal Claude Code were not included, but a personal plan on a work machine may have been. Update Claude Desktop to remove the leftover code.</p>
+                    <p class="item-meta"><a class="item-source" href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer">via Claude Help Center</a> · published <time datetime="2026-12-29">Tue 29 Dec</time></p>
                 </article>
             </div>
         </details>
 
         <details class="category" open>
             <summary class="category-header">
-                <h2>📦 WordPress &amp; Bricks</h2>
-                <span class="category-count">2 items</span>
+                <h2>💼 Agency business &amp; France</h2>
+                <span class="category-count">1 item</span>
             </summary>
             <div class="items-list">
-                <article class="item is-security" id="item-wp-upload-campaign" data-tag="security">
+                <article class="item" id="item-exchange-smtp-basic-auth" data-tag="deadline">
                     <div class="item-header">
-                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html" target="_blank" rel="noopener noreferrer">Campaign scanned 351,000 WordPress sites for file-upload flaws in form plugins</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
+                        <h3 class="item-title"><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/" target="_blank" rel="noopener noreferrer">Microsoft to disable Exchange Online SMTP basic auth by default from late January</a></h3>
+                        <span class="item-tag" data-tag="deadline">⏰ Deadline</span>
                     </div>
-                    <p class="item-summary">Censys describes an operator who scanned 351,000 sites for Drag and Drop Multiple File Upload for Contact Form 7, then 54,029 for Forminator and 24,995 for File Manager, and installed an Alfa Team web shell on six sites. The toolkit references 14 flaws from 2026 including Elementor Pro, Ninja Forms File Uploads and Bricksforge.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> Check that Contact Form 7 upload add-ons, Forminator, Elementor Pro and Bricksforge are updated on client sites. Look for PHP files in uploads folders and an .htaccess in them that re-enables PHP.</p>
-                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-25">Fri 25 Dec</time></p>
-                </article>
-                <article class="item is-security" id="item-adminer-6-3-4" data-tag="security">
-                    <div class="item-header">
-                        <h3 class="item-title"><a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html" target="_blank" rel="noopener noreferrer">Adminer 6.3.4 fixes a critical pre-auth code execution flaw; Docker image still vulnerable</a></h3>
-                        <span class="item-tag" data-tag="security">🔒 Security</span>
-                    </div>
-                    <p class="item-summary">Adminer 6.3.4 closes a flaw rated 9.8 that lets a visitor run code on the server through the login page; every release through 6.3.3 is affected and the advisory includes a working proof of concept. On 25 Dec the official Docker image&#x27;s latest tag still pointed at 6.3.2.</p>
-                    <p class="item-why"><strong>Why it matters:</strong> If you leave Adminer on a host or staging server, replace it with 6.3.4, check for old copies under other filenames, or put HTTP authentication in front of it.</p>
-                    <p class="item-meta"><a class="item-source" href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html" target="_blank" rel="noopener noreferrer">via The Hacker News</a> · published <time datetime="2026-12-25">Fri 25 Dec</time></p>
+                    <p class="item-summary">Microsoft will turn off SMTP AUTH basic authentication by default for existing tenants in late January 2027, with the option to re-enable it until mid-March 2027. A self-service exemption covers up to 50 mailboxes until 31 Mar 2027. Microsoft says blocked mail will not get urgent escalation.</p>
+                    <p class="item-why"><strong>Why it matters:</strong> If any client site sends mail through a Microsoft 365 mailbox with a username and password, check it now and move it to OAuth or another sender before mail stops.</p>
+                    <p class="item-meta"><a class="item-source" href="https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/" target="_blank" rel="noopener noreferrer">via BleepingComputer</a> · published <time datetime="2026-12-28">Mon 28 Dec</time></p>
                 </article>
             </div>
         </details>
 
-        <div class="closing-sections">
-            <section class="closing-section">
-                <h2 class="closing-label is-quickwin">✨ Quick win</h2>
-                <p class="closing-content">Search your servers and staging sites for forgotten Adminer files (for example <code>adminer.php</code>) and delete or update them.</p>
-            </section>
-        </div>
+
 
         <footer class="footer">
-            <p>53 of 55 sources read · 10 searches · 24 pages opened<br>Not reachable today: Wordfence, CSS-Tricks</p>
+            <p>54 of 55 sources read · 9 searches · 18 pages opened<br>Not reachable today: Wordfence</p>
             <p>Daily Tech Watch · Stellar Web Solutions · <a href="archive.html">Archive</a></p>
         </footer>
     </div>
