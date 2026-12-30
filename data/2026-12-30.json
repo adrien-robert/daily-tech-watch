@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-30",
+  "window": { "from": "2026-12-29T07:46+01:00", "to": "2026-12-30T07:46+01:00" },
+  "top": ["glibc-su-root", "ui-tars-mcp-exploited", "gemini-4-code-theft"],
+  "items": [
+    {
+      "id": "gemini-4-code-theft",
+      "category": "wider",
+      "tag": "important",
+      "title": "Google confirms an attacker stole code from two Gemini 4 models",
+      "summary": "Google says an attacker used a vulnerability involving an employee credential to break into a standalone cloud testing environment on 24 and 25 Dec and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google reports no sign of model tampering or access to customer, user or training data, and says it is working with law enforcement.",
+      "why": "Nothing to patch on your side. Google says customer and user data was not touched, so no client message is needed.",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Google",
+      "published": "2026-12-29",
+      "verified": "page"
+    },
+    {
+      "id": "glibc-su-root",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "A 26-year-old glibc bug gives local users root on most Linux distributions",
+      "summary": "Wakefield researchers published CVE-2026-136270, a format-string flaw in glibc that lets a local user reach root through `su` by setting the `LANGUAGE` and `OUTPUT_CHARSET` environment variables. They reproduced it on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch, helped glibc fix it, and say most systems are still vulnerable.",
+      "why": "It needs a local account, so it matters on shared hosting and on any VPS where several people or sites share a user. Check your hosts' patch status and update glibc on servers you manage.",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Wakefield",
+      "published": "2026-12-29",
+      "verified": "page"
+    },
+    {
+      "id": "ui-tars-mcp-exploited",
+      "category": "ai",
+      "tag": "security",
+      "title": "ByteDance UI-TARS MCP flaw, CVSS 10.0, is exploited and still unpatched on npm",
+      "summary": "CVE-2026-81735 lets anyone who can reach a UI-TARS MCP server run commands, because the HTTP mode listens on every interface without credentials. ByteDance merged a fix on GitHub but npm still ships vulnerable versions of three packages, and VulnCheck lists the flaw as exploited.",
+      "why": "If you have tried MCP servers from npm with Claude Code, check that none of them listens on `0.0.0.0` or lacks authentication. Start HTTP-mode servers with `--host 127.0.0.1`.",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News",
+      "published": "2026-12-29",
+      "verified": "page"
+    },
+    {
+      "id": "opus-56-retention",
+      "category": "ai",
+      "tag": "important",
+      "title": "Claude Opus 5.6 requires 30-day data retention unless your organisation has zero data retention",
+      "summary": "Anthropic's release notes state that Opus 5.6 requires 30-day retention unless an organisation is eligible to use it with zero data retention. The Information reports that companies that were widely offered zero retention for Opus have pushed back.",
+      "why": "If a client contract promises no retention of their content, keep client data off Opus 5.6 API calls or use another model. Check this before moving those projects to the new default.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "source": "Claude Platform release notes",
+      "published": "2026-12-21",
+      "resurfaced": "Reported on 21 Dec in the launch notes; it became a news story on 30 Dec when companies objected to the default.",
+      "verified": "page"
+    },
+    {
+      "id": "perfmatters-2-7-4",
+      "category": "wordpress",
+      "tag": "update",
+      "title": "Perfmatters 2.7.4 adds a Cloudflare APO toggle and fixes 403 errors on cached pages",
+      "summary": "Perfmatters 2.7.4, dated 29 Dec, adds a toggle for Cloudflare Automatic Platform Optimization, an option to load PHP snippets early, and a filter for a separate mobile used-CSS file. It fixes an issue where logged-out visitors could get a 403 on cached pages in certain hosting environments.",
+      "why": "If you use Perfmatters caching behind Cloudflare, test the APO toggle on a staging site first. The 403 fix is worth having on sites where visitors reported blank or blocked pages.",
+      "url": "https://perfmatters.io/docs/changelog/",
+      "source": "Perfmatters",
+      "published": "2026-12-29",
+      "verified": "page"
+    },
+    {
+      "id": "asf-syncope-breach",
+      "category": "wider",
+      "tag": "important",
+      "title": "Apache Software Foundation says an intruder reached internal systems and backups via a Syncope demo",
+      "summary": "The foundation says the intruder got in through a public Apache Syncope demo that gave out administrator credentials, and the intrusion was identified on 8 Dec. It does not believe any project's source code or releases were affected. Syncope 4.1.5 and 4.2.0, released on 18 Dec, fix the flaw tracked as CVE-2026-149407.",
+      "why": "Nothing to do unless you run Apache Syncope. Apache says it does not believe project source code or releases were affected.",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "published": "2026-12-30",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "patch-glibc",
+      "title": "Check glibc patches on any server you manage and ask your hosts about theirs",
+      "detail": "CVE-2026-136270 gives local users root on most Linux distributions, and Wakefield says most systems are still vulnerable.",
+      "status": "new",
+      "opened": "2026-12-30",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    }
+  ],
+  "run": { "sources_ok": 53, "sources_total": 55, "failed": ["Wordfence", "Cursor changelog"], "searches": 7, "pages_opened": 17 }
+}
