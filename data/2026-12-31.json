@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-31",
+  "window": {
+    "from": "2026-12-30T07:46+01:00",
+    "to": "2026-12-31T07:46+01:00"
+  },
+  "top": [
+    "shortpixel-rce",
+    "nsa-crypto-ai",
+    "anthropic-foiled-intrusion"
+  ],
+  "items": [
+    {
+      "id": "shortpixel-rce",
+      "category": "wordpress",
+      "tag": "security",
+      "title": "ShortPixel Image Optimizer 6.6.4 fixes a 9.9 code-execution flaw that Patchstack tags as exploited",
+      "summary": "ShortPixel Image Optimizer 6.6.3 and earlier lets an account that can upload and edit media rename a file so that jpg.jpg becomes php.php, which can run code (CVE-2026-159389, CVSS 9.9). Patchstack published the advisory on 28 Dec and marks it as known exploited; Ostorlab notes it is not in CISA's exploited list. The fix is 6.6.4, and the plugin has 300,000 or more active installations.",
+      "why": "Update ShortPixel to 6.6.4 on every client site that has it, and look for unexpected PHP files in the uploads folder. Sites with contributor-type accounts that can upload media are the most exposed.",
+      "url": "https://blog.ostorlab.co/shortpixel-image-optimizer-rce-cve-2026-159389.html",
+      "source": "Ostorlab",
+      "published": "2026-12-30",
+      "verified": "page"
+    },
+    {
+      "id": "nsa-crypto-ai",
+      "category": "wider",
+      "tag": "important",
+      "title": "US agencies name P-256, Ed25519 and DSA as at risk from AI-found weaknesses and urge migration",
+      "summary": "Five US agencies (ODNI, ONCD, NSA, CISA and NIST) said on 30 Dec that findings from AI labs put some public-key cryptography at risk. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography should be mitigated immediately, and prime-field curves other than P-384 and P-521, such as P-256 and Ed25519, should move faster to post-quantum standards. Google already plans for Chrome to block certificates whose chain includes an ECDSA P-256 CA key from 15 March 2027.",
+      "why": "No attack on deployed systems is reported, so nothing breaks today. Expect questions from clients and hosts about TLS and SSH key choices, and ask your host and CA what their migration plan is.",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer",
+      "published": "2026-12-30",
+      "verified": "page"
+    },
+    {
+      "id": "anthropic-foiled-intrusion",
+      "category": "ai",
+      "tag": "important",
+      "title": "Anthropic reportedly foiled break-in attempts similar to the Google Gemini intrusion",
+      "summary": "According to Reuters, citing a person with knowledge, Anthropic detected and blocked attempts to break into its systems around the same time as the intrusion Google disclosed. The source says there is no indication anything was stolen. Reuters could not tell whether the same attacker was behind both.",
+      "why": "Nothing to do on your side. It is a signal that AI labs are being targeted, and Anthropic has not commented publicly in this report.",
+      "url": "https://lufkindailynews.com/news_reuters/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/article_23e15f36-34dc-511c-a0d0-a955dde70df6.html",
+      "source": "Reuters",
+      "published": "2026-12-30",
+      "verified": "page"
+    },
+    {
+      "id": "spacex-grok-claude",
+      "category": "ai",
+      "tag": "update",
+      "title": "SpaceX reportedly trained Grok on Claude's answers for over a year, NYT says",
+      "summary": "According to The New York Times, as relayed by The Decoder, SpaceX teams compared Grok with Anthropic's models and sometimes used Claude's responses as training data, which Anthropic's terms prohibit. After Anthropic blocked access, engineers used personal accounts and third-party providers until executives complained and SpaceX shut the projects down.",
+      "why": "Nothing to do. It shows the terms-of-service limits on using model outputs for training are being enforced against large customers.",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "source": "The Decoder",
+      "published": "2026-12-30",
+      "verified": "page"
+    },
+    {
+      "id": "citrix-netscaler-mass-exploit",
+      "category": "wider",
+      "tag": "security",
+      "title": "Automated campaign took sessions on 94 Citrix NetScaler gateways using a four-month-old flaw",
+      "summary": "SOCRadar says an operator scanned 9,337 NetScaler endpoints on 24 Dec for CVE-2026-19490 (CVSS 9.3), which Citrix patched in August 2026. Of the 98 endpoints found vulnerable, 94 returned a valid session cookie within eight seconds. SOCRadar says the pace suggests an AI agent may have been involved.",
+      "why": "Only relevant if you or a client run NetScaler. Otherwise it is another example of old, patched flaws being hit within minutes by automated scanning.",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News",
+      "published": "2026-12-30",
+      "verified": "page"
+    },
+    {
+      "id": "zoho-customer-data",
+      "category": "wider",
+      "tag": "security",
+      "title": "Zoho confirms attackers copied customer records after taking over two employee accounts",
+      "summary": "Zoho says attackers used social engineering to take over two employee accounts and copied records including names, email addresses, phone numbers, and subscription, invoice and payment details. It says no passwords, card or bank numbers, or customer business data were exposed, and has not said how many customers are affected.",
+      "why": "If you or a client use Zoho, expect convincing invoice-themed phishing and verify any request to change bank details by phone.",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source": "The Hacker News",
+      "published": "2026-12-31",
+      "verified": "page"
+    },
+    {
+      "id": "ladybird-windows-alpha",
+      "category": "webdev",
+      "tag": "milestone",
+      "title": "Ladybird browser alpha is now available for Windows",
+      "summary": "Ladybird published a native Windows alpha on 30 Dec, starting with version 2026.53.0, for x64 PCs only. It uses the same engine as the macOS and Linux builds, and the team makes no security promises for the alpha.",
+      "why": "A third independent engine is worth adding to your cross-browser checks on a spare machine. Do not use it for anything sensitive.",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Ladybird",
+      "published": "2026-12-30",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "patch-glibc",
+      "title": "Check glibc patches on any server you manage and ask your hosts about theirs",
+      "detail": "CVE-2026-136270 gives local users root on most Linux distributions, and Wakefield says most systems are still vulnerable.",
+      "status": "open",
+      "opened": "2026-12-30",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "id": "update-shortpixel",
+      "title": "Update ShortPixel Image Optimizer to 6.6.4 on client sites",
+      "detail": "Versions 6.6.3 and earlier allow code execution through a media rename (CVE-2026-159389), and Patchstack tags it as exploited.",
+      "status": "new",
+      "opened": "2026-12-31",
+      "url": "https://blog.ostorlab.co/shortpixel-image-optimizer-rce-cve-2026-159389.html"
+    }
+  ],
+  "run": {
+    "sources_ok": 54,
+    "sources_total": 55,
+    "failed": [
+      "Wordfence"
+    ],
+    "searches": 7,
+    "pages_opened": 19
+  }
+}
