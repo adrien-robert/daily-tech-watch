@@ -1,0 +1,74 @@
+{
+  "date": "2027-01-01",
+  "window": { "from": "2026-12-31T07:46+01:00", "to": "2027-01-01T07:46+01:00" },
+  "top": ["dgfip-services-suspended", "vim-modeline-rce", "grok-5-beta"],
+  "items": [
+    {
+      "id": "dgfip-services-suspended",
+      "category": "business",
+      "tag": "important",
+      "title": "DGFiP suspends impots.gouv.fr and other online services \"by precaution\"",
+      "summary": "On 31 Dec, Next reported that the impots.gouv.fr site (individual and professional areas), PayFiP and Ensap were unreachable, after the Cadastre site went down following a cyberattack. The tax site now says the DGFiP has temporarily suspended access to its internet-facing applications as a precaution. A maintenance window was planned until 4 Jan, but only for impots and Ensap, with other services meant to stay up.",
+      "why": "You cannot log in to your professional tax space or pay through PayFiP for now. Check before the next VAT or payment deadline, and note that a planned maintenance window runs until 4 Jan.",
+      "url": "https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/",
+      "source": "Next",
+      "published": "2026-12-31",
+      "verified": "page"
+    },
+    {
+      "id": "vim-modeline-rce",
+      "category": "wider",
+      "tag": "security",
+      "title": "Vim flaw lets a crafted text file run commands in the terminal editor",
+      "summary": "CVE-2026-160591 (severity 8.5) affects terminal Vim before 9.2.1608, released on 27 Dec, and bypasses the default modelinestrict protection. Proof-of-concept exploits are public, but BleepingComputer says no attacks have been reported. The graphical version is not affected.",
+      "why": "Update Vim to 9.2.1608 or later on your machines and any server you edit files on over SSH, and avoid opening untrusted files or repositories in terminal Vim until then.",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "BleepingComputer",
+      "published": "2026-12-31",
+      "verified": "page"
+    },
+    {
+      "id": "grok-5-beta",
+      "category": "wider",
+      "tag": "new",
+      "title": "SpaceX Super Intelligence launches Grok 5 in beta",
+      "summary": "Announced on 31 Dec, Grok 5 is a beta model for coding, engineering and knowledge work. On Artificial Analysis's Intelligence Index, SpaceX's own table gives it 60, against 65 for Claude Opus 5.6 and 34 for its predecessor Grok 4.7. The same day, newcomer River released the open-weight River-1-Base, according to Simon Willison.",
+      "why": "Nothing to do now. The model is in beta and the company's own benchmarks favour itself, so wait for independent tests before considering it for coding work.",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "SpaceX Super Intelligence",
+      "published": "2026-12-31",
+      "verified": "page"
+    },
+    {
+      "id": "github-actions-control-plane-fix",
+      "category": "wider",
+      "tag": "security",
+      "title": "GitHub fixes a flaw that could compromise some Actions workflows",
+      "summary": "GitHub's CTO said on 30 Dec that the company learned of a potential issue in the Actions control plane, contained it and deployed a full fix, which reduced Actions availability for a time. GitHub says no user action is needed and plans a detailed report later.",
+      "why": "If you deploy client sites through GitHub Actions, no action is needed. Watch for the promised report in case it advises reviewing workflow runs.",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "The Hacker News",
+      "published": "2026-12-31",
+      "verified": "page"
+    }
+  ],
+  "actions": [
+    {
+      "id": "patch-glibc",
+      "title": "Check glibc patches on any server you manage and ask your hosts about theirs",
+      "detail": "CVE-2026-136270 gives local users root on most Linux distributions, and Wakefield says most systems are still vulnerable.",
+      "status": "open",
+      "opened": "2026-12-30",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "id": "update-shortpixel",
+      "title": "Update ShortPixel Image Optimizer to 6.6.4 on client sites",
+      "detail": "Versions 6.6.3 and earlier allow code execution through a media rename (CVE-2026-159389), and Patchstack tags it as exploited.",
+      "status": "open",
+      "opened": "2026-12-31",
+      "url": "https://blog.ostorlab.co/shortpixel-image-optimizer-rce-cve-2026-159389.html"
+    }
+  ],
+  "run": { "sources_ok": 54, "sources_total": 55, "failed": ["Wordfence"], "searches": 6, "pages_opened": 16 }
+}
