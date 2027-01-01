@@ -1,0 +1,89 @@
+{
+  "week": "2026-W53",
+  "from": "2026-12-28",
+  "to": "2027-01-01",
+  "summary": "A week of breaches and exploited flaws over the holidays: WordPress upload plugins under attack, AI labs targeted, and French tax services switched off as a precaution. Most of it still needs patching or checking on your side, and the DGFiP outage runs until 4 Jan.",
+  "stories": [
+    {
+      "id": "upload-plugin-attacks",
+      "title": "Upload flaws in WordPress plugins are being exploited at scale",
+      "what": "On 28 Dec the edition reported a Censys analysis of a campaign that scanned 351,000 sites for a Contact Form 7 upload add-on, then Forminator and File Manager, with a toolkit covering 14 flaws from 2026 including Bricksforge. On 31 Dec came ShortPixel Image Optimizer 6.6.4, which fixes a 9.9-rated code-execution flaw in its file rename feature. The Meta Box AIO administrator-creation flaw from mid-December also remains open.",
+      "now": "As of 30 Dec, Ostorlab says ShortPixel 6.6.3 and earlier is exposed when an account can upload and edit media, Patchstack tags it as exploited, and it is not in CISA's exploited list. The fixed version is 6.6.4.",
+      "now_url": "https://blog.ostorlab.co/shortpixel-image-optimizer-rce-cve-2026-159389.html",
+      "why": "Update ShortPixel, Meta Box and the upload add-ons on every client site, then look for PHP files in the uploads folders.",
+      "items": ["2026-12-28/wp-upload-campaign", "2026-12-31/shortpixel-rce"]
+    },
+    {
+      "id": "claude-desktop-test",
+      "title": "Claude Desktop device-fingerprinting test pulled after backlash",
+      "what": "Anthropic removed a fraud-prevention test from Claude Desktop on 29 Dec after users objected. The test ran from 15 to 27 Dec on fewer than 10% of Free, Pro, Max and Ultra accounts. Around the same time Anthropic's Opus 5.6 was reported to require 30-day data retention unless an organisation has zero data retention.",
+      "now": "As of 29 Dec, Anthropic's help page says the test is off for everyone, the data is being deleted, and updating Claude Desktop removes the leftover code (version 20.3155.2 on the stable channel).",
+      "now_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "why": "Update Claude Desktop on your machines. Keep client data with no-retention promises off Opus 5.6 API calls.",
+      "items": ["2026-12-29/claude-desktop-device-test", "2026-12-30/opus-56-retention"]
+    },
+    {
+      "id": "ai-labs-targeted",
+      "title": "AI labs and their tooling are under attack: Mistral, Google, Anthropic, MCP servers",
+      "what": "Mistral told customers on 28 Dec that an intruder reached some Vibe sandboxes. On 29 Dec Google confirmed code from two Gemini 4 models was copied from a testing environment on 24 and 25 Dec, and Reuters reported Anthropic blocked similar attempts. On 30 Dec a CVSS 10.0 flaw in ByteDance's UI-TARS MCP server was reported as exploited.",
+      "now": "As of 29 Dec, Google says it found no sign of model tampering or access to customer, user or training data, and that it has seen many attempts to access or distill code from AI models at Google and other AI companies.",
+      "now_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "why": "Nothing to patch except MCP servers: check that none you run listens on all interfaces or lacks authentication.",
+      "items": ["2026-12-28/mistral-vibe-breach", "2026-12-30/gemini-4-code-theft", "2026-12-30/ui-tars-mcp-exploited", "2026-12-31/anthropic-foiled-intrusion"]
+    },
+    {
+      "id": "linux-server-flaws",
+      "title": "Server-side flaws: a glibc root bug and Adminer code execution",
+      "what": "Adminer 6.3.4 fixed a 9.8-rated pre-authentication code-execution flaw on 28 Dec. On 30 Dec, Wakefield published CVE-2026-136270, a 26-year-old glibc bug that gives a local user root through `su`.",
+      "now": "As of 29 Dec, Wakefield says it reproduced the glibc bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch, and that most systems are still vulnerable.",
+      "now_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "why": "It matters on shared hosts and VPS machines where several sites share access. Ask your hosts about their glibc patches.",
+      "items": ["2026-12-28/adminer-6-3-4", "2026-12-30/glibc-su-root"]
+    },
+    {
+      "id": "dgfip-suspension",
+      "title": "French tax services suspended until 4 Jan after a wave of cyberattacks",
+      "what": "On 31 Dec impots.gouv.fr, PayFiP and Ensap went offline after the Cadastre site fell to a cyberattack. Later that day the DGFiP said it was suspending its internet-facing applications as a precaution.",
+      "now": "As of 31 Dec, Next quotes the DGFiP notice: access is suspended until the morning of 4 Jan, with tolerance measures planned for the procedures and payments affected.",
+      "now_url": "https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/",
+      "why": "You cannot use your professional tax space or PayFiP before 4 Jan. Check for a payment due in that window.",
+      "items": ["2027-01-01/dgfip-services-suspended"]
+    }
+  ],
+  "actions": [
+    {
+      "title": "Update ShortPixel Image Optimizer to 6.6.4 on client sites",
+      "detail": "Versions 6.6.3 and earlier allow code execution through a media rename, and Patchstack tags it as exploited.",
+      "opened": "2026-12-31",
+      "url": "https://blog.ostorlab.co/shortpixel-image-optimizer-rce-cve-2026-159389.html"
+    },
+    {
+      "title": "Update Meta Box AIO to 3.12.0 on every client site and check for rogue admins",
+      "detail": "Versions up to 3.11.0 let anyone create an administrator; attacks began on 17 Dec.",
+      "opened": "2026-12-28",
+      "url": "https://patchstack.com/articles/exploitation-attempts-observed-against-meta-box-aio-privilege-escalation-cve-2026-13355/"
+    },
+    {
+      "title": "Check glibc patches on servers you manage and ask your hosts about theirs",
+      "detail": "CVE-2026-136270 gives local users root, and Wakefield says most systems are still vulnerable.",
+      "opened": "2026-12-30",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    }
+  ],
+  "missed": [],
+  "ahead": [
+    {
+      "date": "2027-01-04",
+      "title": "DGFiP online services due back",
+      "detail": "The DGFiP says access to its internet-facing applications is suspended until the morning of 4 Jan.",
+      "url": "https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/"
+    },
+    {
+      "date": "2027-01-22",
+      "title": "Claude Opus 4.5 retires on the Claude API",
+      "detail": "Anthropic recommends migrating to Claude Opus 5.5.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-4-5-deprecation"
+    }
+  ],
+  "run": { "searches": 0, "pages_opened": 12 }
+}
